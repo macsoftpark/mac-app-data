@@ -24,15 +24,15 @@ Affinity,https://macsoftpark.net/affinity/,Graphics & Design,3.3.3,universal,10.
 Airfoil,https://macsoftpark.net/airfoil/,Audio,5.13.1,universal,14.4,True,,"Rogue Amoeba Software, Inc.",developer_id,True
 Alcove,https://macsoftpark.net/alcove/,Utilities,1.7.7,universal,15,True,,Henrik Ruscon,developer_id,True
 AlDente,https://macsoftpark.net/aldente/,Utilities,1.40.3,universal,12,True,,AppHouseKitchen GmbH,developer_id,True
-Alfred,https://macsoftpark.net/alfred/,Productivity,6.0.4,universal,12,True,,Running with Crayons Ltd,developer_id,True
-AltTab,https://macsoftpark.net/alt-tab/,Utilities,11.10.2,universal,12,True,,Louis Pontoise,developer_id,True
+Alfred,https://macsoftpark.net/alfred/,Productivity,6.0.5,universal,12,True,,Running with Crayons Ltd,developer_id,True
+AltTab,https://macsoftpark.net/alt-tab/,Utilities,11.11.0,universal,12,True,,Louis Pontoise,developer_id,True
 Amethyst,https://macsoftpark.net/amethyst/,Productivity,0.25.1,universal,12,True,,Ian Ynda-Hummel,developer_id,True
 AmneziaVPN,https://macsoftpark.net/amnezia-vpn/,Security & Privacy,5.1.1.10,universal,12,True,,Privacy Technologies OU,developer_id,True
 Amphetamine,https://macsoftpark.net/amphetamine/,Utilities,5.3.2,,10.13,False,,,,False
 Android Studio,https://macsoftpark.net/android-studio/,Developer Tools,2026.2.2.11,universal,12,True,,Google LLC,developer_id,True
 Anki,https://macsoftpark.net/anki/,Productivity,26.09.5,separate builds,13,True,,Anki Software LLC,developer_id,True
 Another Redis Desktop Manager,https://macsoftpark.net/another-redis-desktop-manager/,Developer Tools,1.7.4,separate builds,10.11,True,,shibo qi,developer_id,True
-Antigravity,https://macsoftpark.net/antigravity/,Developer Tools,2.37.0,separate builds,13,True,,Google LLC,developer_id,True
+Antigravity,https://macsoftpark.net/antigravity/,Developer Tools,2.38.0,separate builds,13,True,,Google LLC,developer_id,True
 AnyDesk,https://macsoftpark.net/anydesk/,Virtualization & Remote,9.8.1,universal,11,True,,AnyDesk Software GmbH,developer_id,True
 AnythingLLM,https://macsoftpark.net/anythingllm/,AI,1.20.0,separate builds,10.15,True,,Timothy Carambat,developer_id,True
 Anytype,https://macsoftpark.net/anytype/,Productivity,0.57.7,separate builds,12,True,,Any Association,developer_id,True
@@ -57,12 +57,12 @@ Battery,https://macsoftpark.net/battery/,Utilities,1.4.0,Apple Silicon only,10.1
 Battle.net,https://macsoftpark.net/battle-net/,Games,2.0.0.4232,,,False,,,,False
 BBEdit,https://macsoftpark.net/bbedit/,Developer Tools,16.1.1,universal,14,True,,"Bare Bones Software, Inc.",developer_id,True
 Beekeeper Studio,https://macsoftpark.net/beekeeper-studio/,Developer Tools,6.3.4,separate builds,13,True,,Matthew Rathbone,developer_id,True
-Beeper,https://macsoftpark.net/beeper/,Communication,4.3.366,separate builds,13,True,,"Automattic, Inc.",developer_id,True
+Beeper,https://macsoftpark.net/beeper/,Communication,4.3.386,separate builds,13,True,,"Automattic, Inc.",developer_id,True
 BetterCapture,https://macsoftpark.net/bettercapture/,Utilities,2026.4,universal,15.2,True,,Joshua Sattler,developer_id,True
 BetterCmdTab,https://macsoftpark.net/bettercmdtab/,Utilities,26.8,universal,13,True,,Artur Rok,developer_id,True
 BetterDisplay,https://macsoftpark.net/betterdisplay/,Utilities,5.3.3,universal,26.3,True,,Kodeon Software Korlatolt Felelossegu Tarsasag,developer_id,True
 BetterMouse,https://macsoftpark.net/bettermouse/,Utilities,1.7,universal,12,True,,To Cheung,developer_id,True
-BetterTouchTool,https://macsoftpark.net/bettertouchtool/,Utilities,6.1209,universal,12,True,,folivora.AI GmbH,developer_id,True
+BetterTouchTool,https://macsoftpark.net/bettertouchtool/,Utilities,6.1211,universal,12,True,,folivora.AI GmbH,developer_id,True
 BetterZip,https://macsoftpark.net/betterzip/,Utilities,6.1,universal,13.5,True,,Robert Rezabek,developer_id,True
 Beyond Compare,https://macsoftpark.net/beyond-compare/,Developer Tools,5.2.8.33052,universal,10.15,True,,Scooter Software Inc.,developer_id,True
 BiglyBT,https://macsoftpark.net/biglybt/,Files & Cloud,4.2.0.0,universal,10.15,False,,,,False
@@ -97,28 +97,28 @@ CaskHub,https://macsoftpark.net/caskhub/,Developer Tools,0.10.1,universal,15.6,T
 CCleaner,https://macsoftpark.net/ccleaner/,Utilities,2.11.194,universal,10.12,True,,Piriform Ltd,developer_id,True
 Charles,https://macsoftpark.net/charles/,Developer Tools,5.2.3,universal,10.9,True,,XK72 Limited,developer_id,True
 Chatbox,https://macsoftpark.net/chatbox/,AI,1.24.7,separate builds,11,True,,benn huang,developer_id,True
-ChatGPT,https://macsoftpark.net/chatgpt/,AI,26.1123.92249,separate builds,14,True,,"OpenAI OpCo, LLC",developer_id,True
+ChatGPT,https://macsoftpark.net/chatgpt/,AI,26.1123.101703,separate builds,14,True,,"OpenAI OpCo, LLC",developer_id,True
 Cherry Studio,https://macsoftpark.net/cherry-studio/,AI,2.2.6,separate builds,13,True,,"Shanghai Qianhui Technology Co., Ltd.",developer_id,True
 Cinema 4D,https://macsoftpark.net/cinema-4d/,Graphics & Design,,separate builds,15,False,,,,False
 Citrix Workspace,https://macsoftpark.net/citrix-workspace/,Virtualization & Remote,26.09.0.17,universal,14,True,,"Citrix Systems, Inc.",developer_id,True
-Claude,https://macsoftpark.net/claude/,AI,18.19841.1,universal,13,True,,Anthropic PBC,developer_id,True
-ClaudeBar,https://macsoftpark.net/claudebar/,Developer Tools,0.5.30,universal,15,True,,renwei han,developer_id,True
+Claude,https://macsoftpark.net/claude/,AI,18.35363.0,universal,13,True,,Anthropic PBC,developer_id,True
+ClaudeBar,https://macsoftpark.net/claudebar/,Developer Tools,0.5.31,universal,15,True,,renwei han,developer_id,True
 CleanMyMac,https://macsoftpark.net/cleanmymac/,Utilities,5.7.5,universal,11,True,,MacPaw Way Ltd,developer_id,True
 CleanShot X,https://macsoftpark.net/cleanshot-x/,Utilities,5.0.4,universal,13,True,,Make The Web Oślizło & Magiera s.c.,developer_id,True
 CLion,https://macsoftpark.net/clion/,Developer Tools,2026.3.0.3,separate builds,12,True,,JetBrains s.r.o.,developer_id,True
 Clipy,https://macsoftpark.net/clipy/,Productivity,1.4.2,universal,13,True,,Shunsuke Furubayashi,developer_id,True
-Clop,https://macsoftpark.net/clop/,Utilities,3.8.2,universal,14,True,,THE LOW-TECH GUYS SRL,developer_id,True
+Clop,https://macsoftpark.net/clop/,Utilities,3.8.3,universal,14,True,,THE LOW-TECH GUYS SRL,developer_id,True
 Cloudflare WARP,https://macsoftpark.net/cloudflare-warp/,Security & Privacy,2026.9.3927.0,universal,15,True,,Cloudflare Inc.,developer_id,True
 CMake,https://macsoftpark.net/cmake/,Developer Tools,4.5.1,universal,12,True,,Kitware Inc.,developer_id,True
 cmux,https://macsoftpark.net/cmux/,Developer Tools,0.65.2.2,universal,14,True,,"Manaflow, Inc.",developer_id,True
-coconutBattery,https://macsoftpark.net/coconutbattery/,Utilities,4.4.1,universal,12,True,,Christoph Sinai,developer_id,True
+coconutBattery,https://macsoftpark.net/coconutbattery/,Utilities,4.4.2,universal,12,True,,Christoph Sinai,developer_id,True
 CodexBar,https://macsoftpark.net/codexbar/,Developer Tools,0.85.0,universal,14,True,,Peter Steinberger,developer_id,True
-Comet,https://macsoftpark.net/comet-browser/,Browsers,157.0.8103.366,universal,13,True,,Perplexity AI Inc.,developer_id,True
+Comet,https://macsoftpark.net/comet-browser/,Browsers,158.0.8127.280,universal,13,True,,Perplexity AI Inc.,developer_id,True
 ComfyUI,https://macsoftpark.net/comfyui/,AI,1.2.3,Apple Silicon only,13,True,,Drip Artificial Inc,developer_id,True
 Commander One,https://macsoftpark.net/commander-one/,Files & Cloud,3.18,universal,10.13,True,,"Electronic Team, Inc.",developer_id,True
 Compositor,https://macsoftpark.net/compositor/,Graphics & Design,1.8.2,Apple Silicon only,26,True,,Wonder Assembly LLC,developer_id,True
 Compressor,https://macsoftpark.net/compressor/,Video,6.0,universal,26.6,False,,,,False
-Conductor,https://macsoftpark.net/conductor/,Developer Tools,0.102.2,separate builds,13,True,,Charlie Holtz,developer_id,True
+Conductor,https://macsoftpark.net/conductor/,Developer Tools,0.103.0,separate builds,13,True,,Charlie Holtz,developer_id,True
 CopyClip,https://macsoftpark.net/copyclip/,Utilities,3.994.6,universal,12,True,,FIPLAB Ltd,developer_id,True
 Cork,https://macsoftpark.net/cork/,Utilities,2.1.2.2,universal,14,True,,David Bures,developer_id,True
 CotEditor,https://macsoftpark.net/coteditor/,Developer Tools,7.2.0,universal,26,True,,Mineko IMANISHI,developer_id,True
@@ -132,7 +132,7 @@ Cyberduck,https://macsoftpark.net/cyberduck/,Files & Cloud,9.6.0,universal,10.13
 DaisyDisk,https://macsoftpark.net/daisydisk/,Utilities,4.34.2,universal,10.13,True,,Software Ambience Corp.,developer_id,True
 Dash,https://macsoftpark.net/dash/,Developer Tools,8.2.0,universal,10.13.9,True,,Bogdan Popescu,developer_id,True
 DataGrip,https://macsoftpark.net/datagrip/,Developer Tools,2026.3.0.1,separate builds,10.13,True,,JetBrains s.r.o.,developer_id,True
-DaVinci Resolve,https://macsoftpark.net/davinci-resolve/,Video,21.2,Apple Silicon only,15,False,,,,False
+DaVinci Resolve,https://macsoftpark.net/davinci-resolve/,Video,21.2.1,Apple Silicon only,15,False,,,,False
 DB Browser for SQLite,https://macsoftpark.net/db-browser-for-sqlite/,Developer Tools,3.13.1,universal,10.13,True,,Justin Clift,developer_id,True
 DBeaver,https://macsoftpark.net/dbeaver/,Developer Tools,26.3.0,separate builds,11,True,,DBeaver Corporation,developer_id,True
 Deckset,https://macsoftpark.net/deckset/,Office,2.1.1,universal,10.15,True,,Pawel Dudek,developer_id,True
@@ -142,7 +142,7 @@ DeskPad,https://macsoftpark.net/deskpad/,Utilities,1.3.2,universal,13,True,,Bast
 Devin Desktop,https://macsoftpark.net/devin-desktop/,Developer Tools,3.14.30833,separate builds,12,True,,"EXAFUNCTION, INC.",developer_id,True
 DEVONthink,https://macsoftpark.net/devonthink/,Productivity,4.4.2,universal,13.5,True,,"DEVONtechnologies, LLC",developer_id,True
 DevToys,https://macsoftpark.net/devtoys/,Developer Tools,2.0.9.0,separate builds,12,True,,Etienne Baudoux,developer_id,True
-Dia,https://macsoftpark.net/dia-browser/,Browsers,1.59.0,Apple Silicon only,14,True,,The Browser Company of New York Inc.,developer_id,True
+Dia,https://macsoftpark.net/dia-browser/,Browsers,1.60.1,Apple Silicon only,14,True,,The Browser Company of New York Inc.,developer_id,True
 Discord,https://macsoftpark.net/discord/,Communication,0.0.425,universal,13,True,,"Discord, Inc.",developer_id,True
 Disk Drill,https://macsoftpark.net/disk-drill/,Utilities,6.3.2326,universal,10.15,True,,CleverFiles Inc.,developer_id,True
 djay,https://macsoftpark.net/djay/,Audio,5.6.11,universal,12.4,False,,,,False
@@ -153,16 +153,16 @@ DOSBox,https://macsoftpark.net/dosbox/,Games,0.74-3,Intel only,10.10,True,,Domin
 Doubao,https://macsoftpark.net/doubao/,AI,2.38.20,universal,12,True,,"Beijing Chuntian Zhiyun Technology Co., Ltd.",developer_id,True
 Downie,https://macsoftpark.net/downie/,Video,4.13.6,universal,13,True,,"Charlie Monroe Software, s.r.o.",developer_id,True
 Draw Things,https://macsoftpark.net/draw-things/,AI,26.1123.0-5b18d539,universal,12,True,,Liu Liu,developer_id,True
-draw.io,https://macsoftpark.net/draw-io/,Graphics & Design,32.7.4,separate builds,13,True,,DRAW.IO LTD,developer_id,True
+draw.io,https://macsoftpark.net/draw-io/,Graphics & Design,32.8.0,separate builds,13,True,,DRAW.IO LTD,developer_id,True
 Dropbox,https://macsoftpark.net/dropbox/,Files & Cloud,281.4.5455,separate builds,10.13,True,,"Dropbox, Inc.",developer_id,True
 Dropzone,https://macsoftpark.net/dropzone/,Utilities,,universal,13,False,,,,False
-DuckDuckGo,https://macsoftpark.net/duckduckgo-browser/,Browsers,1.218.0,universal,12,True,,"Duck Duck Go, Inc.",developer_id,True
+DuckDuckGo,https://macsoftpark.net/duckduckgo-browser/,Browsers,1.218.0,universal,12.3,True,,"Duck Duck Go, Inc.",developer_id,True
 DxO PhotoLab,https://macsoftpark.net/dxo-photolab/,Graphics & Design,,universal,15.7,False,,,,False
 EaseUS Data Recovery Wizard,https://macsoftpark.net/easeus-data-recovery/,Utilities,,universal,10.14.6,False,,,,False
 Easydict,https://macsoftpark.net/easydict/,Productivity,2.26.0,universal,13,True,,Canglong Dai,developer_id,True
 Eclipse IDE,https://macsoftpark.net/eclipse-java/,Developer Tools,4.41,separate builds,11,True,,"Eclipse Foundation, Inc.",developer_id,True
 Eclipse Memory Analyzer,https://macsoftpark.net/memoryanalyzer/,Developer Tools,1.17.0.20260601,separate builds,11,True,,"Eclipse Foundation, Inc.",developer_id,True
-electerm,https://macsoftpark.net/electerm/,Developer Tools,5.20.0,separate builds,13,True,,Xudong ZHAO,developer_id,True
+electerm,https://macsoftpark.net/electerm/,Developer Tools,6.0.6,separate builds,13,True,,Xudong ZHAO,developer_id,True
 Element,https://macsoftpark.net/element/,Communication,1.12.36,universal,13,True,,Vector Creations Limited,developer_id,True
 Elgato Stream Deck,https://macsoftpark.net/elgato-stream-deck/,Utilities,7.6.1.23033,universal,13,True,,"Corsair Memory, Inc.",developer_id,True
 Elmedia Player,https://macsoftpark.net/elmedia-player/,Video,8.24,universal,10.13,True,,"Electronic Team, Inc.",developer_id,True
@@ -178,7 +178,7 @@ ExpressVPN,https://macsoftpark.net/expressvpn/,Security & Privacy,14.3.1.15429,u
 f.lux,https://macsoftpark.net/flux/,Utilities,42.5,universal,10.9,True,,Michael Herf,developer_id,True
 Fantastical,https://macsoftpark.net/fantastical/,Productivity,4.2.5,universal,12,True,,Flexibits Inc.,developer_id,True
 Feishu,https://macsoftpark.net/feishu/,Productivity,8.9.13,separate builds,11,True,,"Beijing Feishu Technology Co., Ltd.",developer_id,True
-Figma,https://macsoftpark.net/figma/,Graphics & Design,126.11.11,separate builds,10.12,True,,"Figma, Inc.",developer_id,True
+Figma,https://macsoftpark.net/figma/,Graphics & Design,126.12.8,separate builds,10.12,True,,"Figma, Inc.",developer_id,True
 Final Cut Pro,https://macsoftpark.net/final-cut-pro/,Video,13.0,universal,26.6,False,,,,False
 FineTune,https://macsoftpark.net/finetune/,Audio,1.9.0,universal,15,True,,Ronit Singh,developer_id,True
 Finicky,https://macsoftpark.net/finicky/,Utilities,4.2.2,universal,12,True,,John Sterling,developer_id,True
@@ -204,7 +204,7 @@ Gemini,https://macsoftpark.net/google-gemini/,AI,1.150.3.1601,Apple Silicon only
 Ghostty,https://macsoftpark.net/ghostty/,Developer Tools,1.4.0,universal,13,True,,Mitchell Hashimoto,developer_id,True
 GIMP,https://macsoftpark.net/gimp/,Graphics & Design,3.2.8,separate builds,11,True,,GNOME Foundation,developer_id,True
 GitButler,https://macsoftpark.net/gitbutler/,Developer Tools,0.23.5,separate builds,10.13,True,,GitButler Inc,developer_id,True
-GitHub Copilot app,https://macsoftpark.net/github-copilot/,Developer Tools,1.5.0,separate builds,10.13,True,,GitHub,developer_id,True
+GitHub Copilot app,https://macsoftpark.net/github-copilot/,Developer Tools,1.6.1,separate builds,10.13,True,,GitHub,developer_id,True
 GitHub Copilot for Xcode,https://macsoftpark.net/github-copilot-for-xcode/,Developer Tools,0.51.0,universal,13,True,,GitHub,developer_id,True
 GitHub Desktop,https://macsoftpark.net/github-desktop/,Developer Tools,3.7.1-534cde99,separate builds,13,True,,GitHub,developer_id,True
 GitKraken,https://macsoftpark.net/gitkraken/,Developer Tools,12.7.1,separate builds,13,True,,"Axosoft, LLC",developer_id,True
@@ -221,17 +221,17 @@ Gqrx,https://macsoftpark.net/gqrx/,Audio,2.17.7,separate builds,13,True,,Clayton
 Gram,https://macsoftpark.net/gram/,Developer Tools,3.7.0,separate builds,10.15.7,True,,Ziran AB,developer_id,True
 Grammarly,https://macsoftpark.net/grammarly/,Productivity,1.215.0.0,universal,11,True,,"Grammarly, Inc",developer_id,True
 GrandPerspective,https://macsoftpark.net/grandperspective/,Utilities,3.8.1,universal,14,True,,Erwin Bonsma,developer_id,True
-GrandTotal,https://macsoftpark.net/grandtotal/,Office,10.1.0.9,universal,10.15,True,,Stefan Fuerst,developer_id,True
+GrandTotal,https://macsoftpark.net/grandtotal/,Office,10.1.0.15,universal,10.15,True,,Stefan Fuerst,developer_id,True
 Granola,https://macsoftpark.net/granola/,Productivity,7.891.3,universal,14.2,True,,Granola Labs Ltd,developer_id,True
 GraphicConverter,https://macsoftpark.net/graphicconverter/,Graphics & Design,12.5.4,universal,10.13,True,,Lemke Software GmbH,developer_id,True
-Grok Build,https://macsoftpark.net/grok-build/,Developer Tools,3.32.25,separate builds,12,True,,Hilary Stout,developer_id,True
+Grok Build,https://macsoftpark.net/grok-build/,Developer Tools,3.33.17,separate builds,12,True,,Hilary Stout,developer_id,True
 Halloy,https://macsoftpark.net/halloy/,Communication,2026.10,universal,11,True,,Peter Gammelgaard,developer_id,True
 Hammerspoon,https://macsoftpark.net/hammerspoon/,Utilities,1.1.1,universal,13,True,,Chris Jones,developer_id,True
 HandBrake,https://macsoftpark.net/handbrake/,Video,1.11.2,universal,10.13,True,,I.D.&.A. di Galassi Damiano & C. S.a.s.,developer_id,True
 Handy,https://macsoftpark.net/handy/,AI,0.10.2,separate builds,13,True,,Christopher Pais,developer_id,True
 Hazel,https://macsoftpark.net/hazel/,Utilities,6.1.2,universal,13,True,,"Noodlesoft, LLC",developer_id,True
 Headlamp,https://macsoftpark.net/headlamp/,Developer Tools,0.46.0,separate builds,12,True,,"LF Open Source, LLC",developer_id,True
-Helium,https://macsoftpark.net/helium-browser/,Browsers,0.22.5.1,separate builds,13,True,,imput LLC,developer_id,True
+Helium,https://macsoftpark.net/helium-browser/,Browsers,0.22.6.1,separate builds,13,True,,imput LLC,developer_id,True
 Heroic Games Launcher,https://macsoftpark.net/heroic-games-launcher/,Games,2.22.4,separate builds,14,True,,Flavio Lima,developer_id,True
 Hex Fiend,https://macsoftpark.net/hex-fiend/,Developer Tools,2.18.1,universal,10.14,True,,Kevin Wojniak,developer_id,True
 Hex,https://macsoftpark.net/hex/,AI,3.5.2,Apple Silicon only,15,True,,"Anomaly Innovations, Inc.",developer_id,True
@@ -254,7 +254,7 @@ Infuse,https://macsoftpark.net/infuse/,Video,8.5.11,,15,False,,,,False
 Inkscape,https://macsoftpark.net/inkscape/,Graphics & Design,1.4.4,separate builds,11.3,True,,Rene de Hesselle,developer_id,True
 Input Source Pro,https://macsoftpark.net/input-source-pro/,Utilities,2.14.0,universal,12,True,,Runju Huang,developer_id,True
 Insomnia,https://macsoftpark.net/insomnia/,Developer Tools,13.5.0,universal,12,True,,Kong Inc.,developer_id,True
-IntelliJ IDEA,https://macsoftpark.net/intellij-idea/,Developer Tools,2026.3.0.1,separate builds,10.13,True,,JetBrains s.r.o.,developer_id,True
+IntelliJ IDEA,https://macsoftpark.net/intellij-idea/,Developer Tools,2026.3.1,separate builds,10.13,True,,JetBrains s.r.o.,developer_id,True
 IPTVnator,https://macsoftpark.net/iptvnator/,Video,0.25.0,separate builds,12,True,,Sergej Tschigraj,developer_id,True
 iStat Menus,https://macsoftpark.net/istat-menus/,Utilities,7.50.3,universal,13.5,True,,Bjango Pty Ltd,developer_id,True
 iTerm2,https://macsoftpark.net/iterm2/,Developer Tools,3.7.9,universal,13,True,,GEORGE NACHMAN,developer_id,True
@@ -266,7 +266,7 @@ Jellyfin Media Player,https://macsoftpark.net/jellyfin-media-player/,Video,1.12.
 JetBrains Toolbox,https://macsoftpark.net/jetbrains-toolbox/,Developer Tools,3.10,separate builds,14,True,,JetBrains s.r.o.,developer_id,True
 Joplin,https://macsoftpark.net/joplin/,Productivity,3.7.24,separate builds,12,True,,Laurent Cozic,developer_id,True
 Jump Desktop Connect,https://macsoftpark.net/jump-desktop-connect/,Virtualization & Remote,10.15.28,universal,10.15,True,,PhaseFive Systems,developer_id,True
-Kaleidoscope,https://macsoftpark.net/kaleidoscope/,Developer Tools,7.1.1,universal,13,True,,Leitmotif GmbH,developer_id,True
+Kaleidoscope,https://macsoftpark.net/kaleidoscope/,Developer Tools,7.1.2,universal,13,True,,Leitmotif GmbH,developer_id,True
 Kap,https://macsoftpark.net/kap/,Video,3.6.0,separate builds,12,True,,Wulkano AS,developer_id,True
 Karabiner-Elements,https://macsoftpark.net/karabiner-elements/,Utilities,17.0.0,universal,13,True,,Fumihiko Takayama,developer_id,True
 Kate,https://macsoftpark.net/kate/,Developer Tools,26.12,separate builds,13,True,,K Desktop Environment e.V.,developer_id,True
@@ -283,6 +283,7 @@ KeyClu,https://macsoftpark.net/keyclu/,Utilities,0.33,universal,11,True,,Sergii 
 Keynote,https://macsoftpark.net/keynote/,Office,16.0,,26,False,,,,False
 KiCad,https://macsoftpark.net/kicad/,Graphics & Design,10.0.8,universal,12,True,,KiCad Services Corporation,developer_id,True
 Kid3,https://macsoftpark.net/kid3/,Audio,3.10.2,separate builds,13,True,,K Desktop Environment e.V.,developer_id,True
+Kindle,https://macsoftpark.net/kindle/,Productivity,7.72,,14,False,,,,False
 Kiro,https://macsoftpark.net/kiro/,Developer Tools,1.6.32,separate builds,13,True,,AMZN Mobile LLC,developer_id,True
 kitty,https://macsoftpark.net/kitty/,Developer Tools,0.51.1,universal,12,True,,Kovid Goyal,developer_id,True
 KnockKnock,https://macsoftpark.net/knockknock/,Security & Privacy,4.1.0,universal,10.15,True,,"Objective-See, LLC",developer_id,True
@@ -296,20 +297,20 @@ LaunchOS,https://macsoftpark.net/launchos/,Utilities,2.5.0,universal,26,True,,Re
 Ledger Wallet,https://macsoftpark.net/ledger-wallet/,Productivity,4.30.0,universal,13,True,,Ledger SAS,developer_id,True
 Lens,https://macsoftpark.net/lens/,Developer Tools,2026.11.261430,separate builds,13,True,,Kontena Oy,developer_id,True
 LibreOffice,https://macsoftpark.net/libreoffice/,Office,26.8.3,separate builds,11,True,,The Document Foundation,developer_id,True
-LibreWolf,https://macsoftpark.net/librewolf/,Browsers,161.0,separate builds,10.15,True,,Calibour Limited,developer_id,True
+LibreWolf,https://macsoftpark.net/librewolf/,Browsers,161.0.1,separate builds,10.15,True,,Calibour Limited,developer_id,True
 LidAngleSensor,https://macsoftpark.net/lidanglesensor/,Utilities,1.1,universal,14,True,,Sam Gold,developer_id,True
 Linear,https://macsoftpark.net/linear/,Productivity,1.32.8,universal,13,True,,"Linear Orbit, Inc.",developer_id,True
 LinearMouse,https://macsoftpark.net/linearmouse/,Utilities,0.13.0,universal,10.15,True,,Jiahao Lu,developer_id,True
 Little Snitch,https://macsoftpark.net/little-snitch/,Security & Privacy,6.5,universal,14,True,,Objective Development Software GmbH,developer_id,True
-Llama,https://macsoftpark.net/llama/,AI,0.49.0,Apple Silicon only,15,True,,Caret.io OOD,developer_id,True
-LM Studio Bionic,https://macsoftpark.net/lm-studio-bionic/,AI,1.2.3,Apple Silicon only,12,True,,Element Labs Inc,developer_id,True
+Llama,https://macsoftpark.net/llama/,AI,0.50.0,Apple Silicon only,15,True,,Caret.io OOD,developer_id,True
+LM Studio Bionic,https://macsoftpark.net/lm-studio-bionic/,AI,1.2.4,Apple Silicon only,12,True,,Element Labs Inc,developer_id,True
 LM Studio,https://macsoftpark.net/lm-studio/,AI,0.4.29,Apple Silicon only,14,True,,Element Labs Inc,developer_id,True
 Local,https://macsoftpark.net/local-wp/,Developer Tools,10.2.0,separate builds,12,True,,"WPEngine, Inc.",developer_id,True
 LocalSend,https://macsoftpark.net/localsend/,Files & Cloud,1.19.0,universal,11,True,,Tien Do Nam,developer_id,True
-Logi Options+,https://macsoftpark.net/logi-options-plus/,Utilities,2.9.1013853,universal,,False,,,,False
+Logi Options+,https://macsoftpark.net/logi-options-plus/,Utilities,3.0.1033034,universal,,False,,,,False
 Logic Pro,https://macsoftpark.net/logic-pro/,Audio,13.0,Apple Silicon only,26.1,False,,,,False
 Logitech G HUB,https://macsoftpark.net/logitech-g-hub/,Utilities,2026.8.1032159,separate builds,14,False,,,,False
-Logseq,https://macsoftpark.net/logseq/,Productivity,2.0.2,separate builds,12,True,,Logseq Inc.,developer_id,True
+Logseq,https://macsoftpark.net/logseq/,Productivity,2.0.3,separate builds,12,True,,Logseq Inc.,developer_id,True
 Loom,https://macsoftpark.net/loom/,Video,0.389.1,separate builds,12,True,,"Loom, Inc",developer_id,True
 Loop,https://macsoftpark.net/loop/,Productivity,1.4.2,universal,13,True,,Kai Azim,developer_id,True
 Loopback,https://macsoftpark.net/loopback/,Audio,2.5.1,universal,14.5,True,,"Rogue Amoeba Software, Inc.",developer_id,True
@@ -328,22 +329,22 @@ macshot,https://macsoftpark.net/macshot/,Utilities,4.4.0,universal,12,True,,PAOL
 MacTeX,https://macsoftpark.net/mactex/,Office,2026.0324,universal,11,False,,,,False
 macUSB,https://macsoftpark.net/macusb/,Utilities,2.6,universal,14.6,True,,Krystian Pierz,developer_id,True
 MacVim,https://macsoftpark.net/macvim/,Developer Tools,184,universal,10.13,True,,Yee Cheng Chin,developer_id,True
-MacWhisper,https://macsoftpark.net/macwhisper/,AI,16.0.1,universal,15,True,,Jordi Bruin,developer_id,True
+MacWhisper,https://macsoftpark.net/macwhisper/,AI,16.1,universal,15,True,,Jordi Bruin,developer_id,True
 Magnet,https://macsoftpark.net/magnet/,Utilities,3.0.7,,13,False,,,,False
 Malwarebytes,https://macsoftpark.net/malwarebytes/,Security & Privacy,5.30.0.4351,,12,False,,,,False
-Marked,https://macsoftpark.net/marked/,Office,3.2.39,universal,12.4,True,,Brett Terpstra,developer_id,True
+Marked,https://macsoftpark.net/marked/,Office,3.2.40,universal,12.4,True,,Brett Terpstra,developer_id,True
 MarkEdit,https://macsoftpark.net/markedit/,Productivity,1.37.1,universal,26,True,,YING ZHONG,developer_id,True
 Marta,https://macsoftpark.net/marta/,Files & Cloud,0.8.2,universal,11,True,,Yan Zhulanow,developer_id,True
 Mathematica,https://macsoftpark.net/mathematica/,Productivity,,universal,13.5,False,,,,False
 MATLAB,https://macsoftpark.net/matlab/,Developer Tools,,Apple Silicon only,15,False,,,,False
-Mattermost,https://macsoftpark.net/mattermost/,Communication,6.4.0,separate builds,15,True,,"Mattermost, Inc.",developer_id,True
+Mattermost,https://macsoftpark.net/mattermost/,Communication,6.4.1,separate builds,15,True,,"Mattermost, Inc.",developer_id,True
 MediaHuman YouTube Downloader,https://macsoftpark.net/mediahuman-youtube-downloader/,Video,3.9.24,separate builds,10.12,True,,Viatcheslav Parygin,developer_id,True
 MediaInfo,https://macsoftpark.net/mediainfo/,Video,26.10,universal,10.10,True,,MediaArea.net,developer_id,True
 MeetingBar,https://macsoftpark.net/meetingbar/,Productivity,5.0.0,universal,12,True,,Andrii Leitsius,developer_id,True
-MEGAsync,https://macsoftpark.net/megasync/,Files & Cloud,6.7.1.0,separate builds,10.15,True,,Mega Limited,developer_id,True
+MEGAsync,https://macsoftpark.net/megasync/,Files & Cloud,7.0.0.3,separate builds,12,True,,Mega Limited,developer_id,True
 Meld,https://macsoftpark.net/meld/,Developer Tools,3.22.3+105,separate builds,11.3,True,,Rene de Hesselle,developer_id,True
 MeshLab,https://macsoftpark.net/meshlab/,Graphics & Design,2025.07,separate builds,11,True,,Visual Computing Lab - ISTI - CNR,developer_id,True
-Microsoft Edge,https://macsoftpark.net/microsoft-edge/,Browsers,158.0.4370.45,universal,13,True,,Microsoft Corporation,developer_id,True
+Microsoft Edge,https://macsoftpark.net/microsoft-edge/,Browsers,158.0.4370.61,universal,13,True,,Microsoft Corporation,developer_id,True
 Microsoft Excel,https://macsoftpark.net/microsoft-excel/,Office,16.115.26112915,universal,15,True,,Microsoft Corporation,developer_id,True
 Microsoft Office,https://macsoftpark.net/microsoft-office/,Office,16.115.26112915,universal,15,False,,,,False
 Microsoft OneNote,https://macsoftpark.net/microsoft-onenote/,Office,16.115.26112915,universal,15,True,,Microsoft Corporation,developer_id,True
@@ -363,7 +364,7 @@ Mole,https://macsoftpark.net/mole/,Utilities,1.22.0,universal,14,True,,wei tang,
 MongoDB Compass,https://macsoftpark.net/mongodb-compass/,Developer Tools,1.53.4,separate builds,14,True,,"MongoDB, Inc.",developer_id,True
 MonitorControl,https://macsoftpark.net/monitorcontrol/,Utilities,4.4.0,universal,10.15,True,,Istvan Toth,developer_id,True
 Moonlight,https://macsoftpark.net/moonlight/,Games,6.2.0,universal,13,True,,Cameron Gutman,developer_id,True
-Mos,https://macsoftpark.net/mos/,Utilities,4.2.1,universal,10.13,True,,BIAO CHEN,developer_id,True
+Mos,https://macsoftpark.net/mos/,Utilities,4.4.1,universal,10.13,True,,BIAO CHEN,developer_id,True
 Motion,https://macsoftpark.net/motion/,Video,7.0,universal,26.6,False,,,,False
 Motrix,https://macsoftpark.net/motrix/,Files & Cloud,2.5.2,separate builds,13,True,,Xian Gen Wu,developer_id,True
 Mountain Duck,https://macsoftpark.net/mountain-duck/,Files & Cloud,5.4.0,universal,13,True,,David Kocher,developer_id,True
@@ -375,10 +376,10 @@ MQTTX,https://macsoftpark.net/mqttx/,Developer Tools,1.13.3,separate builds,12,T
 Mullvad Browser,https://macsoftpark.net/mullvad-browser/,Browsers,16.0.3,universal,15,True,,"The Tor Project, Inc",developer_id,True
 Mullvad VPN,https://macsoftpark.net/mullvad-vpn/,Security & Privacy,2026.6,universal,15,True,,Mullvad VPN AB,developer_id,True
 Multipass,https://macsoftpark.net/multipass/,Virtualization & Remote,1.17.2,universal,14,True,,Canonical Group Limited,developer_id,True
-MuseScore,https://macsoftpark.net/musescore/,Audio,4.7.7.261109195,universal,11,True,,MuseScore,developer_id,True
+MuseScore,https://macsoftpark.net/musescore/,Audio,4.7.8.261202124,universal,11,True,,MuseScore,developer_id,True
 MusicBrainz Picard,https://macsoftpark.net/musicbrainz-picard/,Audio,3.0.6,separate builds,13,True,,MetaBrainz Foundation Inc.,developer_id,True
 MySQL Workbench,https://macsoftpark.net/mysql-workbench/,Developer Tools,26.10.0,Apple Silicon only,12,True,,"Oracle America, Inc.",developer_id,True
-Native Access,https://macsoftpark.net/native-access/,Audio,3.26.0,separate builds,13,True,,Native Instruments GmbH,developer_id,True
+Native Access,https://macsoftpark.net/native-access/,Audio,3.27.0,separate builds,13,True,,Native Instruments GmbH,developer_id,True
 Navicat Premium,https://macsoftpark.net/navicat-premium/,Developer Tools,,separate builds,14,False,,,,False
 NeoHtop,https://macsoftpark.net/neohtop/,Utilities,1.3.0,separate builds,10.13,True,,Abdenasser Elidrissi,developer_id,True
 Neovide,https://macsoftpark.net/neovide/,Developer Tools,0.17.6,separate builds,12,True,,ALEXSANDE FALCUCCI DOS SANTOS,developer_id,True
@@ -386,7 +387,7 @@ NetEase Cloud Music,https://macsoftpark.net/netease-music/,Audio,3.1.9,universal
 NetNewsWire,https://macsoftpark.net/netnewswire/,Productivity,7.3.1,universal,15,True,,Brent Simmons,developer_id,True
 Nextcloud,https://macsoftpark.net/nextcloud/,Files & Cloud,35.0.5,universal,13,True,,Nextcloud GmbH,developer_id,True
 NoMachine,https://macsoftpark.net/nomachine/,Virtualization & Remote,9.8.2_1,universal,10.9,False,,,,False
-NordVPN,https://macsoftpark.net/nordvpn/,Security & Privacy,10.16.0,universal,14,True,,Nordvpn S.A.,developer_id,True
+NordVPN,https://macsoftpark.net/nordvpn/,Security & Privacy,10.17.0,universal,14,True,,Nordvpn S.A.,developer_id,True
 Notion Calendar,https://macsoftpark.net/notion-calendar/,Productivity,1.144.0,separate builds,13,True,,"Notion Labs, Incorporated",developer_id,True
 Notion,https://macsoftpark.net/notion/,Productivity,7.46.0,separate builds,13,True,,"Notion Labs, Incorporated",developer_id,True
 noTunes,https://macsoftpark.net/notunes/,Utilities,3.5,universal,10.14,True,,Twisted Digital Ltd.,developer_id,True
@@ -395,27 +396,27 @@ Numbers,https://macsoftpark.net/numbers/,Office,16.0,,26,False,,,,False
 Numi,https://macsoftpark.net/numi/,Productivity,3.35.743,universal,10.13,True,,DMITRY NIKOLAEV,developer_id,True
 OBS Studio,https://macsoftpark.net/obs-studio/,Video,33.0.3,separate builds,13,True,,Wizards of OBS LLC,developer_id,True
 Obsidian,https://macsoftpark.net/obsidian/,Productivity,1.15.1,universal,12,True,,Dynalist Inc.,developer_id,True
-Ollama,https://macsoftpark.net/ollama/,AI,0.40.19,universal,14,True,,"Infra Technologies, Inc",developer_id,True
+Ollama,https://macsoftpark.net/ollama/,AI,0.40.20,universal,14,True,,"Infra Technologies, Inc",developer_id,True
 OmniDiskSweeper,https://macsoftpark.net/omnidisksweeper/,Utilities,1.16,universal,11,True,,The Omni Group,developer_id,True
 OmniFocus,https://macsoftpark.net/omnifocus/,Productivity,4.10.2,universal,15.2,True,,The Omni Group,developer_id,True
-OmniWM,https://macsoftpark.net/omniwm/,Utilities,0.8.0,Apple Silicon only,26,True,,Oliver Nikolic,developer_id,True
+OmniWM,https://macsoftpark.net/omniwm/,Utilities,0.9.0,Apple Silicon only,26,True,,Oliver Nikolic,developer_id,True
 OneDrive,https://macsoftpark.net/onedrive/,Files & Cloud,26.213.1101.0009,universal,15,True,,Microsoft Corporation,developer_id,True
 ONLYOFFICE,https://macsoftpark.net/onlyoffice/,Office,10.0.0,separate builds,10.13,True,,Ascensio System SIA,developer_id,True
 OnlySwitch,https://macsoftpark.net/onlyswitch/,Utilities,3.7.0,universal,14,True,,Bo Liu,developer_id,True
 OnyX,https://macsoftpark.net/onyx/,Utilities,5.1.2,Apple Silicon only,27,True,5.0.6,Joel BARRIERE,developer_id,True
 Open WebUI,https://macsoftpark.net/open-webui/,AI,0.1.4,separate builds,13,True,,Open WebUI Inc.,developer_id,True
-OpenClaw,https://macsoftpark.net/openclaw/,AI,2026.12.1,universal,26,True,,OpenClaw Foundation,developer_id,True
-OpenCode,https://macsoftpark.net/opencode-desktop/,Developer Tools,2.4.3,separate builds,13,True,,"Anomaly Innovations, Inc.",developer_id,True
+OpenClaw,https://macsoftpark.net/openclaw/,AI,2026.12.2,universal,26,True,,OpenClaw Foundation,developer_id,True
+OpenCode,https://macsoftpark.net/opencode-desktop/,Developer Tools,2.4.4,separate builds,13,True,,"Anomaly Innovations, Inc.",developer_id,True
 OpenInTerminal,https://macsoftpark.net/openinterminal/,Utilities,2.3.9,universal,10.13,True,,Jianing Wang,developer_id,True
 OpenLogi,https://macsoftpark.net/openlogi/,Utilities,0.9.0,separate builds,13,True,,AprilNEA LLC,developer_id,True
 OpenMTP,https://macsoftpark.net/openmtp/,Files & Cloud,3.3.0,separate builds,10.14,True,,Ganesh Rathinavel,developer_id,True
 OpenPencil,https://macsoftpark.net/openpencil/,Graphics & Design,0.17.0,separate builds,13,True,,Danila Poyarkov,developer_id,True
 OpenSuperWhisper,https://macsoftpark.net/opensuperwhisper/,AI,0.1.0,Apple Silicon only,14,True,,Kornienko Vyacheslav,developer_id,True
-OpenUsage,https://macsoftpark.net/openusage/,Developer Tools,0.8.0,universal,15,True,,SUNSTORY LLC,developer_id,True
+OpenUsage,https://macsoftpark.net/openusage/,Developer Tools,0.8.1,universal,15,True,,SUNSTORY LLC,developer_id,True
 OpenVPN Connect,https://macsoftpark.net/openvpn-connect/,Security & Privacy,3.9.1,separate builds,12,True,,OpenVPN Inc.,developer_id,True
 OpenWebStart,https://macsoftpark.net/openwebstart/,Utilities,1.14.1,separate builds,10.15,False,,,,False
 OpenWhispr,https://macsoftpark.net/openwhispr/,AI,1.12.2,separate builds,12,True,,Gizmo Labs Inc.,developer_id,True
-Opera,https://macsoftpark.net/opera/,Browsers,141.0.6089.33,universal,13,True,,Opera Software AS,developer_id,True
+Opera,https://macsoftpark.net/opera/,Browsers,141.0.6089.55,universal,13,True,,Opera Software AS,developer_id,True
 OrbStack,https://macsoftpark.net/orbstack/,Virtualization & Remote,2.2.5,separate builds,14,True,,"Orbital Labs, LLC (U.S.)",developer_id,True
 OrcaSlicer,https://macsoftpark.net/orcaslicer/,Graphics & Design,2.5.3,universal,10.15,True,,Li Jiang,developer_id,True
 Orchard,https://macsoftpark.net/orchard/,Virtualization & Remote,2.7.1,Apple Silicon only,26,False,,Andrew Waters,developer_id,True
@@ -451,7 +452,7 @@ PopClip,https://macsoftpark.net/popclip/,Utilities,2026.11,universal,13.5,True,,
 Porting Kit,https://macsoftpark.net/porting-kit/,Virtualization & Remote,6.7.0,separate builds,12,True,,Vitor Marques de Miranda,developer_id,True
 Postgres.app,https://macsoftpark.net/postgres-app/,Developer Tools,3.0,universal,11,True,,Jakob Egger,developer_id,False
 Postico,https://macsoftpark.net/postico/,Developer Tools,2.3.5,universal,14,True,,Jakob Egger,developer_id,True
-Postman,https://macsoftpark.net/postman/,Developer Tools,12.39.4,separate builds,12,True,,"Postdot Technologies, Inc",developer_id,True
+Postman,https://macsoftpark.net/postman/,Developer Tools,12.39.5,separate builds,12,True,,"Postdot Technologies, Inc",developer_id,True
 Prism Launcher,https://macsoftpark.net/prism-launcher/,Games,12.0.0,universal,12,True,,Sefa Eyeoglu,developer_id,True
 Pritunl,https://macsoftpark.net/pritunl/,Security & Privacy,1.4.4823.50,universal,,True,,"Pritunl, Inc.",developer_id,True
 Proton Drive,https://macsoftpark.net/proton-drive/,Files & Cloud,3.1.1,universal,13,True,,Proton AG,developer_id,True
@@ -462,7 +463,7 @@ Proton VPN,https://macsoftpark.net/proton-vpn/,Security & Privacy,6.5.2,universa
 Proxyman,https://macsoftpark.net/proxyman/,Developer Tools,26.6.1,universal,14,True,,TablePlus Inc,developer_id,True
 PrusaSlicer,https://macsoftpark.net/prusaslicer/,Graphics & Design,2.9.7,universal,10.13,True,,Prusa Research a.s.,developer_id,True
 PureMac,https://macsoftpark.net/puremac/,Utilities,3.4.0,universal,13,True,,Moamen Basel,developer_id,True
-Purge,https://macsoftpark.net/purge/,Utilities,1.19.0,universal,13,True,,Jithin Sabu,developer_id,True
+Purge,https://macsoftpark.net/purge/,Utilities,1.20.0,universal,13,True,,Jithin Sabu,developer_id,True
 PyCharm,https://macsoftpark.net/pycharm/,Developer Tools,2026.3.0.2,separate builds,10.13,True,,JetBrains s.r.o.,developer_id,True
 qBittorrent,https://macsoftpark.net/qbittorrent/,Files & Cloud,5.2.3,universal,13,True,,,other,False
 QCAD,https://macsoftpark.net/qcad/,Graphics & Design,3.33.1,separate builds,12,True,,RibbonSoft GmbH,developer_id,True
@@ -478,10 +479,10 @@ Raindrop.io,https://macsoftpark.net/raindrop/,Productivity,5.8.7,separate builds
 Rancher Desktop,https://macsoftpark.net/rancher-desktop/,Virtualization & Remote,1.25.0,separate builds,13,True,,SUSE LLC,developer_id,True
 Raspberry Pi Imager,https://macsoftpark.net/raspberry-pi-imager/,Utilities,2.0.12,universal,13,True,,RASPBERRY PI LTD,developer_id,True
 RawTherapee,https://macsoftpark.net/rawtherapee/,Graphics & Design,5.13,universal,12,False,,,,False
-Raycast,https://macsoftpark.net/raycast/,Productivity,2.15.0.0,Apple Silicon only,26,True,,Raycast Technologies Inc,developer_id,True
+Raycast,https://macsoftpark.net/raycast/,Productivity,2.15.1.0,Apple Silicon only,26,True,,Raycast Technologies Inc,developer_id,True
 React Native Debugger,https://macsoftpark.net/react-native-debugger/,Developer Tools,0.14.0,universal,10.13,True,,FUGOOD CORP.,developer_id,True
 Reactotron,https://macsoftpark.net/reactotron/,Developer Tools,3.11.0,separate builds,10.15,True,,InfiniteRed LLC,developer_id,True
-Readwise Reader,https://macsoftpark.net/readwise-reader/,Productivity,0.1.3648,universal,10.13,True,,"Readwise, Inc",developer_id,True
+Readwise Reader,https://macsoftpark.net/readwise-reader/,Productivity,0.1.3679,universal,10.13,True,,"Readwise, Inc",developer_id,True
 RealVNC Connect Viewer,https://macsoftpark.net/realvnc-viewer/,Virtualization & Remote,8.6.2,universal,12,True,,RealVNC Limited,developer_id,True
 REAPER,https://macsoftpark.net/reaper/,Audio,7.86,universal,10.9,True,,Cockos Incorporated,developer_id,True
 Rectangle,https://macsoftpark.net/rectangle/,Productivity,2.0.5,universal,14,True,,Ryan Hanson,developer_id,True
@@ -512,7 +513,7 @@ Shortcat,https://macsoftpark.net/shortcat/,Utilities,0.12.2,universal,13,True,,J
 Shotcut,https://macsoftpark.net/shotcut/,Video,26.11.15,universal,12,True,,"Meltytech, LLC",developer_id,True
 Shottr,https://macsoftpark.net/shottr/,Utilities,1.10.0b,universal,12,True,,Max Kovalenko,developer_id,True
 Shutter Encoder,https://macsoftpark.net/shutter-encoder/,Video,20.5,Apple Silicon only,11.3,True,,Codebase Media UG (haftungsbeschrankt),developer_id,True
-Signal,https://macsoftpark.net/signal/,Communication,8.36.0,separate builds,13,True,,"Signal Messenger, LLC",developer_id,True
+Signal,https://macsoftpark.net/signal/,Communication,8.37.0,separate builds,13,True,,"Signal Messenger, LLC",developer_id,True
 Sketch,https://macsoftpark.net/sketch/,Graphics & Design,2026.4.1,universal,15,True,,Bohemian Coding,developer_id,True
 SketchUp,https://macsoftpark.net/sketchup/,Graphics & Design,2027.0.300.211,Apple Silicon only,15,True,,Trimble Inc.,developer_id,True
 Skim,https://macsoftpark.net/skim/,Office,1.7.20,universal,10.13,True,,Christiaan Hofman,developer_id,True
@@ -527,9 +528,9 @@ Soulver,https://macsoftpark.net/soulver/,Productivity,3.16.3,universal,14,True,,
 SoundSource,https://macsoftpark.net/soundsource/,Audio,6.2.0,universal,15,True,,"Rogue Amoeba Software, Inc.",developer_id,True
 SourceGit,https://macsoftpark.net/sourcegit/,Developer Tools,2026.25,separate builds,11,True,,Yitschak Ben Ezra,developer_id,True
 Sourcetree,https://macsoftpark.net/sourcetree/,Developer Tools,4.2.21,universal,10.15,True,,Atlassian Pty Ltd,developer_id,True
-Spark,https://macsoftpark.net/spark-mail/,Communication,3.33.1.141802,universal,13,True,,Readdle Technologies Limited,developer_id,True
+Spark,https://macsoftpark.net/spark-mail/,Communication,3.33.2.141870,universal,13,True,,Readdle Technologies Limited,developer_id,True
 Spokenly,https://macsoftpark.net/spokenly/,AI,2.36.6,universal,13.3,True,,Vadim Akhmerov,developer_id,True
-Spotify,https://macsoftpark.net/spotify/,Audio,1.3.11.2657,separate builds,13,True,,Spotify,developer_id,True
+Spotify,https://macsoftpark.net/spotify/,Audio,1.3.12.2781,separate builds,13,True,,Spotify,developer_id,True
 Squirrel,https://macsoftpark.net/squirrel/,Productivity,1.1.2,universal,13,True,,Yuncao Liu,developer_id,True
 Stats,https://macsoftpark.net/stats/,Utilities,3.1.2,universal,12,True,,Serhiy Mytrovtsiy,developer_id,True
 Status Trio,https://macsoftpark.net/status-trio/,Utilities,1.10.6,universal,13,True,,Zhanghong Liu,developer_id,True
@@ -554,10 +555,10 @@ T3 Code,https://macsoftpark.net/t3-code/,Developer Tools,0.1.13,separate builds,
 Tabby,https://macsoftpark.net/tabby/,Developer Tools,1.0.238,separate builds,12,True,,Syslink GmbH,developer_id,True
 TablePlus,https://macsoftpark.net/tableplus/,Developer Tools,27.4.0,universal,12,True,,TablePlus Inc,developer_id,True
 TablePro,https://macsoftpark.net/tablepro/,Developer Tools,0.88.0,universal,13,True,,Dat Ngo Quoc,developer_id,True
-Tailscale,https://macsoftpark.net/tailscale/,Security & Privacy,1.104.7,,13,False,,,,False
+Tailscale,https://macsoftpark.net/tailscale/,Security & Privacy,1.106.3,,13,False,,,,False
 Taphouse,https://macsoftpark.net/taphouse/,Developer Tools,1.5.9.3,universal,14,True,,ATHANASIOS CHONIAS,developer_id,True
 TeamViewer,https://macsoftpark.net/teamviewer/,Virtualization & Remote,15.82.6,separate builds,14,False,,,,False
-Telegram Desktop,https://macsoftpark.net/telegram-desktop/,Communication,7.4.7,universal,10.13,True,,Telegram FZ-LLC,developer_id,True
+Telegram Desktop,https://macsoftpark.net/telegram-desktop/,Communication,7.5.0,universal,10.13,True,,Telegram FZ-LLC,developer_id,True
 Telegram,https://macsoftpark.net/telegram/,Communication,13.4.0,universal,10.13,True,,TELEGRAM MESSENGER LLP,developer_id,True
 Tencent Lemon,https://macsoftpark.net/tencent-lemon/,Utilities,5.3.10,universal,10.11,True,,Tencent Technology (Shenzhen) Company Limited,developer_id,True
 Tencent Meeting,https://macsoftpark.net/tencent-meeting/,Communication,3.48.1.401,separate builds,10.11,True,,Tencent Technology (Shenzhen) Company Limited,developer_id,True
@@ -593,8 +594,8 @@ Ulysses,https://macsoftpark.net/ulysses/,Office,42.1,,15.4,False,,,,False
 Ungoogled Chromium,https://macsoftpark.net/ungoogled-chromium/,Browsers,157.0.8103.78-1.1,separate builds,13,True,,Qian Qian,developer_id,True
 Unity Hub,https://macsoftpark.net/unity-hub/,Developer Tools,4.0.2,separate builds,13,True,,Unity Technologies SF,developer_id,True
 UnnaturalScrollWheels,https://macsoftpark.net/unnaturalscrollwheels/,Utilities,1.4.2,universal,10.13,True,,Dan Oak,developer_id,True
-Unsloth Desktop,https://macsoftpark.net/unsloth/,AI,0.1.926-beta,Apple Silicon only,10.13,True,,Unsloth AI Inc.,developer_id,True
-Updatest,https://macsoftpark.net/updatest/,Utilities,3.1.1,universal,15,True,,Huge Ideas,developer_id,True
+Unsloth Desktop,https://macsoftpark.net/unsloth/,AI,0.1.927-beta,Apple Silicon only,10.13,True,,Unsloth AI Inc.,developer_id,True
+Updatest,https://macsoftpark.net/updatest/,Utilities,3.1.2,universal,15,True,,Huge Ideas,developer_id,True
 Upscayl,https://macsoftpark.net/upscayl/,AI,2.15.0,universal,12,True,,Mayank Sharma,developer_id,True
 UTM,https://macsoftpark.net/utm/,Virtualization & Remote,5.0.9-2,universal,12,True,,"Turing Software, LLC",developer_id,True
 UU Remote,https://macsoftpark.net/uu-remote/,Virtualization & Remote,4.49.1,universal,11,True,,Hangzhou Bobo Technology Co Ltd,developer_id,True
@@ -614,7 +615,7 @@ VoiceInk,https://macsoftpark.net/voiceink/,AI,2.27,universal,15,True,,Prakash Jo
 Vorssaint,https://macsoftpark.net/vorssaint/,Utilities,3.4.5,Apple Silicon only,14,True,,Pedro Gomes,developer_id,True
 VSCodium,https://macsoftpark.net/vscodium/,Developer Tools,1.143.17232,separate builds,12,True,,Baptiste Augrain,developer_id,True
 Wallspace,https://macsoftpark.net/wallspace/,Utilities,1.7.2,universal,15,True,,Tangent Labs LLP,developer_id,True
-Warp,https://macsoftpark.net/warp/,Developer Tools,0.2026.11.18.08.17.stable_06,separate builds,,False,,,,False
+Warp,https://macsoftpark.net/warp/,Developer Tools,0.2026.12.02.08.21.stable_02,separate builds,,False,,,,False
 Waterfox,https://macsoftpark.net/waterfox/,Browsers,6.7.9,universal,10.15,True,,BrowserWorks Ltd,developer_id,True
 Wave Terminal,https://macsoftpark.net/wave-terminal/,Developer Tools,0.14.5,separate builds,12,True,,Command Line Inc,developer_id,True
 Weasis,https://macsoftpark.net/weasis/,Graphics & Design,4.8.1,separate builds,,True,,Nicolas Roduit,developer_id,True
@@ -626,13 +627,13 @@ WeType,https://macsoftpark.net/wetype/,Productivity,3.0.3,universal,,True,,Tence
 WezTerm,https://macsoftpark.net/wezterm/,Developer Tools,20240203-110809,universal,10.9,True,,Wesley FURLONG,developer_id,True
 WhatCable,https://macsoftpark.net/whatcable/,Utilities,1.5.1,Apple Silicon only,14,False,,Darryl Morley,developer_id,True
 WhatsApp,https://macsoftpark.net/whatsapp/,Communication,26.48.19,universal,12,True,,WhatsApp Inc.,developer_id,True
-WiFi Explorer,https://macsoftpark.net/wifi-explorer/,Utilities,3.7,universal,13.5,True,,Intuitibits LLC,developer_id,True
+WiFi Explorer,https://macsoftpark.net/wifi-explorer/,Utilities,3.8,universal,13.5,True,,Intuitibits LLC,developer_id,True
 WiFiman Desktop,https://macsoftpark.net/wifiman/,Utilities,1.3.0,separate builds,13,True,,Ubiquiti Inc.,developer_id,True
 WinBox,https://macsoftpark.net/winbox/,Utilities,4.5,universal,12,True,,Mikrotikls SIA,developer_id,True
 Windows App,https://macsoftpark.net/windows-app/,Virtualization & Remote,11.4.5,universal,15,True,,Microsoft Corporation,developer_id,True
 Windscribe,https://macsoftpark.net/windscribe/,Security & Privacy,2.24.12,universal,,False,,,,False
 Wireshark,https://macsoftpark.net/wireshark/,Developer Tools,5.0.0,universal,12,True,,Wireshark Foundation,developer_id,True
-Wispr Flow,https://macsoftpark.net/wispr-flow/,AI,1.6.1689,separate builds,12,True,,Wispr AI INC,developer_id,True
+Wispr Flow,https://macsoftpark.net/wispr-flow/,AI,1.6.1710,separate builds,12,True,,Wispr AI INC,developer_id,True
 Wondershare Filmora,https://macsoftpark.net/wondershare-filmora/,Video,,separate builds,10.15,False,,,,False
 Wondershare Recoverit,https://macsoftpark.net/wondershare-recoverit/,Utilities,,separate builds,10.13,False,,,,False
 Wondershare UniConverter,https://macsoftpark.net/wondershare-uniconverter/,Video,18.0.5,separate builds,10.13,True,,"Wondershare Technology Group Co.,LTD",developer_id,True
