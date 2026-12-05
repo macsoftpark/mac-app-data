@@ -1,18 +1,18 @@
 # Mac apps: chips, minimum macOS, signature
 
-What the installer of each of 657 Mac apps is built for, read from the installer file itself:
+What the installer of each of 664 Mac apps is built for, read from the installer file itself:
 which chips the app runs on, the lowest macOS it declares, who signed it and whether Apple holds a
 notarization ticket for it. The apps were not run.
 
 The data comes from [MacSoftPark](https://macsoftpark.net/), a catalog of Mac software, and is refreshed every night.
-Last check: 2026-12-04.
+Last check: 2026-12-05.
 
 | Built for | Apps |
 | --- | --- |
-| One universal build for both chips | 399 |
-| Separate builds for Apple Silicon and Intel | 190 |
+| One universal build for both chips | 404 |
+| Separate builds for Apple Silicon and Intel | 191 |
 | Apple Silicon only | 39 |
-| Intel only | 5 |
+| Intel only | 6 |
 
 ## Files
 
@@ -30,6 +30,10 @@ Last check: 2026-12-04.
 | `last_release_for_intel_still_offered` | for Apple Silicon only apps: the earlier release the developer still offers for Intel Macs |
 | `signature` | developer_id, app_store, other (another certificate), adhoc or none; empty when the installer was not read |
 | `notarized_by_apple` | true when Apple's ticket service returned a notarization ticket for the app; false means no ticket was found, not that the app is unsafe |
+| `built_with` | electron, qt, cef, flutter, nwjs or catalyst when the app carries that framework; empty otherwise or when the installer was not read |
+| `runs_in_app_sandbox` | true or false as the signature's entitlements say; null when there is no signature to read |
+| `may_ask_for` | kinds of access the app announces in its Info.plist that it may ask for (camera, microphone, location, ...) |
+| `updates` | appstore; sparkle: the installer carries a Sparkle update feed; auto: Homebrew marks the app as updating itself; manual: neither |
 | `signed_by` | the name in the Developer ID certificate |
 
 ## Reading it
