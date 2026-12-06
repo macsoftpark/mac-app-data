@@ -1,17 +1,17 @@
 # Mac apps: chips, minimum macOS, signature
 
-What the installer of each of 664 Mac apps is built for, read from the installer file itself:
+What the installer of each of 665 Mac apps is built for, read from the installer file itself:
 which chips the app runs on, the lowest macOS it declares, who signed it and whether Apple holds a
 notarization ticket for it. The apps were not run.
 
 The data comes from [MacSoftPark](https://macsoftpark.net/), a catalog of Mac software, and is refreshed every night.
-Last check: 2026-12-05.
+Last check: 2026-12-06.
 
 | Built for | Apps |
 | --- | --- |
 | One universal build for both chips | 404 |
 | Separate builds for Apple Silicon and Intel | 191 |
-| Apple Silicon only | 39 |
+| Apple Silicon only | 40 |
 | Intel only | 6 |
 
 ## Files
