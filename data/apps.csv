@@ -303,7 +303,9 @@ LibreWolf,https://macsoftpark.net/librewolf/,Browsers,161.0.1,separate builds,10
 LidAngleSensor,https://macsoftpark.net/lidanglesensor/,Utilities,1.1,universal,14,True,,Sam Gold,developer_id,True,,False,[],manual
 Linear,https://macsoftpark.net/linear/,Productivity,1.32.9,universal,13,True,,"Linear Orbit, Inc.",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 LinearMouse,https://macsoftpark.net/linearmouse/,Utilities,0.13.0,universal,10.15,True,,Jiahao Lu,developer_id,True,,False,['bluetooth'],sparkle
+Linger,https://macsoftpark.net/linger/,Graphics & Design,,Apple Silicon only,14,False,,,,False,,,[],
 Little Snitch,https://macsoftpark.net/little-snitch/,Security & Privacy,6.5,universal,14,True,,Objective Development Software GmbH,developer_id,True,,False,['automation'],auto
+LiveAtlas,https://macsoftpark.net/liveatlas/,Utilities,1.3.9,Apple Silicon only,14.6,False,,,,False,,,[],appstore
 Llama,https://macsoftpark.net/llama/,AI,0.51.1,Apple Silicon only,15,True,,Caret.io OOD,developer_id,True,,False,[],sparkle
 LM Studio Bionic,https://macsoftpark.net/lm-studio-bionic/,AI,1.2.5,Apple Silicon only,12,True,,Element Labs Inc,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'local-network']",auto
 LM Studio,https://macsoftpark.net/lm-studio/,AI,0.4.30,Apple Silicon only,14,True,,Element Labs Inc,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",auto
@@ -620,6 +622,7 @@ VLC,https://macsoftpark.net/vlc/,Video,3.0.24,separate builds,10.7.5,True,,Video
 VMware Fusion,https://macsoftpark.net/vmware-fusion/,Virtualization & Remote,,universal,15,False,,,,False,,,[],
 VoiceInk,https://macsoftpark.net/voiceink/,AI,2.27,universal,15,True,,Prakash Joshi,developer_id,True,,False,"['microphone', 'automation']",sparkle
 Vorssaint,https://macsoftpark.net/vorssaint/,Utilities,3.4.5,Apple Silicon only,14,True,,Pedro Gomes,developer_id,True,,False,"['camera', 'microphone', 'system-audio', 'calendars', 'folders', 'volumes', 'bluetooth', 'automation']",auto
+Vostlinx,https://macsoftpark.net/vostlinx/,Productivity,,Apple Silicon only,14,False,,,,False,,,[],
 VSCodium,https://macsoftpark.net/vscodium/,Developer Tools,1.143.17232,separate builds,12,True,,Baptiste Augrain,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'local-network', 'automation']",auto
 Wallspace,https://macsoftpark.net/wallspace/,Utilities,1.7.2,universal,15,True,,Tangent Labs LLP,developer_id,True,,False,[],sparkle
 Warp,https://macsoftpark.net/warp/,Developer Tools,0.2026.12.02.08.21.stable_02,separate builds,,False,,,,False,,,[],auto

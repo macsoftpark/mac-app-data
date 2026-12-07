@@ -4,7 +4,7 @@
  "source": "https://macsoftpark.net/",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "MacSoftPark (https://macsoftpark.net/)",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "fields": {
   "built_for": "universal: one file for both chips; separate builds: one file per chip; Apple Silicon only; Intel only; empty: not determined",
   "minimum_macos": "lowest macOS the app runs on, as stated by the developer or declared by the app",
@@ -6039,6 +6039,23 @@
    "updates": "sparkle"
   },
   {
+   "app": "Linger",
+   "page": "https://macsoftpark.net/linger/",
+   "category": "Graphics & Design",
+   "version": "",
+   "built_for": "Apple Silicon only",
+   "minimum_macos": "14",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": ""
+  },
+  {
    "app": "Little Snitch",
    "page": "https://macsoftpark.net/little-snitch/",
    "category": "Security & Privacy",
@@ -6056,6 +6073,23 @@
     "automation"
    ],
    "updates": "auto"
+  },
+  {
+   "app": "LiveAtlas",
+   "page": "https://macsoftpark.net/liveatlas/",
+   "category": "Utilities",
+   "version": "1.3.9",
+   "built_for": "Apple Silicon only",
+   "minimum_macos": "14.6",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": "appstore"
   },
   {
    "app": "Llama",
@@ -12165,6 +12199,23 @@
     "automation"
    ],
    "updates": "auto"
+  },
+  {
+   "app": "Vostlinx",
+   "page": "https://macsoftpark.net/vostlinx/",
+   "category": "Productivity",
+   "version": "",
+   "built_for": "Apple Silicon only",
+   "minimum_macos": "14",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": ""
   },
   {
    "app": "VSCodium",
