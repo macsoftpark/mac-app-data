@@ -4,7 +4,7 @@
  "source": "https://macsoftpark.net/",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "MacSoftPark (https://macsoftpark.net/)",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "fields": {
   "built_for": "universal: one file for both chips; separate builds: one file per chip; Apple Silicon only; Intel only; empty: not determined",
   "minimum_macos": "lowest macOS the app runs on, as stated by the developer or declared by the app",
@@ -416,6 +416,44 @@
    "updates": "sparkle"
   },
   {
+   "app": "AgentsView",
+   "page": "https://macsoftpark.net/agentsview/",
+   "category": "AI",
+   "version": "0.50.0",
+   "built_for": "separate builds",
+   "minimum_macos": "11",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "William McKinney",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
+   "updates": "manual"
+  },
+  {
+   "app": "AionUi",
+   "page": "https://macsoftpark.net/aionui/",
+   "category": "AI",
+   "version": "2.2.2",
+   "built_for": "separate builds",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "AionUi Inc.",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "bluetooth"
+   ],
+   "updates": "auto"
+  },
+  {
    "app": "Airfoil",
    "page": "https://macsoftpark.net/airfoil/",
    "category": "Audio",
@@ -501,6 +539,23 @@
    "updates": "auto"
   },
   {
+   "app": "AltServer",
+   "page": "https://macsoftpark.net/altserver/",
+   "category": "Utilities",
+   "version": "1.8.5",
+   "built_for": "universal",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Yvette Testut",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
+   "updates": "sparkle"
+  },
+  {
    "app": "AltTab",
    "page": "https://macsoftpark.net/alt-tab/",
    "category": "Utilities",
@@ -569,21 +624,21 @@
    "updates": "appstore"
   },
   {
-   "app": "Android File Transfer",
-   "page": "https://macsoftpark.net/android-file-transfer/",
-   "category": "Files & Cloud",
-   "version": "5071136",
-   "built_for": "Intel only",
-   "minimum_macos": "10.7",
-   "confirmed_in_installer_file": true,
+   "app": "Anaconda",
+   "page": "https://macsoftpark.net/anaconda/",
+   "category": "Developer Tools",
+   "version": "2026.07-1",
+   "built_for": "Apple Silicon only",
+   "minimum_macos": "12.1",
+   "confirmed_in_installer_file": false,
    "last_release_for_intel_still_offered": "",
-   "signed_by": "Google, Inc.",
-   "signature": "developer_id",
-   "notarized_by_apple": true,
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
    "built_with": "",
-   "runs_in_app_sandbox": false,
+   "runs_in_app_sandbox": null,
    "may_ask_for": [],
-   "updates": "manual"
+   "updates": "auto"
   },
   {
    "app": "Android Studio",
@@ -675,6 +730,28 @@
    "updates": "auto"
   },
   {
+   "app": "Antigravity IDE",
+   "page": "https://macsoftpark.net/antigravity-ide/",
+   "category": "Developer Tools",
+   "version": "2.9.0",
+   "built_for": "separate builds",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Google LLC",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "bluetooth",
+    "automation"
+   ],
+   "updates": "auto"
+  },
+  {
    "app": "AnyDesk",
    "page": "https://macsoftpark.net/anydesk/",
    "category": "Virtualization & Remote",
@@ -694,6 +771,23 @@
     "automation"
    ],
    "updates": "manual"
+  },
+  {
+   "app": "AnyModelBot",
+   "page": "https://macsoftpark.net/anymodelbot/",
+   "category": "AI",
+   "version": "",
+   "built_for": "separate builds",
+   "minimum_macos": "13",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": ""
   },
   {
    "app": "AnythingLLM",
@@ -862,6 +956,45 @@
    "updates": "manual"
   },
   {
+   "app": "Asana",
+   "page": "https://macsoftpark.net/asana/",
+   "category": "Productivity",
+   "version": "2.12.0",
+   "built_for": "separate builds",
+   "minimum_macos": "13.7.8",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Asana, Inc.",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "system-audio",
+    "bluetooth"
+   ],
+   "updates": "auto"
+  },
+  {
+   "app": "Aside",
+   "page": "https://macsoftpark.net/aside/",
+   "category": "Browsers",
+   "version": "2.0.2649.138",
+   "built_for": "separate builds",
+   "minimum_macos": "15",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "At Inc.",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
+   "updates": "auto"
+  },
+  {
    "app": "Audacity",
    "page": "https://macsoftpark.net/audacity/",
    "category": "Audio",
@@ -925,6 +1058,23 @@
    "version": "latest",
    "built_for": "",
    "minimum_macos": "15",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": "manual"
+  },
+  {
+   "app": "Avast Security",
+   "page": "https://macsoftpark.net/avast-security/",
+   "category": "Security & Privacy",
+   "version": "15.8.0",
+   "built_for": "",
+   "minimum_macos": "10.13",
    "confirmed_in_installer_file": false,
    "last_release_for_intel_still_offered": "",
    "signed_by": "",
@@ -1131,6 +1281,23 @@
    "updates": "sparkle"
   },
   {
+   "app": "Bear",
+   "page": "https://macsoftpark.net/bear/",
+   "category": "Productivity",
+   "version": "3.0.7",
+   "built_for": "",
+   "minimum_macos": "12.4",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": "appstore"
+  },
+  {
    "app": "Beekeeper Studio",
    "page": "https://macsoftpark.net/beekeeper-studio/",
    "category": "Developer Tools",
@@ -1261,7 +1428,7 @@
    "app": "BetterTouchTool",
    "page": "https://macsoftpark.net/bettertouchtool/",
    "category": "Utilities",
-   "version": "6.1211",
+   "version": "6.1216",
    "built_for": "universal",
    "minimum_macos": "12",
    "confirmed_in_installer_file": true,
@@ -1393,6 +1560,26 @@
     "bluetooth"
    ],
    "updates": "auto"
+  },
+  {
+   "app": "Bitwig Studio",
+   "page": "https://macsoftpark.net/bitwig-studio/",
+   "category": "Audio",
+   "version": "6.1.10",
+   "built_for": "universal",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Bitwig GmbH",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone"
+   ],
+   "updates": "manual"
   },
   {
    "app": "BlackHole",
@@ -1615,6 +1802,23 @@
    "may_ask_for": [
     "automation"
    ],
+   "updates": "sparkle"
+  },
+  {
+   "app": "Burn",
+   "page": "https://macsoftpark.net/burn/",
+   "category": "Utilities",
+   "version": "3.1.10",
+   "built_for": "universal",
+   "minimum_macos": "10.9",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Maarten Foukhar",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
    "updates": "sparkle"
   },
   {
@@ -1886,6 +2090,25 @@
    "updates": "sparkle"
   },
   {
+   "app": "CC Switch",
+   "page": "https://macsoftpark.net/cc-switch/",
+   "category": "AI",
+   "version": "4.0.49",
+   "built_for": "universal",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Jason Young",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "local-network"
+   ],
+   "updates": "auto"
+  },
+  {
    "app": "CCleaner",
    "page": "https://macsoftpark.net/ccleaner/",
    "category": "Utilities",
@@ -2028,6 +2251,23 @@
    "updates": "auto"
   },
   {
+   "app": "Clash Verge Rev",
+   "page": "https://macsoftpark.net/clash-verge-rev/",
+   "category": "Security & Privacy",
+   "version": "2.5.10",
+   "built_for": "separate builds",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "won fen",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
+   "updates": "auto"
+  },
+  {
    "app": "Claude",
    "page": "https://macsoftpark.net/claude/",
    "category": "AI",
@@ -2055,6 +2295,28 @@
    "updates": "auto"
   },
   {
+   "app": "claude-devtools",
+   "page": "https://macsoftpark.net/claude-devtools/",
+   "category": "AI",
+   "version": "0.5.0",
+   "built_for": "separate builds",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "NALY",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "system-audio",
+    "bluetooth"
+   ],
+   "updates": "auto"
+  },
+  {
    "app": "ClaudeBar",
    "page": "https://macsoftpark.net/claudebar/",
    "category": "Developer Tools",
@@ -2072,6 +2334,23 @@
     "automation"
    ],
    "updates": "sparkle"
+  },
+  {
+   "app": "Clean House",
+   "page": "https://macsoftpark.net/clean-house/",
+   "category": "Utilities",
+   "version": "",
+   "built_for": "Apple Silicon only",
+   "minimum_macos": "15",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": ""
   },
   {
    "app": "CleanMyMac",
@@ -2118,6 +2397,23 @@
     "camera",
     "microphone"
    ],
+   "updates": "sparkle"
+  },
+  {
+   "app": "CleanupBuddy",
+   "page": "https://macsoftpark.net/cleanupbuddy/",
+   "category": "Utilities",
+   "version": "2.0",
+   "built_for": "universal",
+   "minimum_macos": "14",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Buddy Software LTDA",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
    "updates": "sparkle"
   },
   {
@@ -2369,7 +2665,7 @@
    "app": "Compositor",
    "page": "https://macsoftpark.net/compositor/",
    "category": "Graphics & Design",
-   "version": "1.8.3",
+   "version": "1.9.2",
    "built_for": "Apple Silicon only",
    "minimum_macos": "26",
    "confirmed_in_installer_file": true,
@@ -2739,6 +3035,44 @@
    "updates": "auto"
   },
   {
+   "app": "DBngin",
+   "page": "https://macsoftpark.net/dbngin/",
+   "category": "Developer Tools",
+   "version": "27.2.0",
+   "built_for": "universal",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "TablePlus Inc",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "automation"
+   ],
+   "updates": "sparkle"
+  },
+  {
+   "app": "DBX",
+   "page": "https://macsoftpark.net/dbx/",
+   "category": "Developer Tools",
+   "version": "0.6.77",
+   "built_for": "separate builds",
+   "minimum_macos": "10.13",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "xianbin yin",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "local-network"
+   ],
+   "updates": "auto"
+  },
+  {
    "app": "Deckset",
    "page": "https://macsoftpark.net/deckset/",
    "category": "Office",
@@ -2778,6 +3112,49 @@
    "updates": "sparkle"
   },
   {
+   "app": "DeepSeek Harness",
+   "page": "https://macsoftpark.net/deepseek-harness/",
+   "category": "AI",
+   "version": "0.2.2-rc.5",
+   "built_for": "Apple Silicon only",
+   "minimum_macos": "13",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Hangzhou DeepSeek Artificial Intelligence Co., Ltd",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "system-audio",
+    "bluetooth"
+   ],
+   "updates": "auto"
+  },
+  {
+   "app": "Deezer",
+   "page": "https://macsoftpark.net/deezer/",
+   "category": "Audio",
+   "version": "8.0.10",
+   "built_for": "universal",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "DEEZER SA",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "bluetooth"
+   ],
+   "updates": "auto"
+  },
+  {
    "app": "Default Folder X",
    "page": "https://macsoftpark.net/default-folder-x/",
    "category": "Utilities",
@@ -2801,6 +3178,27 @@
     "admin"
    ],
    "updates": "sparkle"
+  },
+  {
+   "app": "Descript",
+   "page": "https://macsoftpark.net/descript/",
+   "category": "Video",
+   "version": "114.0.4-release.20250509.32955",
+   "built_for": "separate builds",
+   "minimum_macos": "14",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Descript, Inc.",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "bluetooth"
+   ],
+   "updates": "auto"
   },
   {
    "app": "DeskPad",
@@ -3043,6 +3441,28 @@
    "updates": "manual"
   },
   {
+   "app": "Dot",
+   "page": "https://macsoftpark.net/dot/",
+   "category": "Productivity",
+   "version": "2.4.3",
+   "built_for": "universal",
+   "minimum_macos": "13",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Prateek Keshari",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": true,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "calendars",
+    "reminders"
+   ],
+   "updates": "sparkle"
+  },
+  {
    "app": "Doubao",
    "page": "https://macsoftpark.net/doubao/",
    "category": "AI",
@@ -3178,7 +3598,7 @@
    "app": "DuckDuckGo",
    "page": "https://macsoftpark.net/duckduckgo-browser/",
    "category": "Browsers",
-   "version": "1.218.0",
+   "version": "1.219.0",
    "built_for": "universal",
    "minimum_macos": "12.3",
    "confirmed_in_installer_file": true,
@@ -3212,6 +3632,23 @@
    "runs_in_app_sandbox": null,
    "may_ask_for": [],
    "updates": ""
+  },
+  {
+   "app": "EA App",
+   "page": "https://macsoftpark.net/ea-app/",
+   "category": "Games",
+   "version": "13.841.0.6354",
+   "built_for": "",
+   "minimum_macos": "10.15",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": "auto"
   },
   {
    "app": "EaseUS Data Recovery Wizard",
@@ -3284,10 +3721,27 @@
    "updates": "manual"
   },
   {
+   "app": "Eclipse Temurin",
+   "page": "https://macsoftpark.net/temurin/",
+   "category": "Developer Tools",
+   "version": "27.0.1.1",
+   "built_for": "separate builds",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": "manual"
+  },
+  {
    "app": "electerm",
    "page": "https://macsoftpark.net/electerm/",
    "category": "Developer Tools",
-   "version": "6.2.8",
+   "version": "6.3.6",
    "built_for": "separate builds",
    "minimum_macos": "13",
    "confirmed_in_installer_file": true,
@@ -3499,6 +3953,26 @@
    "updates": "sparkle"
   },
   {
+   "app": "EXO",
+   "page": "https://macsoftpark.net/exo/",
+   "category": "AI",
+   "version": "1.0.71",
+   "built_for": "Apple Silicon only",
+   "minimum_macos": "15",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Exo Technologies Ltd",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "local-network",
+    "automation"
+   ],
+   "updates": "sparkle"
+  },
+  {
    "app": "Expo Orbit",
    "page": "https://macsoftpark.net/expo-orbit/",
    "category": "Developer Tools",
@@ -3617,6 +4091,23 @@
     "bluetooth"
    ],
    "updates": "auto"
+  },
+  {
+   "app": "FileZilla",
+   "page": "https://macsoftpark.net/filezilla/",
+   "category": "Files & Cloud",
+   "version": "",
+   "built_for": "",
+   "minimum_macos": "",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": ""
   },
   {
    "app": "Final Cut Pro",
@@ -3756,6 +4247,25 @@
     "automation"
    ],
    "updates": "auto"
+  },
+  {
+   "app": "FlowVision",
+   "page": "https://macsoftpark.net/flowvision/",
+   "category": "Graphics & Design",
+   "version": "1.7.6",
+   "built_for": "universal",
+   "minimum_macos": "11",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "CHUNYU DU",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "automation"
+   ],
+   "updates": "manual"
   },
   {
    "app": "FluidVoice",
@@ -3946,6 +4456,23 @@
    "runs_in_app_sandbox": null,
    "may_ask_for": [],
    "updates": "manual"
+  },
+  {
+   "app": "Gabsy",
+   "page": "https://macsoftpark.net/gabsy/",
+   "category": "AI",
+   "version": "",
+   "built_for": "Apple Silicon only",
+   "minimum_macos": "26",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": ""
   },
   {
    "app": "GarageBand",
@@ -4213,6 +4740,23 @@
    "updates": "manual"
   },
   {
+   "app": "GOG Galaxy",
+   "page": "https://macsoftpark.net/gog-galaxy/",
+   "category": "Games",
+   "version": "2.1.13.85",
+   "built_for": "Apple Silicon only",
+   "minimum_macos": "14",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": "auto"
+  },
+  {
    "app": "GoLand",
    "page": "https://macsoftpark.net/goland/",
    "category": "Developer Tools",
@@ -4433,7 +4977,7 @@
    "app": "GrandPerspective",
    "page": "https://macsoftpark.net/grandperspective/",
    "category": "Utilities",
-   "version": "3.8.1",
+   "version": "3.8.2",
    "built_for": "universal",
    "minimum_macos": "14",
    "confirmed_in_installer_file": true,
@@ -4454,7 +4998,7 @@
    "app": "GrandTotal",
    "page": "https://macsoftpark.net/grandtotal/",
    "category": "Office",
-   "version": "10.1.0.19",
+   "version": "10.1.0.21",
    "built_for": "universal",
    "minimum_macos": "10.15",
    "confirmed_in_installer_file": true,
@@ -4520,6 +5064,28 @@
     "automation"
    ],
    "updates": "sparkle"
+  },
+  {
+   "app": "Grok Bot",
+   "page": "https://macsoftpark.net/grok-bot/",
+   "category": "AI",
+   "version": "1.7.0",
+   "built_for": "separate builds",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Anysphere Incorporated",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "system-audio",
+    "bluetooth"
+   ],
+   "updates": "auto"
   },
   {
    "app": "Grok Build",
@@ -4622,6 +5188,23 @@
    "updates": "auto"
   },
   {
+   "app": "Happ",
+   "page": "https://macsoftpark.net/happ/",
+   "category": "Security & Privacy",
+   "version": "4.8.17",
+   "built_for": "universal",
+   "minimum_macos": "13",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Flyfrog LLC",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "qt",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
+   "updates": "manual"
+  },
+  {
    "app": "Hazel",
    "page": "https://macsoftpark.net/hazel/",
    "category": "Utilities",
@@ -4688,6 +5271,44 @@
    "runs_in_app_sandbox": false,
    "may_ask_for": [],
    "updates": "auto"
+  },
+  {
+   "app": "Herdr",
+   "page": "https://macsoftpark.net/herdr-app/",
+   "category": "Developer Tools",
+   "version": "0.1.20",
+   "built_for": "Apple Silicon only",
+   "minimum_macos": "11",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Herdr, Inc.",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "automation"
+   ],
+   "updates": "auto"
+  },
+  {
+   "app": "Hermes Desktop",
+   "page": "https://macsoftpark.net/hermes-desktop/",
+   "category": "AI",
+   "version": "0.23.6",
+   "built_for": "Apple Silicon only",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Brooklyn Nicholson",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
+   "updates": "manual"
   },
   {
    "app": "Heroic Games Launcher",
@@ -5034,7 +5655,7 @@
    "app": "Infuse",
    "page": "https://macsoftpark.net/infuse/",
    "category": "Video",
-   "version": "8.5.11",
+   "version": "8.5.12",
    "built_for": "",
    "minimum_macos": "15",
    "confirmed_in_installer_file": false,
@@ -5247,6 +5868,23 @@
    "updates": "auto"
   },
   {
+   "app": "JDK Mission Control",
+   "page": "https://macsoftpark.net/jdk-mission-control/",
+   "category": "Developer Tools",
+   "version": "9.1.2",
+   "built_for": "separate builds",
+   "minimum_macos": "11",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Oracle America, Inc.",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
+   "updates": "manual"
+  },
+  {
    "app": "JDownloader",
    "page": "https://macsoftpark.net/jdownloader/",
    "category": "Files & Cloud",
@@ -5315,6 +5953,23 @@
     "local-network"
    ],
    "updates": "auto"
+  },
+  {
+   "app": "Jiggler",
+   "page": "https://macsoftpark.net/jiggler/",
+   "category": "Utilities",
+   "version": "1.10",
+   "built_for": "universal",
+   "minimum_macos": "10.15",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Ben Haller",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
+   "updates": "manual"
   },
   {
    "app": "Joplin",
@@ -5666,6 +6321,30 @@
    "updates": "manual"
   },
   {
+   "app": "Kimi",
+   "page": "https://macsoftpark.net/kimi/",
+   "category": "AI",
+   "version": "3.2.31",
+   "built_for": "separate builds",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Beijing Moonshot Technology Co., Ltd",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "system-audio",
+    "bluetooth",
+    "local-network",
+    "automation"
+   ],
+   "updates": "manual"
+  },
+  {
    "app": "Kindle",
    "page": "https://macsoftpark.net/kindle/",
    "category": "Productivity",
@@ -5874,6 +6553,25 @@
    "updates": "sparkle"
   },
   {
+   "app": "LaunchControl",
+   "page": "https://macsoftpark.net/launchcontrol/",
+   "category": "Utilities",
+   "version": "2.13.1",
+   "built_for": "universal",
+   "minimum_macos": "11",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Robby Pahlig",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "automation"
+   ],
+   "updates": "sparkle"
+  },
+  {
    "app": "LaunchOS",
    "page": "https://macsoftpark.net/launchos/",
    "category": "Utilities",
@@ -5891,6 +6589,23 @@
     "automation"
    ],
    "updates": "sparkle"
+  },
+  {
+   "app": "League of Legends",
+   "page": "https://macsoftpark.net/league-of-legends/",
+   "category": "Games",
+   "version": "1.0",
+   "built_for": "separate builds",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": "manual"
   },
   {
    "app": "Ledger Wallet",
@@ -6078,7 +6793,7 @@
    "app": "LiveAtlas",
    "page": "https://macsoftpark.net/liveatlas/",
    "category": "Utilities",
-   "version": "1.3.9",
+   "version": "1.4.0",
    "built_for": "Apple Silicon only",
    "minimum_macos": "14.6",
    "confirmed_in_installer_file": false,
@@ -6151,6 +6866,23 @@
     "bluetooth"
    ],
    "updates": "auto"
+  },
+  {
+   "app": "lo-rain",
+   "page": "https://macsoftpark.net/lo-rain/",
+   "category": "Utilities",
+   "version": "",
+   "built_for": "Apple Silicon only",
+   "minimum_macos": "14",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": ""
   },
   {
    "app": "Local",
@@ -6636,6 +7368,56 @@
    "updates": "sparkle"
   },
   {
+   "app": "Maestro",
+   "page": "https://macsoftpark.net/maestro/",
+   "category": "AI",
+   "version": "1.0.4",
+   "built_for": "separate builds",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Pedram Amini",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "system-audio",
+    "location",
+    "contacts",
+    "calendars",
+    "reminders",
+    "photos",
+    "folders",
+    "volumes",
+    "bluetooth",
+    "local-network",
+    "automation",
+    "speech",
+    "media-library"
+   ],
+   "updates": "auto"
+  },
+  {
+   "app": "Magic Dock",
+   "page": "https://macsoftpark.net/magic-dock/",
+   "category": "Utilities",
+   "version": "",
+   "built_for": "universal",
+   "minimum_macos": "14.5",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": ""
+  },
+  {
    "app": "Magnet",
    "page": "https://macsoftpark.net/magnet/",
    "category": "Utilities",
@@ -6670,10 +7452,29 @@
    "updates": "auto"
   },
   {
+   "app": "Markdown Preview",
+   "page": "https://macsoftpark.net/markdown-preview/",
+   "category": "Productivity",
+   "version": "0.0.76",
+   "built_for": "universal",
+   "minimum_macos": "15",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Mohamed Fauzaan",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": true,
+   "may_ask_for": [
+    "automation"
+   ],
+   "updates": "sparkle"
+  },
+  {
    "app": "Marked",
    "page": "https://macsoftpark.net/marked/",
    "category": "Office",
-   "version": "3.2.40",
+   "version": "3.2.41",
    "built_for": "universal",
    "minimum_macos": "12.4",
    "confirmed_in_installer_file": true,
@@ -6889,6 +7690,42 @@
    "updates": "manual"
   },
   {
+   "app": "mGBA",
+   "page": "https://macsoftpark.net/mgba-app/",
+   "category": "Games",
+   "version": "0.10.5",
+   "built_for": "universal",
+   "minimum_macos": "10.13",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Jeffrey Pfau",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera"
+   ],
+   "updates": "manual"
+  },
+  {
+   "app": "MiaoYan",
+   "page": "https://macsoftpark.net/miaoyan/",
+   "category": "Productivity",
+   "version": "4.13.0",
+   "built_for": "universal",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "wei tang",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
+   "updates": "sparkle"
+  },
+  {
    "app": "Microsoft Edge",
    "page": "https://macsoftpark.net/microsoft-edge/",
    "category": "Browsers",
@@ -7079,6 +7916,23 @@
    "updates": "auto"
   },
   {
+   "app": "Miniconda",
+   "page": "https://macsoftpark.net/miniconda/",
+   "category": "Developer Tools",
+   "version": "py314_26.9.4-1",
+   "built_for": "Apple Silicon only",
+   "minimum_macos": "12.1",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": "auto"
+  },
+  {
    "app": "Miro",
    "page": "https://macsoftpark.net/miro/",
    "category": "Productivity",
@@ -7194,7 +8048,7 @@
    "app": "Mole",
    "page": "https://macsoftpark.net/mole/",
    "category": "Utilities",
-   "version": "1.22.0",
+   "version": "1.23.0",
    "built_for": "universal",
    "minimum_macos": "14",
    "confirmed_in_installer_file": true,
@@ -7404,7 +8258,7 @@
    "app": "Mp3tag",
    "page": "https://macsoftpark.net/mp3tag/",
    "category": "Audio",
-   "version": "1.15.1",
+   "version": "1.15.2",
    "built_for": "universal",
    "minimum_macos": "10.14.6",
    "confirmed_in_installer_file": true,
@@ -7416,6 +8270,23 @@
    "runs_in_app_sandbox": true,
    "may_ask_for": [],
    "updates": "sparkle"
+  },
+  {
+   "app": "mpv",
+   "page": "https://macsoftpark.net/mpv/",
+   "category": "Video",
+   "version": "",
+   "built_for": "",
+   "minimum_macos": "10.15",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": ""
   },
   {
    "app": "MQTTX",
@@ -7612,7 +8483,7 @@
    "app": "Neovide",
    "page": "https://macsoftpark.net/neovide/",
    "category": "Developer Tools",
-   "version": "0.17.6",
+   "version": "0.17.7",
    "built_for": "separate builds",
    "minimum_macos": "12",
    "confirmed_in_installer_file": true,
@@ -7714,6 +8585,43 @@
    "built_with": "",
    "runs_in_app_sandbox": null,
    "may_ask_for": [],
+   "updates": "sparkle"
+  },
+  {
+   "app": "NotchNook Pro",
+   "page": "https://macsoftpark.net/notchnook-pro/",
+   "category": "Utilities",
+   "version": "",
+   "built_for": "Apple Silicon only",
+   "minimum_macos": "14.6",
+   "confirmed_in_installer_file": false,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": ""
+  },
+  {
+   "app": "Notepad.exe",
+   "page": "https://macsoftpark.net/notepadexe/",
+   "category": "Developer Tools",
+   "version": "1.6.11",
+   "built_for": "universal",
+   "minimum_macos": "15.6",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Marcin Krzyzanowski",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "volumes",
+    "automation"
+   ],
    "updates": "sparkle"
   },
   {
@@ -7953,6 +8861,25 @@
    "updates": "auto"
   },
   {
+   "app": "OmniGraffle",
+   "page": "https://macsoftpark.net/omnigraffle/",
+   "category": "Graphics & Design",
+   "version": "7.26.1",
+   "built_for": "universal",
+   "minimum_macos": "14",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "The Omni Group",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": true,
+   "may_ask_for": [
+    "automation"
+   ],
+   "updates": "auto"
+  },
+  {
    "app": "OmniWM",
    "page": "https://macsoftpark.net/omniwm/",
    "category": "Utilities",
@@ -8019,7 +8946,7 @@
    "app": "OnlySwitch",
    "page": "https://macsoftpark.net/onlyswitch/",
    "category": "Utilities",
-   "version": "3.7.0",
+   "version": "3.8.0",
    "built_for": "universal",
    "minimum_macos": "14",
    "confirmed_in_installer_file": true,
@@ -8055,6 +8982,28 @@
    "updates": "manual"
   },
   {
+   "app": "Open Design",
+   "page": "https://macsoftpark.net/open-design/",
+   "category": "Graphics & Design",
+   "version": "0.27.3",
+   "built_for": "separate builds",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Wei Huang",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "system-audio",
+    "bluetooth"
+   ],
+   "updates": "auto"
+  },
+  {
    "app": "Open WebUI",
    "page": "https://macsoftpark.net/open-webui/",
    "category": "AI",
@@ -8077,10 +9026,36 @@
    "updates": "auto"
   },
   {
+   "app": "OpenChamber",
+   "page": "https://macsoftpark.net/openchamber/",
+   "category": "AI",
+   "version": "2.9.0",
+   "built_for": "separate builds",
+   "minimum_macos": "13",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Bohdan  Tryapitsyn",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "system-audio",
+    "calendars",
+    "reminders",
+    "bluetooth",
+    "local-network",
+    "automation"
+   ],
+   "updates": "auto"
+  },
+  {
    "app": "OpenClaw",
    "page": "https://macsoftpark.net/openclaw/",
    "category": "AI",
-   "version": "2026.12.3",
+   "version": "2026.12.4",
    "built_for": "universal",
    "minimum_macos": "26",
    "confirmed_in_installer_file": true,
@@ -8191,7 +9166,7 @@
    "app": "OpenPencil",
    "page": "https://macsoftpark.net/openpencil/",
    "category": "Graphics & Design",
-   "version": "0.17.0",
+   "version": "0.18.0",
    "built_for": "separate builds",
    "minimum_macos": "13",
    "confirmed_in_installer_file": true,
@@ -8205,6 +9180,26 @@
     "microphone"
    ],
    "updates": "auto"
+  },
+  {
+   "app": "OpenShot",
+   "page": "https://macsoftpark.net/openshot-video-editor/",
+   "category": "Video",
+   "version": "4.1.1",
+   "built_for": "Intel only",
+   "minimum_macos": "10.15",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "OpenShot Studios, LLC",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone"
+   ],
+   "updates": "manual"
   },
   {
    "app": "OpenSuperWhisper",
@@ -8414,7 +9409,7 @@
    "app": "Osaurus",
    "page": "https://macsoftpark.net/osaurus/",
    "category": "AI",
-   "version": "1.0.17",
+   "version": "1.0.18",
    "built_for": "Apple Silicon only",
    "minimum_macos": "15.5",
    "confirmed_in_installer_file": true,
@@ -8468,6 +9463,31 @@
    "runs_in_app_sandbox": true,
    "may_ask_for": [],
    "updates": "sparkle"
+  },
+  {
+   "app": "Paradev",
+   "page": "https://macsoftpark.net/paradev/",
+   "category": "AI",
+   "version": "2.0.15",
+   "built_for": "separate builds",
+   "minimum_macos": "13",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Satya Patel",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "system-audio",
+    "bluetooth",
+    "local-network",
+    "automation",
+    "speech"
+   ],
+   "updates": "auto"
   },
   {
    "app": "Paragon NTFS",
@@ -8543,6 +9563,28 @@
    "built_with": "",
    "runs_in_app_sandbox": null,
    "may_ask_for": [],
+   "updates": "auto"
+  },
+  {
+   "app": "Paseo",
+   "page": "https://macsoftpark.net/paseo/",
+   "category": "AI",
+   "version": "0.19.3",
+   "built_for": "separate builds",
+   "minimum_macos": "13",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Mohamed Boudra Ziani",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "system-audio",
+    "bluetooth"
+   ],
    "updates": "auto"
   },
   {
@@ -8714,6 +9756,25 @@
    "updates": "sparkle"
   },
   {
+   "app": "Peel",
+   "page": "https://macsoftpark.net/peel/",
+   "category": "Utilities",
+   "version": "1.4.1",
+   "built_for": "universal",
+   "minimum_macos": "26",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Dragos-Constantin Tugui",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "folders"
+   ],
+   "updates": "sparkle"
+  },
+  {
    "app": "Permute",
    "page": "https://macsoftpark.net/permute/",
    "category": "Video",
@@ -8781,7 +9842,7 @@
    "app": "PhotoCraft",
    "page": "https://macsoftpark.net/photocraft/",
    "category": "Graphics & Design",
-   "version": "0.24.1",
+   "version": "0.24.2",
    "built_for": "universal",
    "minimum_macos": "11",
    "confirmed_in_installer_file": true,
@@ -8872,6 +9933,28 @@
    "updates": "appstore"
   },
   {
+   "app": "PixPin",
+   "page": "https://macsoftpark.net/pixpin/",
+   "category": "Utilities",
+   "version": "3.6.7.0",
+   "built_for": "universal",
+   "minimum_macos": "10.15",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Shenzhen Shendu Tujing Technology Co., Ltd.",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "qt",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "folders",
+    "automation"
+   ],
+   "updates": "auto"
+  },
+  {
    "app": "Plex",
    "page": "https://macsoftpark.net/plex/",
    "category": "Video",
@@ -8948,6 +10031,27 @@
    "updates": "sparkle"
   },
   {
+   "app": "PopSQL",
+   "page": "https://macsoftpark.net/popsql/",
+   "category": "Developer Tools",
+   "version": "1.0.135",
+   "built_for": "separate builds",
+   "minimum_macos": "10.15",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Rahil Sondhi",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "bluetooth"
+   ],
+   "updates": "auto"
+  },
+  {
    "app": "Porting Kit",
    "page": "https://macsoftpark.net/porting-kit/",
    "category": "Virtualization & Remote",
@@ -8967,6 +10071,30 @@
     "bluetooth"
    ],
    "updates": "auto"
+  },
+  {
+   "app": "Positron",
+   "page": "https://macsoftpark.net/positron/",
+   "category": "Developer Tools",
+   "version": "2026.11.1-4",
+   "built_for": "separate builds",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "RStudio Inc.",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "system-audio",
+    "bluetooth",
+    "local-network",
+    "automation"
+   ],
+   "updates": "manual"
   },
   {
    "app": "Postgres.app",
@@ -9008,7 +10136,7 @@
    "app": "Postman",
    "page": "https://macsoftpark.net/postman/",
    "category": "Developer Tools",
-   "version": "12.39.6",
+   "version": "12.40.0",
    "built_for": "separate builds",
    "minimum_macos": "12",
    "confirmed_in_installer_file": true,
@@ -9580,10 +10708,30 @@
    "updates": "auto"
   },
   {
+   "app": "Readest",
+   "page": "https://macsoftpark.net/readest/",
+   "category": "Productivity",
+   "version": "0.12.26",
+   "built_for": "universal",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Bilingify LLC",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "local-network",
+    "face-id"
+   ],
+   "updates": "auto"
+  },
+  {
    "app": "Readwise Reader",
    "page": "https://macsoftpark.net/readwise-reader/",
    "category": "Productivity",
-   "version": "0.1.3690",
+   "version": "0.1.3693",
    "built_for": "universal",
    "minimum_macos": "10.13",
    "confirmed_in_installer_file": true,
@@ -9730,6 +10878,23 @@
    "updates": "sparkle"
   },
   {
+   "app": "Remote Viewer",
+   "page": "https://macsoftpark.net/remoteviewer/",
+   "category": "Virtualization & Remote",
+   "version": "0.5.7-1",
+   "built_for": "Intel only",
+   "minimum_macos": "10.4",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "",
+   "signature": "none",
+   "notarized_by_apple": false,
+   "built_with": "",
+   "runs_in_app_sandbox": null,
+   "may_ask_for": [],
+   "updates": "manual"
+  },
+  {
    "app": "Reqable",
    "page": "https://macsoftpark.net/reqable/",
    "category": "Developer Tools",
@@ -9745,6 +10910,25 @@
    "runs_in_app_sandbox": false,
    "may_ask_for": [],
    "updates": "sparkle"
+  },
+  {
+   "app": "Requestly",
+   "page": "https://macsoftpark.net/requestly/",
+   "category": "Developer Tools",
+   "version": "26.6.29",
+   "built_for": "separate builds",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Browserstack Inc",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "system-audio"
+   ],
+   "updates": "manual"
   },
   {
    "app": "RetroArch",
@@ -9934,7 +11118,7 @@
    "app": "RustDesk",
    "page": "https://macsoftpark.net/rustdesk/",
    "category": "Virtualization & Remote",
-   "version": "1.5.3",
+   "version": "1.5.4",
    "built_for": "separate builds",
    "minimum_macos": "12",
    "confirmed_in_installer_file": true,
@@ -9945,6 +11129,7 @@
    "built_with": "flutter",
    "runs_in_app_sandbox": false,
    "may_ask_for": [
+    "camera",
     "microphone"
    ],
    "updates": "manual"
@@ -9991,6 +11176,45 @@
    "runs_in_app_sandbox": false,
    "may_ask_for": [],
    "updates": "manual"
+  },
+  {
+   "app": "SaneSideButtons",
+   "page": "https://macsoftpark.net/sanesidebuttons/",
+   "category": "Utilities",
+   "version": "1.4.1",
+   "built_for": "universal",
+   "minimum_macos": "15",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Jan-Philipp Hülsmann",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": true,
+   "may_ask_for": [],
+   "updates": "manual"
+  },
+  {
+   "app": "Screen Studio",
+   "page": "https://macsoftpark.net/screen-studio/",
+   "category": "Video",
+   "version": "4.2.1-5116",
+   "built_for": "separate builds",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Adam Pietrasiak",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "system-audio",
+    "bluetooth"
+   ],
+   "updates": "auto"
   },
   {
    "app": "ScreenFlow",
@@ -10055,7 +11279,7 @@
    "app": "Secretive",
    "page": "https://macsoftpark.net/secretive/",
    "category": "Security & Privacy",
-   "version": "4.0.1",
+   "version": "4.1.0",
    "built_for": "universal",
    "minimum_macos": "15",
    "confirmed_in_installer_file": true,
@@ -10191,6 +11415,23 @@
    "runs_in_app_sandbox": null,
    "may_ask_for": [],
    "updates": "manual"
+  },
+  {
+   "app": "Sigil",
+   "page": "https://macsoftpark.net/sigil/",
+   "category": "Office",
+   "version": "2.8.6",
+   "built_for": "separate builds",
+   "minimum_macos": "13",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Kevin Hendricks",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "qt",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
+   "updates": "auto"
   },
   {
    "app": "Signal",
@@ -10394,6 +11635,23 @@
     "admin"
    ],
    "updates": "sparkle"
+  },
+  {
+   "app": "SolidCraft",
+   "page": "https://macsoftpark.net/solidcraft/",
+   "category": "Graphics & Design",
+   "version": "0.57.0",
+   "built_for": "universal",
+   "minimum_macos": "11",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Brennen Herbruck",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
+   "updates": "manual"
   },
   {
    "app": "Sonari",
@@ -10610,7 +11868,7 @@
    "app": "Stats",
    "page": "https://macsoftpark.net/stats/",
    "category": "Utilities",
-   "version": "3.1.2",
+   "version": "3.1.3",
    "built_for": "universal",
    "minimum_macos": "12",
    "confirmed_in_installer_file": true,
@@ -10684,6 +11942,28 @@
    "updates": "auto"
   },
   {
+   "app": "Streamlabs Desktop",
+   "page": "https://macsoftpark.net/streamlabs/",
+   "category": "Video",
+   "version": "1.21.6",
+   "built_for": "separate builds",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Streamlabs LLC",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "bluetooth",
+    "automation"
+   ],
+   "updates": "auto"
+  },
+  {
    "app": "Stremio",
    "page": "https://macsoftpark.net/stremio/",
    "category": "Video",
@@ -10739,10 +12019,42 @@
    "updates": "auto"
   },
   {
+   "app": "Supacode",
+   "page": "https://macsoftpark.net/supacode/",
+   "category": "AI",
+   "version": "0.11.9",
+   "built_for": "universal",
+   "minimum_macos": "26",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "SUPABIT COMPANY LIMITED",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "system-audio",
+    "location",
+    "contacts",
+    "calendars",
+    "reminders",
+    "photos",
+    "bluetooth",
+    "local-network",
+    "automation",
+    "speech",
+    "motion",
+    "admin"
+   ],
+   "updates": "sparkle"
+  },
+  {
    "app": "Super Productivity",
    "page": "https://macsoftpark.net/super-productivity/",
    "category": "Productivity",
-   "version": "20.2.0",
+   "version": "20.3.2",
    "built_for": "separate builds",
    "minimum_macos": "13",
    "confirmed_in_installer_file": true,
@@ -10780,6 +12092,28 @@
     "automation"
    ],
    "updates": "sparkle"
+  },
+  {
+   "app": "Superhuman Mail",
+   "page": "https://macsoftpark.net/superhuman/",
+   "category": "Communication",
+   "version": "1045.0.6",
+   "built_for": "separate builds",
+   "minimum_macos": "13",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "SUPERHUMAN LABS INC.",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "electron",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "camera",
+    "microphone",
+    "system-audio",
+    "bluetooth"
+   ],
+   "updates": "auto"
   },
   {
    "app": "Superwhisper",
@@ -10841,6 +12175,23 @@
    "updates": "manual"
   },
   {
+   "app": "Sweet Home 3D",
+   "page": "https://macsoftpark.net/sweet-home3d/",
+   "category": "Graphics & Design",
+   "version": "7.6.1",
+   "built_for": "universal",
+   "minimum_macos": "10.9",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "AI Photo Editor Lab SRL",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
+   "updates": "manual"
+  },
+  {
    "app": "Swift Quit",
    "page": "https://macsoftpark.net/swift-quit/",
    "category": "Utilities",
@@ -10882,7 +12233,7 @@
    "app": "SwiftFormat for Xcode",
    "page": "https://macsoftpark.net/swiftformat-for-xcode/",
    "category": "Developer Tools",
-   "version": "0.64.7",
+   "version": "0.64.8",
    "built_for": "universal",
    "minimum_macos": "10.14",
    "confirmed_in_installer_file": true,
@@ -11281,6 +12632,27 @@
    "updates": "auto"
   },
   {
+   "app": "Textream",
+   "page": "https://macsoftpark.net/textream/",
+   "category": "Productivity",
+   "version": "1.8.0",
+   "built_for": "universal",
+   "minimum_macos": "15",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Fatih AKIN",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "microphone",
+    "local-network",
+    "speech"
+   ],
+   "updates": "manual"
+  },
+  {
    "app": "TG Pro",
    "page": "https://macsoftpark.net/tg-pro/",
    "category": "Utilities",
@@ -11515,6 +12887,25 @@
    "runs_in_app_sandbox": true,
    "may_ask_for": [],
    "updates": "manual"
+  },
+  {
+   "app": "Tolaria",
+   "page": "https://macsoftpark.net/tolaria/",
+   "category": "Productivity",
+   "version": "2026.12.04",
+   "built_for": "separate builds",
+   "minimum_macos": "10.13",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Refactoring ETS",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [
+    "local-network"
+   ],
+   "updates": "auto"
   },
   {
    "app": "Topaz Photo",
@@ -12081,6 +13472,23 @@
    "updates": "auto"
   },
   {
+   "app": "VisualDiffer",
+   "page": "https://macsoftpark.net/visualdiffer/",
+   "category": "Developer Tools",
+   "version": "2.2.3",
+   "built_for": "universal",
+   "minimum_macos": "13",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "davide ficano",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": true,
+   "may_ask_for": [],
+   "updates": "sparkle"
+  },
+  {
    "app": "VisualVM",
    "page": "https://macsoftpark.net/visualvm/",
    "category": "Developer Tools",
@@ -12178,7 +13586,7 @@
    "app": "Vorssaint",
    "page": "https://macsoftpark.net/vorssaint/",
    "category": "Utilities",
-   "version": "3.4.5",
+   "version": "3.4.6",
    "built_for": "Apple Silicon only",
    "minimum_macos": "14",
    "confirmed_in_installer_file": true,
@@ -12242,6 +13650,23 @@
    "updates": "auto"
   },
   {
+   "app": "WailBrew",
+   "page": "https://macsoftpark.net/wailbrew/",
+   "category": "Utilities",
+   "version": "0.15.3",
+   "built_for": "universal",
+   "minimum_macos": "12",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Nico Wickersheim",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
+   "updates": "manual"
+  },
+  {
    "app": "Wallspace",
    "page": "https://macsoftpark.net/wallspace/",
    "category": "Utilities",
@@ -12279,7 +13704,7 @@
    "app": "Waterfox",
    "page": "https://macsoftpark.net/waterfox/",
    "category": "Browsers",
-   "version": "6.7.9",
+   "version": "6.7.10",
    "built_for": "universal",
    "minimum_macos": "10.15",
    "confirmed_in_installer_file": true,
@@ -12712,6 +14137,23 @@
    "updates": "manual"
   },
   {
+   "app": "WordCraft",
+   "page": "https://macsoftpark.net/wordcraft/",
+   "category": "Office",
+   "version": "0.20.2",
+   "built_for": "universal",
+   "minimum_macos": "11",
+   "confirmed_in_installer_file": true,
+   "last_release_for_intel_still_offered": "",
+   "signed_by": "Learning Machines LLC",
+   "signature": "developer_id",
+   "notarized_by_apple": true,
+   "built_with": "",
+   "runs_in_app_sandbox": false,
+   "may_ask_for": [],
+   "updates": "manual"
+  },
+  {
    "app": "WPS Office",
    "page": "https://macsoftpark.net/wps-office/",
    "category": "Office",
@@ -12864,7 +14306,7 @@
    "category": "Productivity",
    "version": "10.5.1.261113516",
    "built_for": "universal",
-   "minimum_macos": "14",
+   "minimum_macos": "14.4",
    "confirmed_in_installer_file": true,
    "last_release_for_intel_still_offered": "",
    "signed_by": "LUIS ANGEL SAN MARTIN ROD",
