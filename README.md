@@ -5,7 +5,7 @@ which chips the app runs on, the lowest macOS it declares, who signed it and whe
 notarization ticket for it. The apps were not run.
 
 The data comes from [MacSoftPark](https://macsoftpark.net/), a catalog of Mac software, and is refreshed every night.
-Last check: 2026-12-10.
+Last check: 2026-12-11.
 
 | Built for | Apps |
 | --- | --- |
