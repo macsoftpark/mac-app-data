@@ -24,7 +24,7 @@ Adrafinil,https://macsoftpark.net/adrafinil/,Utilities,1.15.0,Apple Silicon only
 Aerial,https://macsoftpark.net/aerial/,Utilities,4.2.0,universal,26,True,,Guillaume Louel,developer_id,True,,False,"['location', 'automation']",sparkle
 AFFiNE,https://macsoftpark.net/affine/,Productivity,0.27.4,separate builds,12,True,,TOEVERYTHING PTE. LTD.,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Affinity,https://macsoftpark.net/affinity/,Graphics & Design,3.3.3,universal,10.15,True,,Canva Pty Ltd,developer_id,True,,False,['photos'],sparkle
-Afterglow,https://macsoftpark.net/afterglow/,Utilities,1.1,universal,14,True,,Jeff Halter,developer_id,True,,False,[],sparkle
+Afterglow,https://macsoftpark.net/afterglow/,Utilities,1.2,universal,14,True,,Jeff Halter,developer_id,True,,False,[],sparkle
 AgentsView,https://macsoftpark.net/agentsview/,AI,0.51.0,separate builds,11,True,,William McKinney,developer_id,True,,False,[],manual
 AiderDesk,https://macsoftpark.net/hotovo-aider-desk/,AI,0.95.0,separate builds,13,True,,Magiksoft s.r.o.,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 AionUi,https://macsoftpark.net/aionui/,AI,2.2.2,separate builds,12,True,,AionUi Inc.,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",auto
@@ -35,26 +35,26 @@ AKS desktop,https://macsoftpark.net/aks-desktop/,Developer Tools,0.11.0,separate
 Alcove,https://macsoftpark.net/alcove/,Utilities,1.7.7,universal,15,True,,Henrik Ruscon,developer_id,True,,False,"['system-audio', 'location', 'calendars', 'bluetooth', 'local-network', 'automation']",auto
 AlDente,https://macsoftpark.net/aldente/,Utilities,1.40.3,universal,12,True,,AppHouseKitchen GmbH,developer_id,True,,False,[],sparkle
 Alfred,https://macsoftpark.net/alfred/,Productivity,6.0.6,universal,12,True,,Running with Crayons Ltd,developer_id,True,,False,"['contacts', 'calendars', 'reminders', 'automation', 'media-library']",auto
-Alma,https://macsoftpark.net/alma/,AI,0.4.2212,separate builds,12,True,,Xipeng Guan,developer_id,True,,False,"['microphone', 'calendars', 'local-network']",auto
+Alma,https://macsoftpark.net/alma/,AI,0.4.2550,separate builds,12,True,,Xipeng Guan,developer_id,True,,False,"['microphone', 'calendars', 'local-network']",auto
 Altair GraphQL Client,https://macsoftpark.net/altair-graphql-client/,Developer Tools,8.5.13,separate builds,12,True,,Samuel Imolorhe,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",manual
-AltServer,https://macsoftpark.net/altserver/,Utilities,1.8.5,universal,12,True,,Yvette Testut,developer_id,True,,False,[],sparkle
+AltServer,https://macsoftpark.net/altserver/,Utilities,1.8.6,universal,12,True,,Yvette Testut,developer_id,True,,False,[],sparkle
 AltTab,https://macsoftpark.net/alt-tab/,Utilities,11.11.0,universal,12,True,,Louis Pontoise,developer_id,True,,False,[],sparkle
 Amethyst,https://macsoftpark.net/amethyst/,Productivity,0.25.1,universal,12,True,,Ian Ynda-Hummel,developer_id,True,,False,[],sparkle
-Amical,https://macsoftpark.net/amical/,AI,1.14.0,separate builds,13,True,,Exa Labs LLC,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
+Amical,https://macsoftpark.net/amical/,AI,1.14.2,separate builds,13,True,,Exa Labs LLC,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 AmneziaVPN,https://macsoftpark.net/amnezia-vpn/,Security & Privacy,5.1.1.10,universal,12,True,,Privacy Technologies OU,developer_id,True,,,[],manual
 Amphetamine,https://macsoftpark.net/amphetamine/,Utilities,5.3.2,,10.13,False,,,,False,,,[],appstore
 Anaconda,https://macsoftpark.net/anaconda/,Developer Tools,2026.07-1,Apple Silicon only,12.1,False,,,,False,,,[],auto
 Android GPU Inspector,https://macsoftpark.net/agi/,Developer Tools,3.3.3,Intel only,10.9,True,,Google LLC,developer_id,True,,False,[],auto
 Android Studio,https://macsoftpark.net/android-studio/,Developer Tools,2026.2.3.6,universal,12,True,,Google LLC,developer_id,True,,False,"['camera', 'microphone', 'location', 'folders', 'volumes', 'bluetooth', 'local-network', 'automation']",auto
 Anki,https://macsoftpark.net/anki/,Productivity,26.11,separate builds,13,True,,Anki Software LLC,developer_id,True,,False,"['camera', 'microphone']",manual
-Another Redis Desktop Manager,https://macsoftpark.net/another-redis-desktop-manager/,Developer Tools,1.7.4,separate builds,10.11,True,,shibo qi,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",manual
+Another Redis Desktop Manager,https://macsoftpark.net/another-redis-desktop-manager/,Developer Tools,1.7.6,separate builds,10.11,True,,shibo qi,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",manual
 Antigravity,https://macsoftpark.net/antigravity/,Developer Tools,2.39.0,separate builds,13,True,,Google LLC,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Antigravity IDE,https://macsoftpark.net/antigravity-ide/,Developer Tools,2.10.0,separate builds,12,True,,Google LLC,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth', 'automation']",auto
 Antinote,https://macsoftpark.net/antinote/,Productivity,2.1.3,universal,14,True,,JOHNSON CI YU FUNG,developer_id,True,,True,[],sparkle
 AnyBar,https://macsoftpark.net/anybar/,Utilities,0.2.3,universal,10.9,True,,,adhoc,False,,,[],manual
 AnyDesk,https://macsoftpark.net/anydesk/,Virtualization & Remote,9.8.2,universal,11,True,,AnyDesk Software GmbH,developer_id,True,,False,"['camera', 'microphone', 'automation']",manual
 AnyModelBot,https://macsoftpark.net/anymodelbot/,AI,,separate builds,13,False,,,,False,,,[],
-AnythingLLM,https://macsoftpark.net/anythingllm/,AI,1.20.0,separate builds,10.15,True,,Timothy Carambat,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",manual
+AnythingLLM,https://macsoftpark.net/anythingllm/,AI,1.21.0,separate builds,13,True,,Timothy Carambat,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",manual
 Anytype,https://macsoftpark.net/anytype/,Productivity,0.57.7,separate builds,12,True,,Any Association,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Apache Directory Studio,https://macsoftpark.net/apache-directory-studio/,Developer Tools,2.0.0.v20210717-M17,Intel only,10.10,False,,,,False,,,[],manual
 Apidog,https://macsoftpark.net/apidog/,Developer Tools,2.8.56,separate builds,10.11,False,,APIDOG PTE. LTD.,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",auto
@@ -62,7 +62,7 @@ Apifox,https://macsoftpark.net/apifox/,Developer Tools,2.8.57,universal,10.15,Tr
 App Cleaner & Uninstaller,https://macsoftpark.net/nektony-app-cleaner/,Utilities,10.0.4,universal,11,True,,Nektony LLC,developer_id,True,,False,"['location', 'contacts', 'calendars', 'reminders', 'photos', 'folders', 'volumes', 'automation', 'media-library']",sparkle
 Apparency,https://macsoftpark.net/apparency/,Developer Tools,3.5,universal,14,True,,Randy Saldinger,developer_id,True,,True,['automation'],manual
 AppCleaner,https://macsoftpark.net/appcleaner/,Utilities,3.7,universal,15.6,True,,Julien Ramseier,developer_id,True,,False,['admin'],sparkle
-AppFlowy,https://macsoftpark.net/appflowy/,Productivity,0.15.2,universal,12,True,,APPFLOWY PTE. LTD,developer_id,True,flutter,False,"['microphone', 'system-audio']",sparkle
+AppFlowy,https://macsoftpark.net/appflowy/,Productivity,0.15.3,universal,12,True,,APPFLOWY PTE. LTD,developer_id,True,flutter,False,"['microphone', 'system-audio']",sparkle
 ApplePi-Baker,https://macsoftpark.net/applepi-baker/,Files & Cloud,2.2.3,Intel only,10.5,True,,Johannes Luijten,developer_id,True,,False,[],manual
 Applite,https://macsoftpark.net/applite/,Utilities,1.4.2,universal,14,True,,Milán Várady,developer_id,True,,False,[],sparkle
 approf,https://macsoftpark.net/approf/,Developer Tools,14.1.3,universal,14,True,,MODERATO LTD,developer_id,True,,False,[],auto
@@ -106,7 +106,7 @@ BetterCapture,https://macsoftpark.net/bettercapture/,Utilities,2026.4,universal,
 BetterCmdTab,https://macsoftpark.net/bettercmdtab/,Utilities,26.8,universal,13,True,,Artur Rok,developer_id,True,,False,['automation'],manual
 BetterDisplay,https://macsoftpark.net/betterdisplay/,Utilities,5.3.3,universal,26.3,True,,Kodeon Software Korlatolt Felelossegu Tarsasag,developer_id,True,,False,"['system-audio', 'local-network']",sparkle
 BetterMouse,https://macsoftpark.net/bettermouse/,Utilities,1.7,universal,12,False,,To Cheung,developer_id,True,,False,"['bluetooth', 'automation']",sparkle
-BetterTouchTool,https://macsoftpark.net/bettertouchtool/,Utilities,6.1230,universal,12,True,,folivora.AI GmbH,developer_id,True,,False,"['camera', 'microphone', 'location', 'contacts', 'calendars', 'reminders', 'photos', 'folders', 'volumes', 'bluetooth', 'local-network', 'automation', 'speech', 'media-library', 'homekit', 'motion', 'focus', 'siri', 'face-id', 'admin']",sparkle
+BetterTouchTool,https://macsoftpark.net/bettertouchtool/,Utilities,6.1232,universal,12,True,,folivora.AI GmbH,developer_id,True,,False,"['camera', 'microphone', 'location', 'contacts', 'calendars', 'reminders', 'photos', 'folders', 'volumes', 'bluetooth', 'local-network', 'automation', 'speech', 'media-library', 'homekit', 'motion', 'focus', 'siri', 'face-id', 'admin']",sparkle
 BetterZip,https://macsoftpark.net/betterzip/,Utilities,6.2,universal,13.5,True,,Robert Rezabek,developer_id,True,,False,"['contacts', 'folders', 'volumes', 'automation']",sparkle
 Beyond Compare,https://macsoftpark.net/beyond-compare/,Developer Tools,5.2.8.33052,universal,10.15,True,,Scooter Software Inc.,developer_id,True,,False,[],auto
 Bezel,https://macsoftpark.net/bezel/,Utilities,5.6.0,universal,14,True,,Nonstrict B.V.,developer_id,True,,False,"['camera', 'bluetooth', 'local-network']",sparkle
@@ -115,7 +115,7 @@ Bilibili,https://macsoftpark.net/bilibili/,Video,1.21.1,universal,10.13,True,,"S
 Biscotti,https://macsoftpark.net/biscotti/,AI,1.0.0,universal,15,True,,Stephen Cosman,developer_id,True,,False,"['microphone', 'system-audio', 'calendars']",manual
 Biscuit,https://macsoftpark.net/biscuit/,Browsers,2.2.13,separate builds,13,True,,Toshitaka Agata,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Bitfocus Companion,https://macsoftpark.net/companion/,Utilities,5.1.4,separate builds,13.5,True,,Bitfocus AS,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'local-network', 'automation']",manual
-Bitwarden,https://macsoftpark.net/bitwarden/,Security & Privacy,2026.11.0,universal,12,True,,Bitwarden Inc,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
+Bitwarden,https://macsoftpark.net/bitwarden/,Security & Privacy,2026.11.1,universal,13,True,,Bitwarden Inc,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Bitwig Studio,https://macsoftpark.net/bitwig-studio/,Audio,6.1.10,universal,12,True,,Bitwig GmbH,developer_id,True,,False,"['camera', 'microphone']",manual
 BlackHole,https://macsoftpark.net/blackhole-2ch/,Audio,0.7.1,,10.10,False,,,,False,,,[],manual
 Blender,https://macsoftpark.net/blender/,Graphics & Design,5.3.1,Apple Silicon only,13,True,4.5.17,Stichting Blender Foundation,developer_id,True,,False,"['camera', 'microphone', 'system-audio']",manual
@@ -136,14 +136,14 @@ Brewy,https://macsoftpark.net/brewy/,Utilities,0.27.0,Apple Silicon only,15,True
 Bruno,https://macsoftpark.net/bruno/,Developer Tools,4.4.0,separate builds,12,True,,Anoop MD,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Bunch,https://macsoftpark.net/bunch/,Productivity,1.4.34,universal,11,True,,Brett Terpstra,developer_id,True,,False,['automation'],sparkle
 Burn,https://macsoftpark.net/burn/,Utilities,3.1.10,universal,10.9,True,,Maarten Foukhar,developer_id,True,,False,[],sparkle
-Burp Suite,https://macsoftpark.net/burp-suite/,Security & Privacy,2026.11.3,separate builds,10.15,True,,PortSwigger Ltd,developer_id,True,,False,[],manual
+Burp Suite,https://macsoftpark.net/burp-suite/,Security & Privacy,2026.12.2,separate builds,10.15,True,,PortSwigger Ltd,developer_id,True,,False,[],manual
 BusyCal,https://macsoftpark.net/busycal/,Productivity,2026.4.8,universal,13.5,True,,Busy Apps FZE,developer_id,True,,,[],auto
 Buzz,https://macsoftpark.net/buzz/,AI,1.4.5,separate builds,11,True,,Chidi Williams,developer_id,True,,False,['microphone'],auto
 Cadran,https://macsoftpark.net/cadran/,Utilities,2.0.3,universal,14,True,,Ilyes Abd-Lillah,developer_id,True,,False,"['location', 'calendars', 'folders', 'volumes', 'automation', 'media-library']",sparkle
 Caffeine,https://macsoftpark.net/caffeine/,Utilities,1.1.4,universal,11,True,,Michael Jones,developer_id,True,,False,['automation'],manual
 calibre,https://macsoftpark.net/calibre/,Productivity,9.20.0,universal,14,True,,Kovid Goyal,developer_id,True,qt,False,[],manual
 CameraController,https://macsoftpark.net/cameracontroller/,Utilities,1.4.0,universal,10.15,True,,Itay Brenner,developer_id,True,,True,['camera'],auto
-Camo Studio,https://macsoftpark.net/camo-studio/,Video,2.9.1,universal,12.3,True,,Reincubate Ltd,developer_id,True,,False,"['camera', 'microphone', 'system-audio']",sparkle
+Camo Studio,https://macsoftpark.net/camo-studio/,Video,2.9.2,universal,12.3,True,,Reincubate Ltd,developer_id,True,,False,"['camera', 'microphone', 'system-audio']",sparkle
 Camtasia,https://macsoftpark.net/camtasia/,Video,2027.0.2,universal,15,True,,TechSmith Corporation,developer_id,True,,False,"['camera', 'microphone', 'photos', 'automation']",sparkle
 Camunda Modeler,https://macsoftpark.net/camunda-modeler/,Developer Tools,5.54.0,separate builds,13,True,,Camunda Services GmbH,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",manual
 Canva,https://macsoftpark.net/canva/,Graphics & Design,1.129.0,universal,13,True,,Canva Pty Ltd,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
@@ -160,16 +160,16 @@ CCleaner,https://macsoftpark.net/ccleaner/,Utilities,2.11.194,universal,10.12,Tr
 cd to,https://macsoftpark.net/cd-to/,Utilities,3.1.3,universal,12,True,,James Tuley,developer_id,True,,False,['automation'],manual
 Charles,https://macsoftpark.net/charles/,Developer Tools,5.2.3,universal,10.9,True,,XK72 Limited,developer_id,True,,False,[],manual
 Chatbox,https://macsoftpark.net/chatbox/,AI,1.25.0,separate builds,11,True,,benn huang,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth', 'speech']",auto
-ChatGPT,https://macsoftpark.net/chatgpt/,AI,26.1204.51411,separate builds,14,True,,"OpenAI OpCo, LLC",developer_id,True,,False,"['camera', 'microphone', 'system-audio', 'location', 'calendars', 'reminders', 'folders', 'automation']",sparkle
+ChatGPT,https://macsoftpark.net/chatgpt/,AI,26.1209.22210,separate builds,14,True,,"OpenAI OpCo, LLC",developer_id,True,,False,"['camera', 'microphone', 'system-audio', 'location', 'calendars', 'reminders', 'folders', 'automation']",sparkle
 Cherry Studio,https://macsoftpark.net/cherry-studio/,AI,2.2.8,separate builds,13,True,,"Shanghai Qianhui Technology Co., Ltd.",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'calendars', 'reminders', 'folders', 'bluetooth', 'automation', 'speech']",auto
 ChronyControl,https://macsoftpark.net/chronycontrol/,Utilities,1.7.0,universal,14,True,,Bryan Christianson,developer_id,True,,False,[],sparkle
 Cinema 4D,https://macsoftpark.net/cinema-4d/,Graphics & Design,,separate builds,15,False,,,,False,,,[],
 Citrix Workspace,https://macsoftpark.net/citrix-workspace/,Virtualization & Remote,26.11.0.27,universal,14,True,,"Citrix Systems, Inc.",developer_id,True,,,[],auto
 Clash Mi,https://macsoftpark.net/clash-mi/,Security & Privacy,1.0.34.2003,universal,12,True,,SUPERNOVA NEBULA LLC,developer_id,True,flutter,True,[],manual
 Clash Verge Rev,https://macsoftpark.net/clash-verge-rev/,Security & Privacy,2.5.10,separate builds,12,True,,won fen,developer_id,True,,False,[],auto
-Claude,https://macsoftpark.net/claude/,AI,19.9903.0,universal,13,True,,Anthropic PBC,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'location', 'folders', 'bluetooth', 'local-network', 'automation', 'speech']",auto
+Claude,https://macsoftpark.net/claude/,AI,19.9903.1,universal,13,True,,Anthropic PBC,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'location', 'folders', 'bluetooth', 'local-network', 'automation', 'speech']",auto
 claude-devtools,https://macsoftpark.net/claude-devtools/,AI,0.5.0,separate builds,12,True,,NALY,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
-ClaudeBar,https://macsoftpark.net/claudebar/,Developer Tools,0.5.36,universal,15,True,,renwei han,developer_id,True,,False,['automation'],sparkle
+ClaudeBar,https://macsoftpark.net/claudebar/,Developer Tools,0.5.37,universal,15,True,,renwei han,developer_id,True,,False,['automation'],sparkle
 Clean House,https://macsoftpark.net/clean-house/,Utilities,,Apple Silicon only,15,False,,,,False,,,[],
 CleanMyMac,https://macsoftpark.net/cleanmymac/,Utilities,5.7.5,universal,11,True,,MacPaw Way Ltd,developer_id,True,,False,"['microphone', 'contacts', 'calendars', 'reminders', 'photos', 'folders', 'bluetooth', 'speech', 'media-library']",sparkle
 CleanShot X,https://macsoftpark.net/cleanshot-x/,Utilities,5.0.5,universal,13,True,,Make The Web Oślizło & Magiera s.c.,developer_id,True,,False,"['camera', 'microphone']",sparkle
@@ -190,7 +190,7 @@ cmux,https://macsoftpark.net/cmux/,Developer Tools,0.65.2.2,universal,14,True,,"
 coconutBattery,https://macsoftpark.net/coconutbattery/,Utilities,4.4.2,universal,12,True,,Christoph Sinai,developer_id,True,,False,[],sparkle
 CodeEdit,https://macsoftpark.net/codeedit/,Developer Tools,0.3.6,universal,13,True,,Austin Condiff,developer_id,True,,False,[],sparkle
 CodexBar,https://macsoftpark.net/codexbar/,Developer Tools,0.86.0,universal,14,True,,Peter Steinberger,developer_id,True,,False,['automation'],sparkle
-Cog,https://macsoftpark.net/cog-app/,Audio,4051,universal,12,True,,Christopher Snowhill,developer_id,True,,True,"['camera', 'microphone', 'location', 'contacts', 'calendars', 'reminders', 'photos', 'folders', 'motion']",sparkle
+Cog,https://macsoftpark.net/cog-app/,Audio,4059,universal,12,True,,Christopher Snowhill,developer_id,True,,True,"['camera', 'microphone', 'location', 'contacts', 'calendars', 'reminders', 'photos', 'folders', 'motion']",sparkle
 ColaMD,https://macsoftpark.net/colamd/,Productivity,2.8.3,separate builds,13,True,,MarsWave (Hong Kong) Limited,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Combine PDFs,https://macsoftpark.net/combine-pdfs/,Office,5.6.1,universal,10.10,True,,Christian Schmitz Software GmbH,developer_id,True,,False,[],sparkle
 Comet,https://macsoftpark.net/comet-browser/,Browsers,158.0.8127.331,universal,13,True,,Perplexity AI Inc.,developer_id,True,,False,['contacts'],auto
@@ -198,7 +198,7 @@ ComfyUI,https://macsoftpark.net/comfyui/,AI,1.2.5,Apple Silicon only,13,True,,Dr
 Commander One,https://macsoftpark.net/commander-one/,Files & Cloud,3.18,universal,10.13,True,,"Electronic Team, Inc.",developer_id,True,,False,[],sparkle
 Compositor,https://macsoftpark.net/compositor/,Graphics & Design,1.9.3,Apple Silicon only,26,True,,Wonder Assembly LLC,developer_id,True,,True,[],sparkle
 Compressor,https://macsoftpark.net/compressor/,Video,6.0,universal,26.6,False,,,,False,,,[],appstore
-Conductor,https://macsoftpark.net/conductor/,Developer Tools,0.104.3,separate builds,13,True,,Charlie Holtz,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'folders', 'bluetooth']",auto
+Conductor,https://macsoftpark.net/conductor/,Developer Tools,0.105.0,separate builds,13,True,,Charlie Holtz,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'folders', 'bluetooth']",auto
 Context,https://macsoftpark.net/context/,Developer Tools,1.0.10,universal,15,True,,Indragie Karunaratne,developer_id,True,,False,[],sparkle
 CopyClip,https://macsoftpark.net/copyclip/,Utilities,3.994.6,universal,12,True,,FIPLAB Ltd,developer_id,True,,True,['automation'],sparkle
 Cork,https://macsoftpark.net/cork/,Utilities,2.1.2.2,universal,14,True,,David Bures,developer_id,True,,False,[],manual
@@ -220,15 +220,15 @@ Dayflow,https://macsoftpark.net/dayflow/,Productivity,2.9.10,Apple Silicon only,
 DB Browser for SQLite,https://macsoftpark.net/db-browser-for-sqlite/,Developer Tools,3.13.1,universal,10.13,True,,Justin Clift,developer_id,True,qt,False,[],manual
 DBeaver,https://macsoftpark.net/dbeaver/,Developer Tools,26.3.0,separate builds,11,True,,DBeaver Corporation,developer_id,True,,False,"['camera', 'microphone', 'location', 'folders', 'volumes', 'bluetooth', 'automation']",auto
 DbGate,https://macsoftpark.net/dbgate/,Developer Tools,7.3.7,universal,13,True,,Jan Prochazka,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",manual
-DBngin,https://macsoftpark.net/dbngin/,Developer Tools,27.2.0,universal,12,True,,TablePlus Inc,developer_id,True,,False,['automation'],sparkle
+DBngin,https://macsoftpark.net/dbngin/,Developer Tools,27.3.0,universal,12,True,,TablePlus Inc,developer_id,True,,False,['automation'],sparkle
 DBX,https://macsoftpark.net/dbx/,Developer Tools,0.6.79,separate builds,10.13,True,,xianbin yin,developer_id,True,,False,['local-network'],auto
 Deckset,https://macsoftpark.net/deckset/,Office,2.1.1,universal,10.15,True,,Pawel Dudek,developer_id,True,,False,['local-network'],sparkle
 DeepL,https://macsoftpark.net/deepl/,Productivity,26.11.23117384962,universal,15,True,,DeepL GmbH,developer_id,True,,False,"['microphone', 'folders']",sparkle
 DeepSeek Harness,https://macsoftpark.net/deepseek-harness/,AI,0.2.2-rc.5,Apple Silicon only,13,True,,"Hangzhou DeepSeek Artificial Intelligence Co., Ltd",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Deezer,https://macsoftpark.net/deezer/,Audio,8.0.10,universal,12,True,,DEEZER SA,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",auto
-Default Folder X,https://macsoftpark.net/default-folder-x/,Utilities,6.3.3,universal,10.13,True,,St. Clair Software,developer_id,True,,False,"['contacts', 'calendars', 'reminders', 'photos', 'automation', 'media-library', 'admin']",sparkle
+Default Folder X,https://macsoftpark.net/default-folder-x/,Utilities,6.3.4,universal,10.13,True,,St. Clair Software,developer_id,True,,False,"['contacts', 'calendars', 'reminders', 'photos', 'automation', 'media-library', 'admin']",sparkle
 Defold,https://macsoftpark.net/defold/,Developer Tools,1.14.2,separate builds,12,True,,Stiftelsen Defold Foundation,developer_id,True,,False,['local-network'],auto
-Delta,https://macsoftpark.net/zed-delta/,AI,0.32.1,Apple Silicon only,13,True,,"Zed Industries, Inc.",developer_id,True,,False,['automation'],auto
+Delta,https://macsoftpark.net/zed-delta/,AI,0.32.3,Apple Silicon only,13,True,,"Zed Industries, Inc.",developer_id,True,,False,['automation'],auto
 Descript,https://macsoftpark.net/descript/,Video,114.0.4-release.20250509.32955,separate builds,14,True,,"Descript, Inc.",developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",auto
 DeskPad,https://macsoftpark.net/deskpad/,Utilities,1.3.2,universal,13,True,,Bastian Andelefski,developer_id,True,,True,[],manual
 Deskreen,https://macsoftpark.net/deskreen/,Utilities,3.2.16,separate builds,11,True,,Pavlo Buidenkov,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",manual
@@ -274,13 +274,13 @@ Eclipse IDE,https://macsoftpark.net/eclipse-java/,Developer Tools,4.42,separate 
 Eclipse Memory Analyzer,https://macsoftpark.net/memoryanalyzer/,Developer Tools,1.17.0.20260601,separate builds,11,True,,"Eclipse Foundation, Inc.",developer_id,True,,False,[],manual
 Eclipse Temurin,https://macsoftpark.net/temurin/,Developer Tools,27.0.1.1,separate builds,12,False,,,,False,,,[],manual
 Elasticvue,https://macsoftpark.net/elasticvue/,Developer Tools,2.0.1,separate builds,10.15,True,,Carsten König,developer_id,True,,False,[],auto
-electerm,https://macsoftpark.net/electerm/,Developer Tools,6.3.6,separate builds,13,True,,Xudong ZHAO,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
+electerm,https://macsoftpark.net/electerm/,Developer Tools,6.5.8,separate builds,13,True,,Xudong ZHAO,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 ElegooSlicer,https://macsoftpark.net/elegoo-slicer/,Graphics & Design,1.5.3.5,separate builds,10.15,True,,"Shenzhen Elegoo Technology Co.,ltd",developer_id,True,,False,[],manual
 Element,https://macsoftpark.net/element/,Communication,1.12.36,universal,13,True,,Vector Creations Limited,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Elgato Stream Deck,https://macsoftpark.net/elgato-stream-deck/,Utilities,8.0.0.24582,universal,13,True,,"Corsair Memory, Inc.",developer_id,True,,,[],auto
 Elgato Studio,https://macsoftpark.net/elgato-studio/,Video,2.0.0.2230,universal,15,True,,"Corsair Memory, Inc.",developer_id,True,,True,"['camera', 'microphone', 'photos', 'speech']",sparkle
 Elmedia Player,https://macsoftpark.net/elmedia-player/,Video,8.24,universal,10.13,True,,"Electronic Team, Inc.",developer_id,True,,False,['local-network'],sparkle
-Emacs,https://macsoftpark.net/emacs/,Developer Tools,31.1,universal,10.12,True,,Galvanix,developer_id,True,,False,"['folders', 'volumes', 'automation', 'speech']",manual
+Emacs,https://macsoftpark.net/emacs/,Developer Tools,31.1-1,universal,10.12,True,,Galvanix,developer_id,True,,False,"['folders', 'volumes', 'automation', 'speech']",manual
 Emdash,https://macsoftpark.net/emdash/,AI,1.2.19,separate builds,13,True,,Arne Strickmann,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'local-network']",manual
 Ente Auth,https://macsoftpark.net/ente-auth/,Security & Privacy,4.4.27,universal,12,True,,"Ente Technologies, Inc.",developer_id,True,flutter,True,[],manual
 Epic Games Launcher,https://macsoftpark.net/epic-games-launcher/,Games,20.3.3,universal,13.5,True,,"Epic Games International, S.a.r.l.",developer_id,True,,False,"['microphone', 'bluetooth', 'speech']",auto
@@ -337,7 +337,7 @@ Gabsy,https://macsoftpark.net/gabsy/,AI,,Apple Silicon only,26,False,,,,False,,,
 GarageBand,https://macsoftpark.net/garageband/,Audio,10.4.15,,15.6,False,,,,False,,,[],appstore
 Geany,https://macsoftpark.net/geany/,Developer Tools,2.1,separate builds,10.13,True,,Jiri Techet,developer_id,True,,False,[],manual
 Geekbench,https://macsoftpark.net/geekbench/,Utilities,7.0.0,universal,15,True,,Primate Labs Inc.,developer_id,True,,False,[],sparkle
-GeForce NOW,https://macsoftpark.net/geforce-now/,Games,2.0.91.121,universal,10.15,True,,NVIDIA Corporation,developer_id,True,cef,False,[],auto
+GeForce NOW,https://macsoftpark.net/geforce-now/,Games,2.0.91.128,universal,10.15,True,,NVIDIA Corporation,developer_id,True,cef,False,[],auto
 Gemini 2,https://macsoftpark.net/gemini-duplicate-finder/,Utilities,2.10.1,universal,10.13,True,,MacPaw Way Ltd,developer_id,True,,False,"['photos', 'automation']",auto
 Gemini,https://macsoftpark.net/google-gemini/,AI,1.153.4.1690,Apple Silicon only,15,True,,Google LLC,developer_id,True,,False,"['camera', 'microphone', 'location', 'calendars', 'reminders', 'folders', 'automation']",auto
 Genymotion,https://macsoftpark.net/genymotion/,Virtualization & Remote,3.11.0,separate builds,15,False,,Cedric RAVALEC,developer_id,True,qt,False,"['camera', 'microphone']",manual
@@ -358,7 +358,7 @@ Glyphs,https://macsoftpark.net/glyphs/,Graphics & Design,4.2,universal,12,True,,
 GNU TeXmacs,https://macsoftpark.net/texmacs/,Office,2.1.5,separate builds,11,True,,Liza Belos,developer_id,True,,False,[],auto
 GnuCash,https://macsoftpark.net/gnucash/,Office,5.17-1,separate builds,11,True,,John D Ralls,developer_id,True,,False,[],manual
 Gõ Nhanh,https://macsoftpark.net/gonhanh/,Productivity,1.0.165,universal,13,True,,Kha Phan,developer_id,True,,False,['automation'],auto
-Godot,https://macsoftpark.net/godot/,Developer Tools,4.7.2,universal,10.13,True,,Prehensile Tales B.V.,developer_id,True,,False,"['camera', 'microphone']",manual
+Godot,https://macsoftpark.net/godot/,Developer Tools,4.8,universal,10.13,True,,Prehensile Tales B.V.,developer_id,True,,False,"['camera', 'microphone']",manual
 GOG Galaxy,https://macsoftpark.net/gog-galaxy/,Games,2.1.13.85,Apple Silicon only,14,False,,,,False,,,[],auto
 GoLand,https://macsoftpark.net/goland/,Developer Tools,2026.3.1,separate builds,10.13,True,,JetBrains s.r.o.,developer_id,True,,False,"['camera', 'microphone', 'location', 'folders', 'volumes', 'bluetooth', 'local-network', 'automation']",auto
 Goodnotes,https://macsoftpark.net/goodnotes/,Productivity,7.1.40,,15.7,False,,,,False,,,[],appstore
@@ -373,13 +373,13 @@ Gram,https://macsoftpark.net/gram/,Developer Tools,3.7.0,separate builds,10.15.7
 Grammarly,https://macsoftpark.net/grammarly/,Productivity,1.217.0.0,universal,11,True,,"Grammarly, Inc",developer_id,True,,False,"['microphone', 'system-audio', 'automation']",auto
 Gramps,https://macsoftpark.net/gramps/,Productivity,6.0.8,separate builds,11,True,,John D Ralls,developer_id,True,,False,[],manual
 GrandPerspective,https://macsoftpark.net/grandperspective/,Utilities,3.8.2,universal,14,True,,Erwin Bonsma,developer_id,True,,True,"['reminders', 'photos', 'folders']",manual
-GrandTotal,https://macsoftpark.net/grandtotal/,Office,10.1.0.29,universal,10.15,True,,Stefan Fuerst,developer_id,True,,False,"['camera', 'contacts', 'calendars', 'local-network', 'automation']",sparkle
+GrandTotal,https://macsoftpark.net/grandtotal/,Office,10.1.0.30,universal,10.15,True,,Stefan Fuerst,developer_id,True,,False,"['camera', 'contacts', 'calendars', 'local-network', 'automation']",sparkle
 Granola,https://macsoftpark.net/granola/,Productivity,7.934.1,universal,14.2,True,,Granola Labs Ltd,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'location', 'contacts', 'bluetooth']",auto
 GraphicConverter,https://macsoftpark.net/graphicconverter/,Graphics & Design,12.5.4,universal,10.13,True,,Lemke Software GmbH,developer_id,True,,False,"['camera', 'microphone', 'photos', 'folders', 'volumes', 'automation']",sparkle
 Gray,https://macsoftpark.net/gray/,Utilities,0.17.0,universal,10.14,True,,Christoffer Winterkvist,developer_id,True,,False,['automation'],manual
 GridCraft,https://macsoftpark.net/gridcraft/,Office,0.20.0,universal,11,True,,Learning Machines LLC,developer_id,True,,False,[],manual
-Grok Bot,https://macsoftpark.net/grok-bot/,AI,1.10.2,separate builds,12,True,,Anysphere Incorporated,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
-Grok Build,https://macsoftpark.net/grok-build/,Developer Tools,3.34.8,separate builds,12,True,,Hilary Stout,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'automation']",auto
+Grok Bot,https://macsoftpark.net/grok-bot/,AI,1.11.1,separate builds,12,True,,Anysphere Incorporated,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
+Grok Build,https://macsoftpark.net/grok-build/,Developer Tools,3.34.14,separate builds,12,True,,Hilary Stout,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'automation']",auto
 Gyroflow,https://macsoftpark.net/gyroflow/,Video,1.7.1,universal,10.15,True,,Adrian Ross,developer_id,True,qt,False,[],manual
 Halloy,https://macsoftpark.net/halloy/,Communication,2026.10.1,universal,11,True,,Peter Gammelgaard,developer_id,True,,False,[],manual
 Hammerspoon,https://macsoftpark.net/hammerspoon/,Utilities,1.1.1,universal,13,True,,Chris Jones,developer_id,True,,False,"['camera', 'microphone', 'location', 'automation']",sparkle
@@ -394,10 +394,10 @@ Herdr,https://macsoftpark.net/herdr-app/,Developer Tools,0.1.21,Apple Silicon on
 Hermes Desktop,https://macsoftpark.net/hermes-desktop/,AI,0.23.6,Apple Silicon only,12,True,,Brooklyn Nicholson,developer_id,True,,False,[],manual
 Heroic Games Launcher,https://macsoftpark.net/heroic-games-launcher/,Games,2.22.4,separate builds,14,True,,Flavio Lima,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Hex Fiend,https://macsoftpark.net/hex-fiend/,Developer Tools,2.18.1,universal,10.14,True,,Kevin Wojniak,developer_id,True,,False,[],sparkle
-Hex,https://macsoftpark.net/hex/,AI,3.7.0,Apple Silicon only,15,True,,"Anomaly Innovations, Inc.",developer_id,True,,False,"['camera', 'microphone', 'system-audio', 'calendars', 'automation']",auto
+Hex,https://macsoftpark.net/hex/,AI,3.8.1,Apple Silicon only,15,True,,"Anomaly Innovations, Inc.",developer_id,True,,False,"['camera', 'microphone', 'system-audio', 'calendars', 'automation']",auto
 Heynote,https://macsoftpark.net/heynote/,Developer Tools,2.9.1,separate builds,12,True,,Heylab AB,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",auto
 Hidden Bar,https://macsoftpark.net/hidden-bar/,Utilities,1.13.4,universal,13,True,,Dwarves Foundation Company Limited,developer_id,True,,False,[],sparkle
-Highball,https://macsoftpark.net/highball/,Games,0.10.29,Apple Silicon only,14,True,,Gauthier PIARRETTE,developer_id,True,,False,"['microphone', 'local-network']",sparkle
+Highball,https://macsoftpark.net/highball/,Games,0.10.31,Apple Silicon only,14,True,,Gauthier PIARRETTE,developer_id,True,,False,"['microphone', 'local-network']",sparkle
 Home Assistant,https://macsoftpark.net/home-assistant/,Productivity,2026.12.0,universal,13,True,,"Nabu Casa, Inc",developer_id,True,catalyst,True,"['camera', 'microphone', 'location', 'reminders', 'photos', 'bluetooth', 'local-network', 'speech', 'motion', 'focus', 'siri', 'face-id']",manual
 Homerow,https://macsoftpark.net/homerow/,Utilities,3.0.0,universal,13,True,,"SuperUltra, Inc.",developer_id,True,,False,[],sparkle
 HOP,https://macsoftpark.net/hop/,Office,0.5.6,separate builds,12,True,,playmore Corp.,developer_id,True,,False,[],manual
@@ -406,14 +406,14 @@ Hoppscotch,https://macsoftpark.net/hoppscotch/,Developer Tools,26.11.1-0,separat
 Hot,https://macsoftpark.net/hot/,Utilities,1.9.4,universal,10.13,True,,Jean-David Gadina,developer_id,True,,False,[],auto
 HTTP Toolkit,https://macsoftpark.net/http-toolkit/,Developer Tools,1.27.4,separate builds,12,True,,Tim Perry,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",manual
 HTTPie Desktop,https://macsoftpark.net/httpie-desktop/,Developer Tools,2025.2.0,separate builds,10.13,True,,"Apible, Inc.",developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",manual
-Hyperkey,https://macsoftpark.net/hyperkey/,Utilities,1.58,universal,10.15,True,,Ryan Hanson,developer_id,True,,False,[],sparkle
+Hyperkey,https://macsoftpark.net/hyperkey/,Utilities,1.59,universal,10.15,True,,Ryan Hanson,developer_id,True,,False,[],sparkle
 iA Writer,https://macsoftpark.net/ia-writer/,Office,8.2.5,,10.15,False,,,,False,,,[],appstore
 Ice,https://macsoftpark.net/ice/,Utilities,0.11.12,universal,14,True,,Jordan Baird,developer_id,True,,False,[],sparkle
 IINA,https://macsoftpark.net/iina/,Video,1.5.2,universal,12,True,,Hechen Li,developer_id,True,,False,[],sparkle
 ImageOptim,https://macsoftpark.net/imageoptim/,Utilities,1.9.3,universal,11,True,,Kornel Lesinski,developer_id,True,,False,[],sparkle
 iMazing,https://macsoftpark.net/imazing/,Files & Cloud,3.7.0,universal,10.12,True,,DigiDNA SA,developer_id,True,,False,"['camera', 'contacts', 'photos', 'local-network', 'automation']",sparkle
 iMovie,https://macsoftpark.net/imovie/,Video,10.4.6,,26.6,False,,,,False,,,[],appstore
-incident.io,https://macsoftpark.net/incident-io/,Developer Tools,1.4.19,universal,15,True,,Pineapple Technology Ltd,developer_id,True,,False,['automation'],sparkle
+incident.io,https://macsoftpark.net/incident-io/,Developer Tools,1.4.20,universal,15,True,,Pineapple Technology Ltd,developer_id,True,,False,['automation'],sparkle
 Infuse,https://macsoftpark.net/infuse/,Video,8.5.12,,15,False,,,,False,,,[],appstore
 Inkscape,https://macsoftpark.net/inkscape/,Graphics & Design,1.4.4,separate builds,11.3,True,,Rene de Hesselle,developer_id,True,,False,['folders'],manual
 Input 0,https://macsoftpark.net/input0/,AI,0.6.1,Apple Silicon only,11,True,,Hui Zheng,developer_id,True,,False,"['microphone', 'automation']",manual
@@ -473,7 +473,7 @@ KiCad,https://macsoftpark.net/kicad/,Graphics & Design,10.0.8,universal,12,True,
 Kid3,https://macsoftpark.net/kid3/,Audio,3.10.2,separate builds,13,True,,K Desktop Environment e.V.,developer_id,True,qt,False,[],manual
 Kimi,https://macsoftpark.net/kimi/,AI,3.2.33,separate builds,12,False,,"Beijing Moonshot Technology Co., Ltd",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'local-network', 'automation']",manual
 Kindle,https://macsoftpark.net/kindle/,Productivity,7.72,,14,False,,,,False,,,[],appstore
-Kiro,https://macsoftpark.net/kiro/,Developer Tools,1.7.2,separate builds,13,True,,AMZN Mobile LLC,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
+Kiro,https://macsoftpark.net/kiro/,Developer Tools,1.7.25,separate builds,13,True,,AMZN Mobile LLC,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 kitty,https://macsoftpark.net/kitty/,Developer Tools,0.51.1,universal,12,True,,Kovid Goyal,developer_id,True,,False,"['camera', 'microphone', 'location', 'contacts', 'calendars', 'reminders', 'photos', 'bluetooth', 'local-network', 'automation', 'speech', 'motion', 'admin']",manual
 Kiwix,https://macsoftpark.net/kiwix/,Productivity,3.19.0,universal,14.6,True,,Wikimedia CH,developer_id,True,,True,"['location', 'photos']",manual
 Klogg,https://macsoftpark.net/klogg/,Developer Tools,22.06.0.1289,Intel only,10.14,True,,Anton Filimonov,developer_id,True,qt,False,[],manual
@@ -508,7 +508,7 @@ LiveAtlas,https://macsoftpark.net/liveatlas/,Utilities,1.4.1,Apple Silicon only,
 Llama,https://macsoftpark.net/llama/,AI,0.51.1,Apple Silicon only,15,True,,Caret.io OOD,developer_id,True,,False,[],sparkle
 LlamaChat,https://macsoftpark.net/llamachat/,AI,1.2.0,universal,13,True,,A N Rozanski,developer_id,True,,False,[],sparkle
 LM Studio Bionic,https://macsoftpark.net/lm-studio-bionic/,AI,1.2.6,Apple Silicon only,12,True,,Element Labs Inc,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'local-network']",auto
-LM Studio,https://macsoftpark.net/lm-studio/,AI,0.4.30,Apple Silicon only,14,True,,Element Labs Inc,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",auto
+LM Studio,https://macsoftpark.net/lm-studio/,AI,0.4.31,Apple Silicon only,14,True,,Element Labs Inc,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",auto
 lo-rain,https://macsoftpark.net/lo-rain/,Utilities,,Apple Silicon only,14,False,,,,False,,,[],
 Local,https://macsoftpark.net/local-wp/,Developer Tools,10.2.0,separate builds,12,True,,"WPEngine, Inc.",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 LocalCan,https://macsoftpark.net/localcan/,Developer Tools,3.4.0,separate builds,12,True,,Jarek Ceborski,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",manual
@@ -521,7 +521,7 @@ Logitech G HUB,https://macsoftpark.net/logitech-g-hub/,Utilities,2026.8.1032159,
 Logseq,https://macsoftpark.net/logseq/,Productivity,2.0.4,separate builds,12,True,,Logseq Inc.,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Longbridge Pro,https://macsoftpark.net/longbridge-pro/,Productivity,2.41.1,separate builds,11,True,,Longport Technology HK Limited,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",manual
 LookAway,https://macsoftpark.net/lookaway/,Productivity,2.5.2,universal,13,True,,"Mystical Bits, LLC",developer_id,True,,False,"['calendars', 'automation']",sparkle
-Loom,https://macsoftpark.net/loom/,Video,0.391.0,separate builds,12,True,,"Loom, Inc",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'automation']",auto
+Loom,https://macsoftpark.net/loom/,Video,0.392.0,separate builds,12,True,,"Loom, Inc",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'automation']",auto
 Loop,https://macsoftpark.net/loop/,Productivity,1.4.2,universal,13,True,,Kai Azim,developer_id,True,,False,[],auto
 Loopback,https://macsoftpark.net/loopback/,Audio,2.5.1,universal,14.5,True,,"Rogue Amoeba Software, Inc.",developer_id,True,,False,[],auto
 LosslessCut,https://macsoftpark.net/losslesscut/,Video,3.70.2,separate builds,13,True,,Mikael Finstad,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",manual
@@ -599,7 +599,7 @@ mitmproxy,https://macsoftpark.net/mitmproxy/,Developer Tools,12.3.1,separate bui
 MKVToolNix,https://macsoftpark.net/mkvtoolnix/,Video,104.0-1,separate builds,13,True,,Graham Thompson,developer_id,True,,False,[],manual
 Mockoon,https://macsoftpark.net/mockoon/,Developer Tools,9.11.0,separate builds,13,True,,1kB SARL-S,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Modern CSV,https://macsoftpark.net/modern-csv/,Productivity,3.0.2,universal,13,True,,MPQV Group LLC,developer_id,True,qt,False,[],manual
-Modrinth App,https://macsoftpark.net/modrinth/,Games,0.24.1,universal,11,True,,Spark Universe GmbH,developer_id,True,,False,"['camera', 'microphone', 'local-network']",auto
+Modrinth App,https://macsoftpark.net/modrinth/,Games,0.24.2,universal,11,True,,Spark Universe GmbH,developer_id,True,,False,"['camera', 'microphone', 'local-network']",auto
 Mole,https://macsoftpark.net/mole/,Utilities,1.24.0,universal,14,True,,wei tang,developer_id,True,,False,"['folders', 'automation', 'admin']",sparkle
 MongoDB Compass,https://macsoftpark.net/mongodb-compass/,Developer Tools,1.53.4,separate builds,14,True,,"MongoDB, Inc.",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'local-network']",auto
 MonitorControl,https://macsoftpark.net/monitorcontrol/,Utilities,4.4.0,universal,10.15,True,,Istvan Toth,developer_id,True,,False,[],sparkle
@@ -640,7 +640,7 @@ NeoHtop,https://macsoftpark.net/neohtop/,Utilities,1.3.0,separate builds,10.13,T
 Neovide,https://macsoftpark.net/neovide/,Developer Tools,0.17.7,separate builds,12,True,,ALEXSANDE FALCUCCI DOS SANTOS,developer_id,True,,False,['microphone'],manual
 NetEase Cloud Music,https://macsoftpark.net/netease-music/,Audio,3.1.14,universal,10.14,True,,"Hangzhou Netease Cloud Music Technology Co., Ltd.",developer_id,True,cef,False,['microphone'],sparkle
 NetNewsWire,https://macsoftpark.net/netnewswire/,Productivity,7.3.1,universal,15,True,,Brent Simmons,developer_id,True,,True,['automation'],sparkle
-Netron,https://macsoftpark.net/netron/,AI,9.3.9,universal,13,True,,Lutz Roeder,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
+Netron,https://macsoftpark.net/netron/,AI,9.4.0,universal,13,True,,Lutz Roeder,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 NetViews,https://macsoftpark.net/netviews/,Utilities,2.14,universal,14,True,,William Bushong,developer_id,True,,False,['location'],sparkle
 Nextcloud,https://macsoftpark.net/nextcloud/,Files & Cloud,35.0.5,universal,13,True,,Nextcloud GmbH,developer_id,True,,,[],sparkle
 Nextpad++,https://macsoftpark.net/nextpad/,Developer Tools,1.1.4,universal,11,True,,Andrey Letov,developer_id,True,,False,"['folders', 'volumes']",manual
@@ -662,44 +662,44 @@ OBS Studio,https://macsoftpark.net/obs-studio/,Video,33.0.3,separate builds,13,T
 Obsidian,https://macsoftpark.net/obsidian/,Productivity,1.15.1,universal,12,True,,Dynalist Inc.,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'contacts', 'calendars', 'reminders', 'bluetooth', 'automation']",auto
 ocenaudio,https://macsoftpark.net/ocenaudio/,Audio,3.22.3,universal,14.4,True,,Rui Seara Junior,developer_id,True,qt,False,"['microphone', 'system-audio']",manual
 OK JSON,https://macsoftpark.net/ok-json/,Developer Tools,3.1.4,universal,15,True,,Anybox LTD,developer_id,True,,True,[],sparkle
-Ollama,https://macsoftpark.net/ollama/,AI,0.40.21,universal,14,True,,"Infra Technologies, Inc",developer_id,True,,False,[],auto
+Ollama,https://macsoftpark.net/ollama/,AI,0.40.22,universal,14,True,,"Infra Technologies, Inc",developer_id,True,,False,[],auto
 Ollamac,https://macsoftpark.net/ollamac/,AI,3.0.3,universal,14,True,,Kevin Hermawan,developer_id,True,,True,[],sparkle
 OmniDiskSweeper,https://macsoftpark.net/omnidisksweeper/,Utilities,1.16,universal,11,True,,The Omni Group,developer_id,True,,False,"['contacts', 'calendars', 'reminders', 'photos', 'folders', 'volumes', 'automation', 'media-library', 'admin']",auto
 OmniFocus,https://macsoftpark.net/omnifocus/,Productivity,4.10.2,universal,15.2,True,,The Omni Group,developer_id,True,,True,"['location', 'contacts', 'calendars', 'local-network', 'automation']",auto
 OmniGraffle,https://macsoftpark.net/omnigraffle/,Graphics & Design,7.26.1,universal,14,True,,The Omni Group,developer_id,True,,True,['automation'],auto
 OmniWM,https://macsoftpark.net/omniwm/,Utilities,0.9.0,Apple Silicon only,26,True,,Oliver Nikolic,developer_id,True,,False,"['microphone', 'system-audio', 'location', 'calendars', 'reminders', 'bluetooth', 'automation']",auto
-OneDrive,https://macsoftpark.net/onedrive/,Files & Cloud,26.218.1108.0006,universal,15,True,,Microsoft Corporation,developer_id,True,,,[],auto
+OneDrive,https://macsoftpark.net/onedrive/,Files & Cloud,26.228.1122.0003,universal,15,True,,Microsoft Corporation,developer_id,True,,,[],auto
 ONLYOFFICE,https://macsoftpark.net/onlyoffice/,Office,10.0.0,separate builds,10.13,True,,Ascensio System SIA,developer_id,True,cef,False,"['camera', 'microphone', 'bluetooth']",sparkle
 OnlySwitch,https://macsoftpark.net/onlyswitch/,Utilities,3.9.0,universal,14,True,,Bo Liu,developer_id,True,,False,"['system-audio', 'bluetooth', 'local-network', 'automation']",sparkle
 OnyX,https://macsoftpark.net/onyx/,Utilities,5.1.3,Apple Silicon only,27,True,5.0.6,Joel BARRIERE,developer_id,True,,False,[],manual
 Open Design,https://macsoftpark.net/open-design/,Graphics & Design,0.27.4,separate builds,12,True,,Wei Huang,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Open WebUI,https://macsoftpark.net/open-webui/,AI,0.1.4,separate builds,13,True,,Open WebUI Inc.,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 OpenBoard,https://macsoftpark.net/openboard/,Productivity,1.7.7,universal,12,True,,DIP - Etat de Geneve,developer_id,True,qt,False,"['camera', 'microphone', 'automation']",manual
-OpenChamber,https://macsoftpark.net/openchamber/,AI,2.9.1,separate builds,13,True,,Bohdan  Tryapitsyn,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'calendars', 'reminders', 'bluetooth', 'local-network', 'automation']",auto
-OpenClaw,https://macsoftpark.net/openclaw/,AI,2026.12.7,universal,26,True,,OpenClaw Foundation,developer_id,True,,False,"['camera', 'microphone', 'location', 'reminders', 'local-network', 'automation', 'speech']",sparkle
+OpenChamber,https://macsoftpark.net/openchamber/,AI,2.10.0,separate builds,13,True,,Bohdan  Tryapitsyn,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'calendars', 'reminders', 'bluetooth', 'local-network', 'automation']",auto
+OpenClaw,https://macsoftpark.net/openclaw/,AI,2026.12.8,universal,26,True,,OpenClaw Foundation,developer_id,True,,False,"['camera', 'microphone', 'location', 'reminders', 'local-network', 'automation', 'speech']",sparkle
 OpenClip,https://macsoftpark.net/openclip/,Productivity,1.12.0,universal,14,True,,Matej Baco,developer_id,True,,False,['automation'],sparkle
 OpenCode,https://macsoftpark.net/opencode-desktop/,Developer Tools,2.5.1,separate builds,13,True,,"Anomaly Innovations, Inc.",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'folders', 'volumes', 'bluetooth']",auto
-OpenDisplay,https://macsoftpark.net/opendisplay/,Utilities,1.32.0,universal,14,True,,Philip Poloczek,developer_id,True,,False,['local-network'],sparkle
-OpenDisplay Receiver,https://macsoftpark.net/opendisplay-receiver/,Utilities,1.32.0,universal,12,True,,Philip Poloczek,developer_id,True,,False,"['local-network', 'automation']",sparkle
+OpenDisplay,https://macsoftpark.net/opendisplay/,Utilities,1.33.0,universal,14,True,,Philip Poloczek,developer_id,True,,False,['local-network'],sparkle
+OpenDisplay Receiver,https://macsoftpark.net/opendisplay-receiver/,Utilities,1.33.0,universal,12,True,,Philip Poloczek,developer_id,True,,False,"['local-network', 'automation']",sparkle
 OpenInTerminal,https://macsoftpark.net/openinterminal/,Utilities,2.3.9,universal,10.13,True,,Jianing Wang,developer_id,True,,False,['automation'],manual
 OpenLogi,https://macsoftpark.net/openlogi/,Utilities,0.9.0,separate builds,13,True,,AprilNEA LLC,developer_id,True,,False,['camera'],sparkle
 OpenMTP,https://macsoftpark.net/openmtp/,Files & Cloud,3.3.0,separate builds,10.14,True,,Ganesh Rathinavel,developer_id,True,electron,False,"['camera', 'microphone', 'photos', 'folders', 'volumes', 'bluetooth']",manual
 OpenPencil,https://macsoftpark.net/openpencil/,Graphics & Design,0.18.0,separate builds,13,True,,Danila Poyarkov,developer_id,True,,False,['microphone'],auto
 OpenRA,https://macsoftpark.net/openra/,Games,20250330,universal,10.11,True,,Matthias Mailander,developer_id,True,,False,[],manual
-OpenScreen,https://macsoftpark.net/openscreen/,Video,2.4.0,separate builds,13,True,,Etienne Lescot,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",manual
+OpenScreen,https://macsoftpark.net/openscreen/,Video,2.5.0,separate builds,13,True,,Etienne Lescot,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",manual
 OpenShot,https://macsoftpark.net/openshot-video-editor/,Video,4.3.0,Intel only,10.15,True,,"OpenShot Studios, LLC",developer_id,True,,False,"['camera', 'microphone']",manual
 OpenSuperWhisper,https://macsoftpark.net/opensuperwhisper/,AI,0.1.0,Apple Silicon only,14,True,,Kornienko Vyacheslav,developer_id,True,,False,"['microphone', 'automation']",manual
 OpenTTD,https://macsoftpark.net/openttd/,Games,15.3,universal,10.15,True,,OpenTTD Distribution Ltd,developer_id,True,,False,[],manual
 OpenUsage,https://macsoftpark.net/openusage/,Developer Tools,0.8.1,universal,15,True,,SUNSTORY LLC,developer_id,True,,False,[],sparkle
 OpenVPN Connect,https://macsoftpark.net/openvpn-connect/,Security & Privacy,3.9.1,separate builds,12,True,,OpenVPN Inc.,developer_id,True,,,[],manual
 OpenWebStart,https://macsoftpark.net/openwebstart/,Utilities,1.14.1,separate builds,10.15,False,,,,False,,,[],manual
-OpenWhispr,https://macsoftpark.net/openwhispr/,AI,1.12.5,separate builds,12,True,,Gizmo Labs Inc.,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'calendars', 'bluetooth']",auto
+OpenWhispr,https://macsoftpark.net/openwhispr/,AI,1.12.6,separate builds,12,True,,Gizmo Labs Inc.,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'calendars', 'bluetooth']",auto
 Opera,https://macsoftpark.net/opera/,Browsers,142.0.6098.32,universal,13,True,,Opera Software AS,developer_id,True,,False,[],auto
 OrbStack,https://macsoftpark.net/orbstack/,Virtualization & Remote,2.2.5,separate builds,14,True,,"Orbital Labs, LLC (U.S.)",developer_id,True,,False,"['camera', 'microphone', 'location', 'contacts', 'calendars', 'reminders', 'photos', 'folders', 'volumes', 'bluetooth', 'local-network', 'automation', 'speech', 'media-library', 'motion', 'admin']",sparkle
 OrcaSlicer,https://macsoftpark.net/orcaslicer/,Graphics & Design,2.5.3,universal,10.15,True,,Li Jiang,developer_id,True,,False,[],manual
 Orchard,https://macsoftpark.net/orchard/,Virtualization & Remote,2.7.1,Apple Silicon only,26,False,,Andrew Waters,developer_id,True,,False,['automation'],sparkle
 Orion Browser,https://macsoftpark.net/orion-browser/,Browsers,1.1.4,universal,10.14,True,,Kagi Inc.,developer_id,True,,False,"['camera', 'microphone', 'location', 'automation', 'speech']",sparkle
-Osaurus,https://macsoftpark.net/osaurus/,AI,1.0.20,Apple Silicon only,15.5,True,,Terence Pae,developer_id,True,,False,"['microphone', 'location', 'contacts', 'calendars', 'reminders', 'local-network', 'automation']",sparkle
+Osaurus,https://macsoftpark.net/osaurus/,AI,1.0.21,Apple Silicon only,15.5,True,,Terence Pae,developer_id,True,,False,"['microphone', 'location', 'contacts', 'calendars', 'reminders', 'local-network', 'automation']",sparkle
 Otty,https://macsoftpark.net/otty/,Developer Tools,1.6.5,separate builds,14,True,,Abner Lee,developer_id,True,,False,"['camera', 'microphone', 'location', 'contacts', 'calendars', 'reminders', 'photos', 'folders', 'bluetooth', 'local-network', 'automation', 'speech', 'motion', 'admin']",manual
 OverSight,https://macsoftpark.net/oversight/,Security & Privacy,2.4.0,universal,12,True,,"Objective-See, LLC",developer_id,True,,False,[],manual
 P4V,https://macsoftpark.net/p4v/,Developer Tools,2026.3,universal,12,True,,"Perforce Software, Inc.",developer_id,True,qt,False,[],manual
@@ -711,7 +711,7 @@ Paragon NTFS,https://macsoftpark.net/paragon-ntfs/,Utilities,17.0.488,separate b
 Parallels Desktop,https://macsoftpark.net/parallels-desktop/,Virtualization & Remote,27.1.0-58756,Apple Silicon only,14,True,,Parallels International GmbH,developer_id,True,qt,False,"['camera', 'microphone', 'contacts', 'folders', 'volumes', 'bluetooth', 'automation']",auto
 ParaView,https://macsoftpark.net/paraview/,Graphics & Design,6.2.1,separate builds,11,True,,Kitware Inc.,developer_id,True,qt,False,[],manual
 Parsec,https://macsoftpark.net/parsec/,Virtualization & Remote,150-105c,universal,10.15,True,,"Parsec Cloud, Inc.",developer_id,True,,,[],auto
-Paseo,https://macsoftpark.net/paseo/,AI,0.20.3,separate builds,13,True,,Mohamed Boudra Ziani,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
+Paseo,https://macsoftpark.net/paseo/,AI,0.21.1,separate builds,13,True,,Mohamed Boudra Ziani,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Passepartout,https://macsoftpark.net/passepartout/,Security & Privacy,3.12.10,separate builds,14,True,,Algoritmico Ltd,developer_id,True,,True,"['camera', 'location', 'local-network']",manual
 Path Finder,https://macsoftpark.net/path-finder/,Files & Cloud,26.1.10,universal,13,True,,Distant Future Corp,developer_id,True,,False,"['contacts', 'automation']",sparkle
 PCSX2,https://macsoftpark.net/pcsx2/,Games,2.8.2,Intel only,11,True,,Ty Lamontagne,developer_id,True,,False,"['camera', 'microphone']",manual
@@ -730,7 +730,7 @@ pgAdmin,https://macsoftpark.net/pgadmin/,Developer Tools,9.20,separate builds,14
 Phoenix Code,https://macsoftpark.net/phoenix-code/,Developer Tools,5.5.11,separate builds,10.13,True,,CORE.AI SCIENTIFIC TECHNOLOGIES PRIVATE LIMITED,developer_id,True,,False,[],auto
 Phoenix,https://macsoftpark.net/phoenix/,Productivity,4.0.1,universal,10.14.6,True,,Kytkemo Ltd,developer_id,True,,False,[],sparkle
 Phosphene,https://macsoftpark.net/phosphene/,Utilities,1.12.0,universal,26,True,,Elysia Muñoz,developer_id,True,,False,[],manual
-PhotoCraft,https://macsoftpark.net/photocraft/,Graphics & Design,0.24.5,universal,11,True,,Learning Machines LLC,developer_id,True,,False,[],manual
+PhotoCraft,https://macsoftpark.net/photocraft/,Graphics & Design,0.24.6,universal,11,True,,Learning Machines LLC,developer_id,True,,False,[],manual
 PhotoSweeper X,https://macsoftpark.net/photosweeper-x/,Utilities,5.5.6,universal,10.15,True,,Maksym Cherniaiev,developer_id,True,,True,"['photos', 'folders', 'automation']",sparkle
 PhpStorm,https://macsoftpark.net/phpstorm/,Developer Tools,2026.3.1,separate builds,10.13,True,,JetBrains s.r.o.,developer_id,True,,False,"['camera', 'microphone', 'location', 'folders', 'volumes', 'bluetooth', 'local-network', 'automation']",auto
 PicGo,https://macsoftpark.net/picgo/,Utilities,3.0.5,separate builds,12,True,,Huangyao Zeng,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",manual
@@ -742,7 +742,7 @@ Pinta,https://macsoftpark.net/pinta/,Graphics & Design,3.1.2,separate builds,11,
 Pixelmator Pro,https://macsoftpark.net/pixelmator-pro/,Graphics & Design,3.8,universal,12,False,,,,False,,,[],appstore
 PixiEditor,https://macsoftpark.net/pixieditor/,Graphics & Design,2.1.2.5,universal,10.15,True,,Pixi Labs Sp. z o.o.,developer_id,True,,False,[],manual
 PixPin,https://macsoftpark.net/pixpin/,Utilities,3.6.7.0,universal,10.15,True,,"Shenzhen Shendu Tujing Technology Co., Ltd.",developer_id,True,qt,False,"['camera', 'microphone', 'folders', 'automation']",auto
-Plasticity,https://macsoftpark.net/plasticity/,Graphics & Design,26.2.13,separate builds,12,True,,Nick Kallen,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'folders', 'bluetooth']",manual
+Plasticity,https://macsoftpark.net/plasticity/,Graphics & Design,26.2.14,separate builds,12,True,,Nick Kallen,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'folders', 'bluetooth']",manual
 Plex,https://macsoftpark.net/plex/,Video,1.115.0.426,universal,10.14,True,,Plex Inc.,developer_id,True,qt,False,[],auto
 Plex Media Server,https://macsoftpark.net/plex-media-server/,Video,1.43.6.11212,universal,10.13,True,,Plex Inc.,developer_id,True,,False,[],auto
 Plexamp,https://macsoftpark.net/plexamp/,Audio,4.50.20,separate builds,10.15,True,,"Plex, Inc",developer_id,True,,False,[],auto
@@ -755,12 +755,12 @@ Porting Kit,https://macsoftpark.net/porting-kit/,Virtualization & Remote,6.7.0,s
 Positron,https://macsoftpark.net/positron/,Developer Tools,2026.12.0-353,separate builds,12,True,,RStudio Inc.,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'local-network', 'automation']",manual
 Postgres.app,https://macsoftpark.net/postgres-app/,Developer Tools,3.0,universal,11,True,,Jakob Egger,developer_id,False,,False,['automation'],sparkle
 Postico,https://macsoftpark.net/postico/,Developer Tools,2.3.5,universal,14,True,,Jakob Egger,developer_id,True,,True,[],sparkle
-Postman,https://macsoftpark.net/postman/,Developer Tools,12.40.3,separate builds,12,True,,"Postdot Technologies, Inc",developer_id,True,electron,False,[],auto
+Postman,https://macsoftpark.net/postman/,Developer Tools,12.40.4,separate builds,12,True,,"Postdot Technologies, Inc",developer_id,True,electron,False,[],auto
 Prism Launcher,https://macsoftpark.net/prism-launcher/,Games,12.0.0,universal,12,True,,Sefa Eyeoglu,developer_id,True,qt,False,"['camera', 'microphone', 'folders', 'local-network']",sparkle
 Pritunl,https://macsoftpark.net/pritunl/,Security & Privacy,1.4.4823.50,universal,,True,,"Pritunl, Inc.",developer_id,True,,,[],manual
 ProPresenter,https://macsoftpark.net/propresenter/,Office,22.1,universal,14.6,True,,Renewed Vision LLC,developer_id,True,,False,"['camera', 'microphone', 'photos', 'folders', 'volumes', 'local-network', 'automation', 'media-library']",sparkle
 Protokol,https://macsoftpark.net/protokol/,Audio,0.7.0,universal,10.13,True,,Hexler LLC,developer_id,True,,False,['bluetooth'],sparkle
-Proton Drive,https://macsoftpark.net/proton-drive/,Files & Cloud,3.1.1,universal,13,True,,Proton AG,developer_id,True,,True,['folders'],sparkle
+Proton Drive,https://macsoftpark.net/proton-drive/,Files & Cloud,3.2.0,universal,13,True,,Proton AG,developer_id,True,,True,['folders'],sparkle
 Proton Mail Bridge,https://macsoftpark.net/proton-mail-bridge/,Security & Privacy,3.27.2,universal,10.15,True,,Proton AG,developer_id,True,qt,False,[],auto
 Proton Mail,https://macsoftpark.net/proton-mail/,Communication,1.16.1,universal,12,True,,Proton AG,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Proton Pass,https://macsoftpark.net/proton-pass/,Security & Privacy,1.45.0,universal,13,True,,Proton AG,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
@@ -793,12 +793,12 @@ Rancher Desktop,https://macsoftpark.net/rancher-desktop/,Virtualization & Remote
 RapidAPI,https://macsoftpark.net/rapidapi/,Developer Tools,4.5.5,universal,13,True,,Paw Inc.,developer_id,True,,True,[],sparkle
 Raspberry Pi Imager,https://macsoftpark.net/raspberry-pi-imager/,Utilities,2.0.12,universal,13,True,,RASPBERRY PI LTD,developer_id,True,,False,[],manual
 RawTherapee,https://macsoftpark.net/rawtherapee/,Graphics & Design,5.13,universal,12,False,,,,False,,,[],manual
-Raycast,https://macsoftpark.net/raycast/,Productivity,2.16.1.0,Apple Silicon only,26,True,,Raycast Technologies Inc,developer_id,True,,False,"['camera', 'microphone', 'location', 'contacts', 'calendars', 'reminders', 'folders', 'volumes', 'bluetooth', 'automation', 'speech']",auto
-Rclone UI,https://macsoftpark.net/rclone-ui/,Files & Cloud,3.7.7,separate builds,13,True,,FF Vision SRL,developer_id,True,,False,"['camera', 'microphone']",auto
+Raycast,https://macsoftpark.net/raycast/,Productivity,2.16.2.0,Apple Silicon only,26,True,,Raycast Technologies Inc,developer_id,True,,False,"['camera', 'microphone', 'location', 'contacts', 'calendars', 'reminders', 'folders', 'volumes', 'bluetooth', 'automation', 'speech']",auto
+Rclone UI,https://macsoftpark.net/rclone-ui/,Files & Cloud,4.0.0,separate builds,12,True,,FF Vision SRL,developer_id,True,,False,"['camera', 'microphone']",auto
 React Native Debugger,https://macsoftpark.net/react-native-debugger/,Developer Tools,0.14.0,universal,10.13,True,,FUGOOD CORP.,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",auto
 Reactotron,https://macsoftpark.net/reactotron/,Developer Tools,3.11.0,separate builds,10.15,True,,InfiniteRed LLC,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",auto
 Readest,https://macsoftpark.net/readest/,Productivity,0.12.26,universal,12,True,,Bilingify LLC,developer_id,True,,False,"['local-network', 'face-id']",auto
-Readwise Reader,https://macsoftpark.net/readwise-reader/,Productivity,0.1.3729,universal,10.13,True,,"Readwise, Inc",developer_id,True,,False,[],auto
+Readwise Reader,https://macsoftpark.net/readwise-reader/,Productivity,0.1.3750,universal,10.13,True,,"Readwise, Inc",developer_id,True,,False,[],auto
 RealVNC Connect Viewer,https://macsoftpark.net/realvnc-viewer/,Virtualization & Remote,8.6.2,universal,12,True,,RealVNC Limited,developer_id,True,,,[],manual
 REAPER,https://macsoftpark.net/reaper/,Audio,7.86,universal,10.9,True,,Cockos Incorporated,developer_id,True,,False,"['camera', 'microphone', 'speech']",manual
 Recordly,https://macsoftpark.net/recordly/,Video,1.4.0,separate builds,12,True,,Fido Tech,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",manual
@@ -807,7 +807,7 @@ Rectangle Pro,https://macsoftpark.net/rectangle-pro/,Productivity,3.106,universa
 Redis Insight,https://macsoftpark.net/redis-insight/,Developer Tools,3.10.2,separate builds,12,True,,Redis Labs Inc.,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Reflector,https://macsoftpark.net/reflector/,Utilities,4.1.4,universal,12,True,,Squirrels LLC,developer_id,True,,False,"['camera', 'microphone', 'bluetooth']",sparkle
 Reminders MenuBar,https://macsoftpark.net/reminders-menubar/,Productivity,2.2.0,universal,12,True,,Rafael Damasceno,developer_id,True,,True,['reminders'],sparkle
-Remote Desktop Manager,https://macsoftpark.net/remote-desktop-manager/,Virtualization & Remote,2027.1.0.3,universal,15,True,,Devolutions inc.,developer_id,True,,False,"['microphone', 'local-network', 'automation']",sparkle
+Remote Desktop Manager,https://macsoftpark.net/remote-desktop-manager/,Virtualization & Remote,2027.1.0.4,universal,15,True,,Devolutions inc.,developer_id,True,,False,"['microphone', 'local-network', 'automation']",sparkle
 Remote Viewer,https://macsoftpark.net/remoteviewer/,Virtualization & Remote,0.5.7-1,Intel only,10.4,True,,,none,False,,,[],manual
 RepoBar,https://macsoftpark.net/repobar/,Developer Tools,0.11.0,universal,15,True,,Peter Steinberger,developer_id,True,,False,[],sparkle
 Reqable,https://macsoftpark.net/reqable/,Developer Tools,3.3.19,separate builds,11,True,,"Shanghai Reqable Technology Co., Ltd.",developer_id,True,flutter,False,[],sparkle
@@ -832,7 +832,7 @@ SakuraLauncher,https://macsoftpark.net/sakura/,Utilities,3.2.0,separate builds,1
 SaneSideButtons,https://macsoftpark.net/sanesidebuttons/,Utilities,1.4.1,universal,15,True,,Jan-Philipp Hülsmann,developer_id,True,,True,[],manual
 Scapple,https://macsoftpark.net/scapple/,Productivity,1.5.5,universal,10.15,True,,Literature & Latte Ltd,developer_id,True,,False,['automation'],sparkle
 Scoot,https://macsoftpark.net/scoot/,Utilities,1.3,universal,11,True,,Michael Russo,developer_id,True,,False,[],manual
-Screen Studio,https://macsoftpark.net/screen-studio/,Video,4.2.1-5116,separate builds,12,True,,Adam Pietrasiak,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
+Screen Studio,https://macsoftpark.net/screen-studio/,Video,4.2.1-5132,separate builds,12,True,,Adam Pietrasiak,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 ScreenFlow,https://macsoftpark.net/screenflow/,Video,10.5.2,universal,15,True,,Telestream LLC,developer_id,True,,False,"['camera', 'microphone', 'system-audio', 'photos', 'automation']",sparkle
 Scribus,https://macsoftpark.net/scribus/,Graphics & Design,1.6.7,separate builds,13,True,,Craig Bradney,developer_id,True,qt,False,[],manual
 Scrivener,https://macsoftpark.net/scrivener/,Office,3.5.2,universal,11,True,,Literature & Latte Ltd,developer_id,True,,False,['automation'],sparkle
@@ -843,7 +843,7 @@ SensibleSideButtons,https://macsoftpark.net/sensiblesidebuttons/,Utilities,1.0.7
 Sequel Ace,https://macsoftpark.net/sequel-ace/,Developer Tools,6.1.0,universal,13.5,True,,"Moballo, LLC",developer_id,True,,True,['local-network'],manual
 Serial,https://macsoftpark.net/serial/,Developer Tools,2.0.18,universal,10.11,True,,"Decisive Tactics, Inc.",developer_id,True,,False,"['folders', 'volumes', 'bluetooth', 'local-network']",sparkle
 ServerBox,https://macsoftpark.net/server-box/,Developer Tools,1.0.2072,separate builds,13,True,,"Jinhua Toast Network Co., Ltd.",developer_id,True,flutter,False,[],manual
-Setapp,https://macsoftpark.net/setapp/,Productivity,4.0.3,universal,13,True,,Setapp Limited,developer_id,True,,False,[],sparkle
+Setapp,https://macsoftpark.net/setapp/,Productivity,4.0.4,universal,13,True,,Setapp Limited,developer_id,True,,False,[],sparkle
 SF Symbols,https://macsoftpark.net/sf-symbols/,Graphics & Design,27.2,universal,14,True,,,other,False,,,[],auto
 Shortcat,https://macsoftpark.net/shortcat/,Utilities,0.12.2,universal,13,True,,Jousting Sticks Pty Ltd,developer_id,True,,False,[],sparkle
 Shortwave,https://macsoftpark.net/shortwave/,Communication,2026.11.1,universal,12,True,,"Shortwave Communications, Inc.",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
@@ -853,7 +853,7 @@ ShowyEdge,https://macsoftpark.net/showyedge/,Utilities,6.4.0,universal,13,True,,
 Shutter Encoder,https://macsoftpark.net/shutter-encoder/,Video,20.5,Apple Silicon only,11.3,True,,Codebase Media UG (haftungsbeschrankt),developer_id,True,,,[],manual
 SideNotes,https://macsoftpark.net/sidenotes/,Productivity,1.6.6,universal,13,True,,Apptorium,developer_id,True,,False,[],sparkle
 Sigil,https://macsoftpark.net/sigil/,Office,2.8.6,separate builds,13,True,,Kevin Hendricks,developer_id,True,qt,False,[],auto
-Signal,https://macsoftpark.net/signal/,Communication,8.37.0,separate builds,13,True,,"Signal Messenger, LLC",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
+Signal,https://macsoftpark.net/signal/,Communication,8.38.0,separate builds,13,True,,"Signal Messenger, LLC",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Silicon,https://macsoftpark.net/silicon/,Utilities,1.0.5,universal,10.13,True,,DigiDNA SARL,developer_id,True,,False,[],auto
 SimpleMind,https://macsoftpark.net/simplemind/,Productivity,2.10.3,universal,12,True,,ModelMaker Tools BV,developer_id,True,,False,"['contacts', 'calendars', 'reminders']",auto
 Sip,https://macsoftpark.net/sip/,Graphics & Design,5.1.1,universal,15,True,,Ola Brothers LDA,developer_id,True,,False,['automation'],sparkle
@@ -870,7 +870,7 @@ Snagit,https://macsoftpark.net/snagit/,Productivity,2027.0.1,universal,15,True,,
 Snapzy,https://macsoftpark.net/snapzy/,Utilities,2.2.0,universal,13,True,,Trong Duong Duc,developer_id,True,,False,"['camera', 'microphone']",sparkle
 Snipaste,https://macsoftpark.net/snipaste/,Utilities,2.11.3,universal,10.13,True,,Le Liu,developer_id,True,qt,False,['folders'],auto
 Sol,https://macsoftpark.net/sol/,Utilities,2.1.365,universal,14,True,,Oscar Franco,developer_id,True,,False,"['location', 'calendars', 'automation', 'admin']",sparkle
-SolidCraft,https://macsoftpark.net/solidcraft/,Graphics & Design,0.60.2,universal,11,True,,Brennen Herbruck,developer_id,True,,False,[],manual
+SolidCraft,https://macsoftpark.net/solidcraft/,Graphics & Design,0.61.0,universal,11,True,,Brennen Herbruck,developer_id,True,,False,[],manual
 SolveSpace,https://macsoftpark.net/solvespace/,Graphics & Design,3.3,universal,10.12,True,,Koen Schmeets,developer_id,True,,False,[],manual
 Sonari,https://macsoftpark.net/sonari/,Audio,1.0.1,Apple Silicon only,26,False,,,,False,,,[],appstore
 Sonos,https://macsoftpark.net/sonos/,Audio,90.0-82050,universal,10.12,True,,"Sonos, Inc.",developer_id,True,,False,[],auto
@@ -923,10 +923,10 @@ Synology Drive,https://macsoftpark.net/synology-drive/,Files & Cloud,4.2.1,unive
 Syntax Highlight,https://macsoftpark.net/syntax-highlight/,Utilities,2.1.32,universal,12,True,,Simone Baldissini,developer_id,True,,True,[],sparkle
 T3 Code,https://macsoftpark.net/t3-code/,Developer Tools,0.1.15,separate builds,13,True,,"T3 Tools, Inc.",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'calendars', 'bluetooth', 'local-network', 'automation', 'speech']",auto
 Tabby,https://macsoftpark.net/tabby/,Developer Tools,1.0.238,separate builds,12,True,,Syslink GmbH,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'location', 'folders', 'volumes', 'bluetooth', 'automation']",auto
-TablePlus,https://macsoftpark.net/tableplus/,Developer Tools,27.4.0,universal,12,True,,TablePlus Inc,developer_id,True,,False,['local-network'],sparkle
-TablePro,https://macsoftpark.net/tablepro/,Developer Tools,0.89.0,universal,13,True,,Dat Ngo Quoc,developer_id,True,,False,"['folders', 'local-network']",sparkle
+TablePlus,https://macsoftpark.net/tableplus/,Developer Tools,27.5.0,universal,12,True,,TablePlus Inc,developer_id,True,,False,['local-network'],sparkle
+TablePro,https://macsoftpark.net/tablepro/,Developer Tools,0.90.0,universal,13,True,,Dat Ngo Quoc,developer_id,True,,False,"['folders', 'local-network']",sparkle
 Tad,https://macsoftpark.net/tad/,Developer Tools,1.0.0,separate builds,13,True,,ANTONY COURTNEY,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",manual
-Tailscale,https://macsoftpark.net/tailscale/,Security & Privacy,1.106.4,,13,False,,,,False,,,[],auto
+Tailscale,https://macsoftpark.net/tailscale/,Security & Privacy,1.106.5,,13,False,,,,False,,,[],auto
 Talon,https://macsoftpark.net/talon/,Utilities,0.4.0,universal,10.13,True,,Ryan Hileman,developer_id,True,,False,"['microphone', 'automation']",sparkle
 Taphouse,https://macsoftpark.net/taphouse/,Developer Tools,1.5.9.4,universal,14,True,,ATHANASIOS CHONIAS,developer_id,True,,False,['automation'],sparkle
 TaskExplorer,https://macsoftpark.net/taskexplorer/,Utilities,3.1.1,universal,14,True,,"Objective-See, LLC",developer_id,True,,False,[],manual
@@ -940,14 +940,14 @@ Tencent Meeting,https://macsoftpark.net/tencent-meeting/,Communication,3.49.4.40
 Tendedero,https://macsoftpark.net/tendedero/,Utilities,2.2.0,universal,14,True,,Alejandro Bujan Pampin,developer_id,True,,False,['folders'],manual
 Termius,https://macsoftpark.net/termius/,Developer Tools,10.4.1,separate builds,12,True,,Termius Corporation,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 Termora,https://macsoftpark.net/termora/,Developer Tools,1.0.17,separate builds,10.11,True,,Chunyun Ma,developer_id,True,,False,['microphone'],auto
-Texpile,https://macsoftpark.net/texpile/,Office,2.1.0,universal,13,True,,Texpile LLC,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
-TeXShop,https://macsoftpark.net/texshop/,Office,5.57,universal,10.13,True,,Richard Koch,developer_id,True,,False,['automation'],sparkle
+Texpile,https://macsoftpark.net/texpile/,Office,2.2.0,universal,13,True,,Texpile LLC,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
+TeXShop,https://macsoftpark.net/texshop/,Office,6.00,universal,14,True,,Richard Koch,developer_id,True,,False,['automation'],sparkle
 TextExpander,https://macsoftpark.net/textexpander/,Productivity,8.6,universal,12,True,,"SmileOnMyMac, LLC",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'automation']",auto
 TextMate,https://macsoftpark.net/textmate/,Developer Tools,2.0.23,universal,10.12,True,,MacroMates Ltd.,developer_id,True,,False,"['contacts', 'automation']",auto
 Textream,https://macsoftpark.net/textream/,Productivity,1.8.0,universal,15,True,,Fatih AKIN,developer_id,True,,False,"['microphone', 'local-network', 'speech']",manual
 Textus,https://macsoftpark.net/textus/,Productivity,1.4.11,separate builds,11,True,,ChengAo Shen,developer_id,True,,False,['local-network'],auto
 TG Pro,https://macsoftpark.net/tg-pro/,Utilities,2.105,universal,10.14,True,,Tunabelly Software Inc.,developer_id,True,,False,[],sparkle
-Thaw,https://macsoftpark.net/thaw/,Utilities,2.1.0,universal,26,True,,Toni Foerster,developer_id,True,,False,"['location', 'bluetooth', 'focus']",sparkle
+Thaw,https://macsoftpark.net/thaw/,Utilities,3.0.0,universal,26,False,,Toni Foerster,developer_id,True,,False,['bluetooth'],sparkle
 The Time Machine Mechanic,https://macsoftpark.net/thetimemachinemechanic/,Utilities,2.03,universal,11,True,,Howard Oakley,developer_id,True,,False,[],manual
 The Unarchiver,https://macsoftpark.net/the-unarchiver/,Utilities,4.3.9,universal,10.13,True,,MacPaw Way Ltd,developer_id,True,,False,[],auto
 Theia IDE,https://macsoftpark.net/theiaide/,Developer Tools,1.77.0,separate builds,13,True,,"Eclipse Foundation, Inc.",developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
@@ -977,7 +977,7 @@ Trae,https://macsoftpark.net/trae/,Developer Tools,2.3.106769,separate builds,12
 TranscribeX,https://macsoftpark.net/transcribex/,AI,10.6,universal,14,True,,Liang Wang,developer_id,True,,False,"['microphone', 'calendars', 'speech']",sparkle
 Transmission,https://macsoftpark.net/transmission/,Files & Cloud,4.1.5,universal,12,True,,Digital Ignition LLC,developer_id,True,,False,[],sparkle
 Transmit,https://macsoftpark.net/transmit/,Files & Cloud,5.11.7,universal,13,True,,"Panic, Inc.",developer_id,True,,False,"['location', 'folders', 'automation']",sparkle
-Tresorit,https://macsoftpark.net/tresorit/,Files & Cloud,3.5.3621.4900,universal,11,True,,Tresorit Kft,developer_id,True,,False,[],sparkle
+Tresorit,https://macsoftpark.net/tresorit/,Files & Cloud,3.5.3642.4920,universal,12,True,,Tresorit Kft,developer_id,True,,False,[],sparkle
 TRex,https://macsoftpark.net/trex/,Utilities,2.0.0,Apple Silicon only,14,True,,"Ameba Labs, LLC",developer_id,True,,False,['automation'],sparkle
 TuneIn,https://macsoftpark.net/tunein/,Audio,1.34.0,universal,12,True,,TuneIn,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",manual
 Tunnelblick,https://macsoftpark.net/tunnelblick/,Security & Privacy,10.0.3,universal,13,True,,Jonathan Bullard,developer_id,True,,False,[],sparkle
@@ -997,11 +997,11 @@ Unite,https://macsoftpark.net/unite/,Productivity,6.6,universal,12,True,,BZG Inc
 Unity Hub,https://macsoftpark.net/unity-hub/,Developer Tools,4.0.3,separate builds,13,True,,Unity Technologies SF,developer_id,True,,False,[],auto
 UnnaturalScrollWheels,https://macsoftpark.net/unnaturalscrollwheels/,Utilities,1.4.2,universal,10.13,True,,Dan Oak,developer_id,True,,False,[],manual
 unpkg,https://macsoftpark.net/unpkg/,Utilities,5.0,universal,11,True,,Tim Douglas,developer_id,True,,False,[],manual
-Unsloth Desktop,https://macsoftpark.net/unsloth/,AI,0.1.932-beta,Apple Silicon only,10.13,True,,Unsloth AI Inc.,developer_id,True,,False,"['microphone', 'local-network']",auto
+Unsloth Desktop,https://macsoftpark.net/unsloth/,AI,0.1.933-beta,Apple Silicon only,10.13,True,,Unsloth AI Inc.,developer_id,True,,False,"['microphone', 'local-network']",auto
 Updatest,https://macsoftpark.net/updatest/,Utilities,3.1.2,universal,15,True,,Huge Ideas,developer_id,True,,False,['automation'],sparkle
 Upscayl,https://macsoftpark.net/upscayl/,AI,2.15.0,universal,12,True,,Mayank Sharma,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",auto
 UTM,https://macsoftpark.net/utm/,Virtualization & Remote,5.0.9-2,universal,12,True,,"Turing Software, LLC",developer_id,True,,True,['microphone'],manual
-UU Remote,https://macsoftpark.net/uu-remote/,Virtualization & Remote,4.50.2,universal,11,True,,Hangzhou Bobo Technology Co Ltd,developer_id,True,,,[],auto
+UU Remote,https://macsoftpark.net/uu-remote/,Virtualization & Remote,4.51.0,universal,11,True,,Hangzhou Bobo Technology Co Ltd,developer_id,True,,,[],auto
 Vagrant,https://macsoftpark.net/vagrant/,Virtualization & Remote,2.4.9,separate builds,,False,,,,False,,,[],manual
 vAmiga,https://macsoftpark.net/vamiga/,Games,5.1,universal,14,True,,Dirk Hoffmann,developer_id,True,,False,[],manual
 VCMI,https://macsoftpark.net/vcmi/,Games,1.7.5,separate builds,11,True,,Andrei Filipenkov,developer_id,True,,False,[],manual
@@ -1030,22 +1030,22 @@ Vorssaint,https://macsoftpark.net/vorssaint/,Utilities,3.4.6,Apple Silicon only,
 Vorta,https://macsoftpark.net/vorta/,Files & Cloud,0.12.2,separate builds,14,True,,Manuel Riel,developer_id,True,,False,[],sparkle
 Vostlinx,https://macsoftpark.net/vostlinx/,Productivity,,Apple Silicon only,14,False,,,,False,,,[],
 VSCodium,https://macsoftpark.net/vscodium/,Developer Tools,1.143.17232,separate builds,12,True,,Baptiste Augrain,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'local-network', 'automation']",auto
-WailBrew,https://macsoftpark.net/wailbrew/,Utilities,0.15.4,universal,12,True,,Nico Wickersheim,developer_id,True,,False,[],manual
+WailBrew,https://macsoftpark.net/wailbrew/,Utilities,0.15.5,universal,12,True,,Nico Wickersheim,developer_id,True,,False,[],manual
 Wallspace,https://macsoftpark.net/wallspace/,Utilities,1.7.2,universal,15,True,,Tangent Labs LLP,developer_id,True,,False,[],sparkle
-Warp,https://macsoftpark.net/warp/,Developer Tools,0.2026.12.02.08.21.stable_02,separate builds,,False,,,,False,,,[],auto
+Warp,https://macsoftpark.net/warp/,Developer Tools,0.2026.12.09.08.19.stable_01,separate builds,,False,,,,False,,,[],auto
 Waterfox,https://macsoftpark.net/waterfox/,Browsers,6.7.10,universal,10.15,True,,BrowserWorks Ltd,developer_id,True,,False,"['camera', 'microphone', 'location', 'folders', 'volumes', 'automation']",auto
 Wave Terminal,https://macsoftpark.net/wave-terminal/,Developer Tools,0.14.5,separate builds,12,True,,Command Line Inc,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'location', 'contacts', 'calendars', 'reminders', 'bluetooth', 'automation']",auto
 Weasis,https://macsoftpark.net/weasis/,Graphics & Design,4.8.1,separate builds,,True,,Nicolas Roduit,developer_id,True,,,[],auto
 Webex,https://macsoftpark.net/webex/,Communication,46.12.0.36362,separate builds,13,True,,Cisco,developer_id,True,,False,"['camera', 'microphone', 'location', 'contacts', 'calendars', 'automation', 'speech', 'focus']",auto
 WebStorm,https://macsoftpark.net/webstorm/,Developer Tools,2026.3.1,separate builds,10.13,True,,JetBrains s.r.o.,developer_id,True,,False,"['camera', 'microphone', 'location', 'folders', 'volumes', 'bluetooth', 'local-network', 'automation']",auto
 WebTorrent Desktop,https://macsoftpark.net/webtorrent/,Files & Cloud,0.24.0,Intel only,10.10,True,,"WebTorrent, LLC",developer_id,True,electron,False,"['camera', 'microphone']",manual
-WeChat DevTools,https://macsoftpark.net/wechat-devtools/,Developer Tools,2.02.2609250,separate builds,11,True,,Tencent Technology (Shanghai) Company Limited,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",auto
+WeChat DevTools,https://macsoftpark.net/wechat-devtools/,Developer Tools,2.02.2612010,separate builds,11,True,,Tencent Technology (Shanghai) Company Limited,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",auto
 WeChat,https://macsoftpark.net/wechat/,Communication,4.2.1.98,universal,12,True,,Tencent Mobile International Limited,developer_id,True,,True,"['microphone', 'location', 'folders', 'local-network']",sparkle
 WeCom,https://macsoftpark.net/wechatwork/,Communication,5.0.16.95149,separate builds,10.12,True,,Tencent Technology (Shenzhen) Company Limited,developer_id,True,cef,True,['local-network'],sparkle
 WeType,https://macsoftpark.net/wetype/,Productivity,3.0.3,universal,,True,,Tencent Technology (Shenzhen) Company Limited,developer_id,True,,,[],sparkle
 WezTerm,https://macsoftpark.net/wezterm/,Developer Tools,20240203-110809,universal,10.9,True,,Wesley FURLONG,developer_id,True,,False,"['camera', 'microphone', 'location', 'contacts', 'calendars', 'reminders', 'folders', 'automation', 'admin']",manual
 WhatCable,https://macsoftpark.net/whatcable/,Utilities,1.5.1,Apple Silicon only,14,False,,Darryl Morley,developer_id,True,,False,[],auto
-WhatsApp,https://macsoftpark.net/whatsapp/,Communication,26.49.20,universal,12,True,,WhatsApp Inc.,developer_id,True,catalyst,True,"['camera', 'microphone', 'location', 'contacts', 'calendars', 'reminders', 'photos', 'bluetooth', 'local-network', 'speech', 'siri', 'face-id']",auto
+WhatsApp,https://macsoftpark.net/whatsapp/,Communication,26.49.22,universal,12,True,,WhatsApp Inc.,developer_id,True,catalyst,True,"['camera', 'microphone', 'location', 'contacts', 'calendars', 'reminders', 'photos', 'bluetooth', 'local-network', 'speech', 'siri', 'face-id']",auto
 Whimsical,https://macsoftpark.net/whimsical/,Productivity,2026.15.3,separate builds,12,True,,Whimsical Incorporated,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",auto
 WiFi Explorer,https://macsoftpark.net/wifi-explorer/,Utilities,3.8,universal,13.5,True,,Intuitibits LLC,developer_id,True,,False,['location'],sparkle
 WiFiman Desktop,https://macsoftpark.net/wifiman/,Utilities,1.3.0,separate builds,13,True,,Ubiquiti Inc.,developer_id,True,,,[],manual
@@ -1053,7 +1053,7 @@ WinBox,https://macsoftpark.net/winbox/,Utilities,4.5,universal,12,True,,Mikrotik
 Windows App,https://macsoftpark.net/windows-app/,Virtualization & Remote,11.4.5,universal,15,True,,Microsoft Corporation,developer_id,True,,,[],manual
 Windscribe,https://macsoftpark.net/windscribe/,Security & Privacy,2.24.12,universal,,False,,,,False,,,[],auto
 Wireshark,https://macsoftpark.net/wireshark/,Developer Tools,5.0.0,universal,14.4,True,,Wireshark Foundation,developer_id,True,qt,False,[],sparkle
-Wispr Flow,https://macsoftpark.net/wispr-flow/,AI,1.6.1772,separate builds,12,True,,Wispr AI INC,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'automation']",auto
+Wispr Flow,https://macsoftpark.net/wispr-flow/,AI,1.6.1802,separate builds,12,True,,Wispr AI INC,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth', 'automation']",auto
 Wondershare Filmora,https://macsoftpark.net/wondershare-filmora/,Video,,separate builds,10.15,False,,,,False,,,[],
 Wondershare Recoverit,https://macsoftpark.net/wondershare-recoverit/,Utilities,,separate builds,10.13,False,,,,False,,,[],
 Wondershare UniConverter,https://macsoftpark.net/wondershare-uniconverter/,Video,18.0.5,separate builds,10.13,True,,"Wondershare Technology Group Co.,LTD",developer_id,True,,False,"['camera', 'microphone', 'automation']",manual
@@ -1071,7 +1071,7 @@ XnView MP,https://macsoftpark.net/xnview-mp/,Graphics & Design,1.12.3,universal,
 XQuartz,https://macsoftpark.net/xquartz/,Utilities,2.8.7,universal,10.13,True,,Apple Inc. - XQuartz,developer_id,True,,,[],sparkle
 Yaak,https://macsoftpark.net/yaak/,Developer Tools,2026.9.1,separate builds,13,True,,Gregory Schier,developer_id,True,,False,[],auto
 YACReader,https://macsoftpark.net/yacreader/,Productivity,10.5.1.261113516,universal,14.4,True,,LUIS ANGEL SAN MARTIN ROD,developer_id,True,qt,False,[],manual
-Yandex Browser,https://macsoftpark.net/yandex-browser/,Browsers,26.11.0.2030,separate builds,13,True,,"Yandex, LLC",developer_id,True,,False,[],auto
+Yandex Browser,https://macsoftpark.net/yandex-browser/,Browsers,26.11.3.940,separate builds,13,True,,"Yandex, LLC",developer_id,True,,False,[],auto
 Yate,https://macsoftpark.net/yate/,Audio,9.2.2.1,universal,10.14,True,,2ManyRobots,developer_id,True,,False,['automation'],sparkle
 Yoink,https://macsoftpark.net/yoink/,Utilities,3.7.7,universal,12,True,,Matthias Gansrigler,developer_id,True,,True,"['contacts', 'photos', 'folders']",auto
 Youdao Note,https://macsoftpark.net/youdaonote/,Productivity,8.2.100,separate builds,10.13,True,,NetEase Youdao,developer_id,True,electron,False,"['camera', 'microphone', 'bluetooth']",manual
@@ -1083,7 +1083,7 @@ Zed,https://macsoftpark.net/zed/,Developer Tools,1.32.0,separate builds,12,True,
 Zen Browser,https://macsoftpark.net/zen-browser/,Browsers,1.26b,universal,10.15,True,,Mauro Baladés,developer_id,True,,False,"['camera', 'microphone', 'location', 'folders', 'volumes', 'local-network', 'automation']",auto
 Zentty,https://macsoftpark.net/zentty/,Developer Tools,0.6.2,universal,13,True,,Zenjoy BV,developer_id,True,,False,"['microphone', 'local-network']",sparkle
 ZeroTier,https://macsoftpark.net/zerotier/,Security & Privacy,1.16.2,universal,10.13,True,,"ZeroTier, Inc",developer_id,True,,,[],manual
-Zettlr,https://macsoftpark.net/zettlr/,Productivity,4.11.0,separate builds,13,True,,Hendrik Erz,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",manual
+Zettlr,https://macsoftpark.net/zettlr/,Productivity,4.11.1,separate builds,13,True,,Hendrik Erz,developer_id,True,electron,False,"['camera', 'microphone', 'system-audio', 'bluetooth']",manual
 Zipic,https://macsoftpark.net/zipic/,Utilities,1.10.11,universal,13,True,,"5KM Software Tech Co., Ltd.",developer_id,True,,False,['automation'],sparkle
 ZOC Terminal,https://macsoftpark.net/zoc/,Developer Tools,9.05.0,universal,10.13,True,,Markus Schmidt,developer_id,True,,False,"['contacts', 'calendars', 'reminders', 'local-network', 'automation']",manual
 Zoom,https://macsoftpark.net/zoom/,Communication,7.2.5.90525,separate builds,,True,,"Zoom Communications, Inc.",developer_id,True,,,[],auto
