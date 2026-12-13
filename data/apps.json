@@ -4,7 +4,7 @@
  "source": "https://macsoftpark.net/",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "MacSoftPark (https://macsoftpark.net/)",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "fields": {
   "built_for": "universal: one file for both chips; separate builds: one file per chip; Apple Silicon only; Intel only; empty: not determined",
   "minimum_macos": "lowest macOS the app runs on, as stated by the developer or declared by the app",
